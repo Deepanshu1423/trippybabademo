@@ -1,0 +1,39 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.6.2
+2 info using node@v25.2.1
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\trippybabademo\.npmrc
+5 silly config load:file:C:\Users\deepa\.npmrc
+6 silly config load:file:C:\Users\deepa\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install @fontsource/inter @fontsource/manrope
+8 verbose argv "install" "@fontsource/inter" "@fontsource/manrope" "--no-audit" "--no-fund" "--cache" "D:\\trippybabademo\\.npm-cache"
+9 verbose logfile logs-max:10 dir:D:\trippybabademo\.npm-cache\_logs\2026-11-19T17_30_05_115Z-
+10 verbose logfile D:\trippybabademo\.npm-cache\_logs\2026-11-19T17_30_05_115Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly fetch manifest @fontsource/inter@*
+15 silly packumentCache full:https://registry.npmjs.org/@fontsource%2finter cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/@fontsource%2finter 463ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/@fontsource%2finter set size:undefined disposed:false
+18 silly fetch manifest @fontsource/manrope@*
+19 silly packumentCache full:https://registry.npmjs.org/@fontsource%2fmanrope cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/@fontsource%2fmanrope 896ms (cache miss)
+21 silly packumentCache full:https://registry.npmjs.org/@fontsource%2fmanrope set size:undefined disposed:false
+22 silly placeDep ROOT @fontsource/inter@5.3.0 OK for: trippybaba-demo@1.0.0 want: *
+23 silly placeDep ROOT @fontsource/manrope@5.3.0 OK for: trippybaba-demo@1.0.0 want: *
+24 silly reify moves {}
+25 http cache @fontsource/manrope@https://registry.npmjs.org/@fontsource/manrope/-/manrope-5.3.0.tgz 1ms (cache hit)
+26 http cache @fontsource/inter@https://registry.npmjs.org/@fontsource/inter/-/inter-5.3.0.tgz 0ms (cache hit)
+27 silly tarball no local data for @fontsource/manrope@https://registry.npmjs.org/@fontsource/manrope/-/manrope-5.3.0.tgz. Extracting by manifest.
+28 silly tarball no local data for @fontsource/inter@https://registry.npmjs.org/@fontsource/inter/-/inter-5.3.0.tgz. Extracting by manifest.
+29 http fetch GET 200 https://registry.npmjs.org/@fontsource/manrope/-/manrope-5.3.0.tgz 1021ms (cache miss)
+30 http fetch GET 200 https://registry.npmjs.org/@fontsource/inter/-/inter-5.3.0.tgz 2486ms (cache miss)
+31 silly ADD node_modules/@fontsource/manrope
+32 silly ADD node_modules/@fontsource/inter
+33 verbose cwd D:\trippybabademo
+34 verbose os Windows_NT 10.0.26300
+35 verbose node v25.2.1
+36 verbose npm  v11.6.2
+37 verbose exit 0
+38 info ok

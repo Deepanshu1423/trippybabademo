@@ -1,0 +1,21 @@
+import type { Destination } from '@/types';
+export const destinations: Destination[] = [
+  { name: 'Kashmir', slug: 'kashmir', region: 'domestic', mood: 'A little closer to paradise', description: 'Slow mornings on Dal Lake, pine-lined valleys and the mountain landscapes of Gulmarg and Pahalgam.', image: 'kashmir' },
+  { name: 'Himachal Pradesh', slug: 'himachal', region: 'domestic', mood: 'Find your mountain moment', description: 'Café days, forest trails and Himalayan air. Explore Manali and the little villages of the Kullu Valley.', image: 'himachal' },
+  { name: 'Uttarakhand', slug: 'uttarakhand', region: 'domestic', mood: 'Take the scenic route', description: 'From the Ganga in Rishikesh to quiet mountain trails, make room for a slower kind of adventure.', image: 'uttarakhand' },
+  { name: 'Spiti Valley', slug: 'spiti', region: 'domestic', mood: 'Somewhere beautifully remote', description: 'An extraordinary high-altitude desert of monasteries, winding roads and wide-open skies.', image: 'spiti' },
+  { name: 'Ladakh', slug: 'ladakh', region: 'domestic', mood: 'For the roads less travelled', description: 'Mountain passes, still blue lakes and the warm hospitality of Leh and the Nubra Valley.', image: 'ladakh' },
+  { name: 'Meghalaya', slug: 'meghalaya', region: 'domestic', mood: 'Follow the clouds', description: 'Wander among waterfalls, living root bridges and green hills in India’s northeast.', image: 'meghalaya' },
+  { name: 'Kerala', slug: 'kerala', region: 'domestic', mood: 'Life in the slow lane', description: 'Tea gardens in Munnar, a night on the backwaters and long, unhurried coastal afternoons.', image: 'kerala' },
+  { name: 'Goa', slug: 'goa', region: 'domestic', mood: 'A little sun, a little soul', description: 'Discover quiet beaches, colourful neighbourhoods and sunset cafés along the Konkan coast.', image: 'goa' },
+  { name: 'Rajasthan', slug: 'rajasthan', region: 'domestic', mood: 'Stories in every shade', description: 'A colourful journey through Jaipur’s palaces, Jodhpur’s lanes and the dunes near Jaisalmer.', image: 'rajasthan' },
+  { name: 'Andaman', slug: 'andaman', region: 'domestic', mood: 'Your island state of mind', description: 'Soft sand, turquoise water and easy island days on Havelock and Neil Island.', image: 'andaman' },
+  { name: 'Bali', slug: 'bali', region: 'international', mood: 'Island days, endless ways', description: 'Find a balance of Ubud’s rice terraces, coastal cafés and the dramatic cliffs of Nusa Penida.', image: 'bali' },
+  { name: 'Thailand', slug: 'thailand', region: 'international', mood: 'A different kind of everyday', description: 'Temple mornings, lively night markets and the limestone islands of southern Thailand.', image: 'thailand' },
+  { name: 'Vietnam', slug: 'vietnam', region: 'international', mood: 'Made for curious souls', description: 'Explore Hanoi’s old quarter, limestone landscapes and the lantern-lit streets of Hoi An.', image: 'vietnam' },
+  { name: 'Dubai', slug: 'dubai', region: 'international', mood: 'Beyond the skyline', description: 'Pair modern architecture with traditional souks, desert landscapes and evenings by the creek.', image: 'dubai' },
+  { name: 'Singapore', slug: 'singapore', region: 'international', mood: 'Small island, big discoveries', description: 'Garden walks, hawker-centre flavours and colourful neighbourhoods in a city full of contrasts.', image: 'singapore' },
+  { name: 'Bhutan', slug: 'bhutan', region: 'international', mood: 'A breath of something different', description: 'Mountain valleys, traditional architecture and a mindful journey through Paro and Thimphu.', image: 'bhutan' },
+  { name: 'Maldives', slug: 'maldives', region: 'international', mood: 'Let the world wait', description: 'Blue lagoons, soft sand and relaxed island stays made for a proper switch-off.', image: 'maldives' },
+  { name: 'Malaysia', slug: 'malaysia', region: 'international', mood: 'A world of little wonders', description: 'City discoveries in Kuala Lumpur, lively food streets and tropical island escapes.', image: 'malaysia' },
+].map(d => ({ ...d, region: d.region as Destination['region'], image: `/images/destinations/${d.image}.jpg` }));

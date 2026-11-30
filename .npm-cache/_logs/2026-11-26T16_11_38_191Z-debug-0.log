@@ -1,0 +1,925 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.6.2
+2 info using node@v25.2.1
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\trippybabademo\.npmrc
+5 silly config load:file:C:\Users\deepa\.npmrc
+6 silly config load:file:C:\Users\deepa\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install three @react-three/fiber @react-three/drei @fontsource/playfair-display
+8 verbose argv "install" "three" "@react-three/fiber" "@react-three/drei" "@fontsource/playfair-display" "--cache" ".npm-cache" "--fetch-retries" "0"
+9 verbose logfile logs-max:10 dir:D:\trippybabademo\.npm-cache\_logs\2026-11-26T16_11_38_191Z-
+10 verbose logfile D:\trippybabademo\.npm-cache\_logs\2026-11-26T16_11_38_191Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly fetch manifest three@*
+15 silly packumentCache full:https://registry.npmjs.org/three cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/three 130ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/three set size:undefined disposed:false
+18 silly fetch manifest @react-three/fiber@*
+19 silly packumentCache full:https://registry.npmjs.org/@react-three%2ffiber cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/@react-three%2ffiber 108ms (cache miss)
+21 silly packumentCache full:https://registry.npmjs.org/@react-three%2ffiber set size:undefined disposed:false
+22 silly fetch manifest expo@>=43.0
+23 silly packumentCache full:https://registry.npmjs.org/expo cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/expo 169ms (cache miss)
+25 silly packumentCache full:https://registry.npmjs.org/expo set size:undefined disposed:false
+26 silly fetch manifest @expo/metro-runtime@*
+27 silly packumentCache full:https://registry.npmjs.org/@expo%2fmetro-runtime cache-miss
+28 http fetch GET 200 https://registry.npmjs.org/@expo%2fmetro-runtime 61ms (cache miss)
+29 silly packumentCache full:https://registry.npmjs.org/@expo%2fmetro-runtime set size:undefined disposed:false
+30 silly fetch manifest react@^19.2.0
+31 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+32 http fetch GET 200 https://registry.npmjs.org/react 193ms (cache updated)
+33 silly packumentCache full:https://registry.npmjs.org/react set size:undefined disposed:false
+34 silly fetch manifest react-dom@^19.2.0
+35 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+36 http fetch GET 200 https://registry.npmjs.org/react-dom 205ms (cache updated)
+37 silly packumentCache full:https://registry.npmjs.org/react-dom set size:undefined disposed:false
+38 silly fetch manifest react-native@*
+39 silly packumentCache full:https://registry.npmjs.org/react-native cache-miss
+40 http fetch GET 200 https://registry.npmjs.org/react-native 233ms (cache miss)
+41 silly packumentCache full:https://registry.npmjs.org/react-native set size:undefined disposed:false
+42 silly fetch manifest @react-native/jest-preset@0.86.3
+43 silly packumentCache full:https://registry.npmjs.org/@react-native%2fjest-preset cache-miss
+44 http fetch GET 200 https://registry.npmjs.org/@react-native%2fjest-preset 269ms (cache miss)
+45 silly packumentCache full:https://registry.npmjs.org/@react-native%2fjest-preset set size:undefined disposed:false
+46 silly fetch manifest @types/react@^19.2.0
+47 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+48 http fetch GET 200 https://registry.npmjs.org/@types%2freact 95ms (cache updated)
+49 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:undefined disposed:false
+50 silly fetch manifest react-native-web@*
+51 silly packumentCache full:https://registry.npmjs.org/react-native-web cache-miss
+52 http fetch GET 200 https://registry.npmjs.org/react-native-web 59ms (cache miss)
+53 silly packumentCache full:https://registry.npmjs.org/react-native-web set size:undefined disposed:false
+54 silly fetch manifest react-native-webview@*
+55 silly packumentCache full:https://registry.npmjs.org/react-native-webview cache-miss
+56 http fetch GET 200 https://registry.npmjs.org/react-native-webview 63ms (cache miss)
+57 silly packumentCache full:https://registry.npmjs.org/react-native-webview set size:undefined disposed:false
+58 silly fetch manifest expo-asset@>=8.4
+59 silly packumentCache full:https://registry.npmjs.org/expo-asset cache-miss
+60 http fetch GET 200 https://registry.npmjs.org/expo-asset 50ms (cache miss)
+61 silly packumentCache full:https://registry.npmjs.org/expo-asset set size:undefined disposed:false
+62 silly fetch manifest expo-file-system@>=11.0
+63 silly packumentCache full:https://registry.npmjs.org/expo-file-system cache-miss
+64 http fetch GET 200 https://registry.npmjs.org/expo-file-system 51ms (cache miss)
+65 silly packumentCache full:https://registry.npmjs.org/expo-file-system set size:undefined disposed:false
+66 silly fetch manifest expo-gl@>=11.0
+67 silly packumentCache full:https://registry.npmjs.org/expo-gl cache-miss
+68 http fetch GET 200 https://registry.npmjs.org/expo-gl 43ms (cache miss)
+69 silly packumentCache full:https://registry.npmjs.org/expo-gl set size:undefined disposed:false
+70 silly fetch manifest react-native-reanimated@*
+71 silly packumentCache full:https://registry.npmjs.org/react-native-reanimated cache-miss
+72 http fetch GET 200 https://registry.npmjs.org/react-native-reanimated 184ms (cache miss)
+73 silly packumentCache full:https://registry.npmjs.org/react-native-reanimated set size:undefined disposed:false
+74 silly fetch manifest react-native@0.87 - 0.89
+75 silly packumentCache full:https://registry.npmjs.org/react-native cache-miss
+76 http cache https://registry.npmjs.org/react-native 140ms (cache hit)
+77 silly packumentCache full:https://registry.npmjs.org/react-native set size:16226475 disposed:false
+78 silly fetch manifest @types/react@^19.1.1
+79 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+80 http cache https://registry.npmjs.org/@types%2freact 24ms (cache hit)
+81 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:2672183 disposed:false
+82 silly fetch manifest react@*
+83 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+84 http cache https://registry.npmjs.org/react 25ms (cache hit)
+85 silly packumentCache full:https://registry.npmjs.org/react set size:7165577 disposed:false
+86 silly fetch manifest react-native-worklets@0.14.x
+87 silly packumentCache full:https://registry.npmjs.org/react-native-worklets cache-miss
+88 http fetch GET 200 https://registry.npmjs.org/react-native-worklets 348ms (cache miss)
+89 silly packumentCache full:https://registry.npmjs.org/react-native-worklets set size:undefined disposed:false
+90 silly fetch manifest @babel/core@*
+91 silly packumentCache full:https://registry.npmjs.org/@babel%2fcore cache-miss
+92 http fetch GET 200 https://registry.npmjs.org/@babel%2fcore 47ms (cache miss)
+93 silly packumentCache full:https://registry.npmjs.org/@babel%2fcore set size:undefined disposed:false
+94 silly fetch manifest @react-native/metro-config@*
+95 silly packumentCache full:https://registry.npmjs.org/@react-native%2fmetro-config cache-miss
+96 http fetch GET 200 https://registry.npmjs.org/@react-native%2fmetro-config 129ms (cache miss)
+97 silly packumentCache full:https://registry.npmjs.org/@react-native%2fmetro-config set size:undefined disposed:false
+98 silly fetch manifest @react-three/drei@*
+99 silly packumentCache full:https://registry.npmjs.org/@react-three%2fdrei cache-miss
+100 http fetch GET 200 https://registry.npmjs.org/@react-three%2fdrei 110ms (cache miss)
+101 silly packumentCache full:https://registry.npmjs.org/@react-three%2fdrei set size:undefined disposed:false
+102 silly fetch manifest @fontsource/playfair-display@*
+103 silly packumentCache full:https://registry.npmjs.org/@fontsource%2fplayfair-display cache-miss
+104 http fetch GET 200 https://registry.npmjs.org/@fontsource%2fplayfair-display 37ms (cache miss)
+105 silly packumentCache full:https://registry.npmjs.org/@fontsource%2fplayfair-display set size:undefined disposed:false
+106 silly placeDep ROOT @fontsource/playfair-display@5.3.0 OK for: trippybaba-demo@1.0.0 want: *
+107 silly placeDep ROOT @react-three/drei@10.7.9 OK for: trippybaba-demo@1.0.0 want: *
+108 silly placeDep ROOT three@0.187.0 OK for: @react-three/drei@10.7.9 want: >=0.159
+109 silly placeDep ROOT @react-three/fiber@9.8.2 OK for: @react-three/drei@10.7.9 want: ^9.0.0
+110 silly placeDep ROOT @react-three/fiber@9.8.2 REPLACE for: trippybaba-demo@1.0.0 want: *
+111 silly placeDep ROOT three@0.187.0 REPLACE for: trippybaba-demo@1.0.0 want: *
+112 silly fetch manifest maath@^0.10.8
+113 silly packumentCache full:https://registry.npmjs.org/maath cache-miss
+114 silly fetch manifest hls.js@^1.5.17
+115 silly packumentCache full:https://registry.npmjs.org/hls.js cache-miss
+116 silly fetch manifest zustand@^5.0.1
+117 silly packumentCache full:https://registry.npmjs.org/zustand cache-miss
+118 silly fetch manifest meshline@^3.3.1
+119 silly packumentCache full:https://registry.npmjs.org/meshline cache-miss
+120 silly fetch manifest stats-gl@^2.2.8
+121 silly packumentCache full:https://registry.npmjs.org/stats-gl cache-miss
+122 silly fetch manifest stats.js@^0.17.0
+123 silly packumentCache full:https://registry.npmjs.org/stats.js cache-miss
+124 silly fetch manifest cross-env@^7.0.3
+125 silly packumentCache full:https://registry.npmjs.org/cross-env cache-miss
+126 http fetch GET 200 https://registry.npmjs.org/cross-env 110ms (cache miss)
+127 silly packumentCache full:https://registry.npmjs.org/cross-env set size:undefined disposed:false
+128 silly fetch manifest detect-gpu@^5.0.56
+129 silly packumentCache full:https://registry.npmjs.org/detect-gpu cache-miss
+130 http fetch GET 200 https://registry.npmjs.org/zustand 144ms (cache miss)
+131 silly packumentCache full:https://registry.npmjs.org/zustand set size:undefined disposed:false
+132 silly fetch manifest glsl-noise@^0.0.0
+133 silly packumentCache full:https://registry.npmjs.org/glsl-noise cache-miss
+134 http fetch GET 200 https://registry.npmjs.org/detect-gpu 92ms (cache miss)
+135 silly packumentCache full:https://registry.npmjs.org/detect-gpu set size:undefined disposed:false
+136 silly fetch manifest tunnel-rat@^0.1.2
+137 silly packumentCache full:https://registry.npmjs.org/tunnel-rat cache-miss
+138 http fetch GET 200 https://registry.npmjs.org/maath 300ms (cache miss)
+139 silly packumentCache full:https://registry.npmjs.org/maath set size:undefined disposed:false
+140 silly fetch manifest three-stdlib@^2.35.6
+141 silly packumentCache full:https://registry.npmjs.org/three-stdlib cache-miss
+142 http fetch GET 200 https://registry.npmjs.org/stats.js 367ms (cache miss)
+143 silly packumentCache full:https://registry.npmjs.org/stats.js set size:undefined disposed:false
+144 silly fetch manifest suspend-react@^0.1.3
+145 silly packumentCache full:https://registry.npmjs.org/suspend-react cache-miss
+146 http fetch GET 200 https://registry.npmjs.org/meshline 376ms (cache miss)
+147 silly packumentCache full:https://registry.npmjs.org/meshline set size:undefined disposed:false
+148 silly fetch manifest utility-types@^3.11.0
+149 silly packumentCache full:https://registry.npmjs.org/utility-types cache-miss
+150 http fetch GET 200 https://registry.npmjs.org/stats-gl 395ms (cache miss)
+151 silly packumentCache full:https://registry.npmjs.org/stats-gl set size:undefined disposed:false
+152 silly fetch manifest @babel/runtime@^7.26.0
+153 silly packumentCache full:https://registry.npmjs.org/@babel%2fruntime cache-miss
+154 http fetch GET 200 https://registry.npmjs.org/suspend-react 58ms (cache miss)
+155 silly packumentCache full:https://registry.npmjs.org/suspend-react set size:undefined disposed:false
+156 silly fetch manifest three-mesh-bvh@^0.8.3
+157 silly packumentCache full:https://registry.npmjs.org/three-mesh-bvh cache-miss
+158 http fetch GET 200 https://registry.npmjs.org/glsl-noise 332ms (cache miss)
+159 silly packumentCache full:https://registry.npmjs.org/glsl-noise set size:undefined disposed:false
+160 silly fetch manifest camera-controls@^3.1.0
+161 silly packumentCache full:https://registry.npmjs.org/camera-controls cache-miss
+162 http fetch GET 200 https://registry.npmjs.org/tunnel-rat 318ms (cache miss)
+163 silly packumentCache full:https://registry.npmjs.org/tunnel-rat set size:undefined disposed:false
+164 silly fetch manifest troika-three-text@^0.52.4
+165 silly packumentCache full:https://registry.npmjs.org/troika-three-text cache-miss
+166 http fetch GET 200 https://registry.npmjs.org/troika-three-text 90ms (cache miss)
+167 silly packumentCache full:https://registry.npmjs.org/troika-three-text set size:undefined disposed:false
+168 silly fetch manifest @use-gesture/react@^10.3.1
+169 silly packumentCache full:https://registry.npmjs.org/@use-gesture%2freact cache-miss
+170 http fetch GET 200 https://registry.npmjs.org/three-stdlib 352ms (cache miss)
+171 silly packumentCache full:https://registry.npmjs.org/three-stdlib set size:undefined disposed:false
+172 silly fetch manifest @monogrid/gainmap-js@^3.0.6
+173 silly packumentCache full:https://registry.npmjs.org/@monogrid%2fgainmap-js cache-miss
+174 http fetch GET 200 https://registry.npmjs.org/@use-gesture%2freact 72ms (cache miss)
+175 silly packumentCache full:https://registry.npmjs.org/@use-gesture%2freact set size:undefined disposed:false
+176 silly fetch manifest @mediapipe/tasks-vision@0.10.17
+177 silly packumentCache full:https://registry.npmjs.org/@mediapipe%2ftasks-vision cache-miss
+178 http fetch GET 200 https://registry.npmjs.org/utility-types 344ms (cache miss)
+179 silly packumentCache full:https://registry.npmjs.org/utility-types set size:undefined disposed:false
+180 silly fetch manifest use-sync-external-store@^1.4.0
+181 silly packumentCache full:https://registry.npmjs.org/use-sync-external-store cache-miss
+182 http fetch GET 200 https://registry.npmjs.org/three-mesh-bvh 340ms (cache miss)
+183 silly packumentCache full:https://registry.npmjs.org/three-mesh-bvh set size:undefined disposed:false
+184 silly fetch manifest buffer@^6.0.3
+185 silly packumentCache full:https://registry.npmjs.org/buffer cache-miss
+186 http fetch GET 200 https://registry.npmjs.org/@babel%2fruntime 405ms (cache miss)
+187 silly packumentCache full:https://registry.npmjs.org/@babel%2fruntime set size:undefined disposed:false
+188 silly fetch manifest zustand@^5.0.3
+189 silly packumentCache full:https://registry.npmjs.org/zustand cache-miss
+190 http cache https://registry.npmjs.org/zustand 46ms (cache hit)
+191 silly packumentCache full:https://registry.npmjs.org/zustand set size:495355 disposed:false
+192 silly fetch manifest its-fine@^2.1.1
+193 silly packumentCache full:https://registry.npmjs.org/its-fine cache-miss
+194 http fetch GET 200 https://registry.npmjs.org/buffer 159ms (cache miss)
+195 silly packumentCache full:https://registry.npmjs.org/buffer set size:undefined disposed:false
+196 silly fetch manifest base64-js@^1.5.1
+197 silly packumentCache full:https://registry.npmjs.org/base64-js cache-miss
+198 http fetch GET 200 https://registry.npmjs.org/camera-controls 474ms (cache miss)
+199 silly packumentCache full:https://registry.npmjs.org/camera-controls set size:undefined disposed:false
+200 silly fetch manifest @types/webxr@*
+201 silly packumentCache full:https://registry.npmjs.org/@types%2fwebxr cache-miss
+202 http fetch GET 200 https://registry.npmjs.org/its-fine 73ms (cache miss)
+203 silly packumentCache full:https://registry.npmjs.org/its-fine set size:undefined disposed:false
+204 silly fetch manifest @babel/runtime@^7.17.8
+205 silly packumentCache full:https://registry.npmjs.org/@babel%2fruntime cache-miss
+206 http fetch GET 200 https://registry.npmjs.org/base64-js 53ms (cache miss)
+207 silly packumentCache full:https://registry.npmjs.org/base64-js set size:undefined disposed:false
+208 silly fetch manifest react-use-measure@^2.1.7
+209 silly packumentCache full:https://registry.npmjs.org/react-use-measure cache-miss
+210 http cache https://registry.npmjs.org/@babel%2fruntime 34ms (cache hit)
+211 silly packumentCache full:https://registry.npmjs.org/@babel%2fruntime set size:3727112 disposed:false
+212 silly fetch manifest use-sync-external-store@^1.4.0
+213 silly packumentCache full:https://registry.npmjs.org/use-sync-external-store cache-miss
+214 http fetch GET 200 https://registry.npmjs.org/@types%2fwebxr 129ms (cache miss)
+215 silly packumentCache full:https://registry.npmjs.org/@types%2fwebxr set size:undefined disposed:false
+216 silly fetch manifest react-use-measure@^2.1.7
+217 silly packumentCache full:https://registry.npmjs.org/react-use-measure cache-miss
+218 http fetch GET 200 https://registry.npmjs.org/react-use-measure 133ms (cache miss)
+219 silly packumentCache full:https://registry.npmjs.org/react-use-measure set size:undefined disposed:false
+220 silly fetch manifest use-sync-external-store@^1.4.0
+221 silly packumentCache full:https://registry.npmjs.org/use-sync-external-store cache-miss
+222 http fetch GET 200 https://registry.npmjs.org/react-use-measure 83ms (cache miss)
+223 silly packumentCache full:https://registry.npmjs.org/react-use-measure set size:undefined disposed:false
+224 http fetch GET 200 https://registry.npmjs.org/@mediapipe%2ftasks-vision 729ms (cache miss)
+225 silly packumentCache full:https://registry.npmjs.org/@mediapipe%2ftasks-vision set size:undefined disposed:false
+226 http fetch GET 200 https://registry.npmjs.org/@monogrid%2fgainmap-js 849ms (cache miss)
+227 silly packumentCache full:https://registry.npmjs.org/@monogrid%2fgainmap-js set size:undefined disposed:false
+228 http fetch GET 200 https://registry.npmjs.org/use-sync-external-store 823ms (cache miss)
+229 silly packumentCache full:https://registry.npmjs.org/use-sync-external-store set size:undefined disposed:false
+230 http fetch GET 200 https://registry.npmjs.org/use-sync-external-store 577ms (cache miss)
+231 silly packumentCache full:https://registry.npmjs.org/use-sync-external-store set size:undefined disposed:false
+232 http fetch GET 200 https://registry.npmjs.org/use-sync-external-store 525ms (cache miss)
+233 silly packumentCache full:https://registry.npmjs.org/use-sync-external-store set size:undefined disposed:false
+234 http fetch GET 200 https://registry.npmjs.org/hls.js 1789ms (cache miss)
+235 silly packumentCache full:https://registry.npmjs.org/hls.js set size:undefined disposed:false
+236 silly fetch manifest @types/three@>=0.134.0
+237 silly packumentCache full:https://registry.npmjs.org/@types%2fthree cache-miss
+238 http fetch GET 200 https://registry.npmjs.org/@types%2fthree 550ms (cache miss)
+239 silly packumentCache full:https://registry.npmjs.org/@types%2fthree set size:undefined disposed:false
+240 silly fetch manifest three@>=0.159
+241 silly packumentCache full:https://registry.npmjs.org/three cache-miss
+242 http cache https://registry.npmjs.org/three 8ms (cache hit)
+243 silly packumentCache full:https://registry.npmjs.org/three set size:946179 disposed:false
+244 silly fetch manifest @types/react@>=18.0.0
+245 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+246 http cache https://registry.npmjs.org/@types%2freact 12ms (cache hit)
+247 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:2672183 disposed:false
+248 silly fetch manifest immer@>=9.0.6
+249 silly packumentCache full:https://registry.npmjs.org/immer cache-miss
+250 http fetch GET 200 https://registry.npmjs.org/immer 55ms (cache miss)
+251 silly packumentCache full:https://registry.npmjs.org/immer set size:undefined disposed:false
+252 silly fetch manifest react@^19
+253 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+254 http cache https://registry.npmjs.org/react 33ms (cache hit)
+255 silly packumentCache full:https://registry.npmjs.org/react set size:7165577 disposed:false
+256 silly placeDep ROOT @babel/runtime@7.29.15 OK for: @react-three/drei@10.7.9 want: ^7.26.0
+257 silly placeDep ROOT @mediapipe/tasks-vision@0.10.17 OK for: @react-three/drei@10.7.9 want: 0.10.17
+258 silly placeDep ROOT @monogrid/gainmap-js@3.7.3 OK for: @react-three/drei@10.7.9 want: ^3.0.6
+259 silly placeDep ROOT @use-gesture/react@10.3.1 OK for: @react-three/drei@10.7.9 want: ^10.3.1
+260 silly placeDep ROOT camera-controls@3.1.2 OK for: @react-three/drei@10.7.9 want: ^3.1.0
+261 silly placeDep ROOT cross-env@7.0.3 OK for: @react-three/drei@10.7.9 want: ^7.0.3
+262 silly placeDep ROOT detect-gpu@5.0.70 OK for: @react-three/drei@10.7.9 want: ^5.0.56
+263 silly placeDep ROOT glsl-noise@0.0.0 OK for: @react-three/drei@10.7.9 want: ^0.0.0
+264 silly placeDep ROOT hls.js@1.7.4 OK for: @react-three/drei@10.7.9 want: ^1.5.17
+265 silly placeDep ROOT maath@0.10.8 OK for: @react-three/drei@10.7.9 want: ^0.10.8
+266 silly placeDep ROOT @types/three@0.187.0 OK for: maath@0.10.8 want: >=0.134.0
+267 silly placeDep ROOT meshline@3.3.1 OK for: @react-three/drei@10.7.9 want: ^3.3.1
+268 silly placeDep ROOT stats-gl@2.4.2 OK for: @react-three/drei@10.7.9 want: ^2.2.8
+269 silly placeDep ROOT stats.js@0.17.0 OK for: @react-three/drei@10.7.9 want: ^0.17.0
+270 silly placeDep ROOT suspend-react@0.1.3 OK for: @react-three/drei@10.7.9 want: ^0.1.3
+271 silly placeDep ROOT three-mesh-bvh@0.8.3 OK for: @react-three/drei@10.7.9 want: ^0.8.3
+272 silly placeDep ROOT three-stdlib@2.36.1 OK for: @react-three/drei@10.7.9 want: ^2.35.6
+273 silly placeDep ROOT troika-three-text@0.52.5 OK for: @react-three/drei@10.7.9 want: ^0.52.4
+274 silly placeDep ROOT tunnel-rat@0.1.2 OK for: @react-three/drei@10.7.9 want: ^0.1.2
+275 silly placeDep ROOT use-sync-external-store@1.7.0 OK for: @react-three/drei@10.7.9 want: ^1.4.0
+276 silly placeDep ROOT utility-types@3.11.0 OK for: @react-three/drei@10.7.9 want: ^3.11.0
+277 silly placeDep ROOT zustand@5.1.0 OK for: @react-three/drei@10.7.9 want: ^5.0.1
+278 silly fetch manifest promise-worker-transferable@^1.0.4
+279 silly packumentCache full:https://registry.npmjs.org/promise-worker-transferable cache-miss
+280 silly fetch manifest @use-gesture/core@10.3.1
+281 silly packumentCache full:https://registry.npmjs.org/@use-gesture%2fcore cache-miss
+282 silly fetch manifest cross-spawn@^7.0.1
+283 silly packumentCache full:https://registry.npmjs.org/cross-spawn cache-miss
+284 silly fetch manifest webgl-constants@^1.1.1
+285 silly packumentCache full:https://registry.npmjs.org/webgl-constants cache-miss
+286 silly fetch manifest fflate@~0.8.3
+287 silly packumentCache full:https://registry.npmjs.org/fflate cache-miss
+288 silly fetch manifest @types/webxr@>=0.5.17
+289 silly packumentCache full:https://registry.npmjs.org/@types%2fwebxr cache-miss
+290 silly fetch manifest meshoptimizer@~1.1.1
+291 silly packumentCache full:https://registry.npmjs.org/meshoptimizer cache-miss
+292 http cache https://registry.npmjs.org/@types%2fwebxr 10ms (cache hit)
+293 silly packumentCache full:https://registry.npmjs.org/@types%2fwebxr set size:64506 disposed:false
+294 silly fetch manifest @types/stats.js@*
+295 silly packumentCache full:https://registry.npmjs.org/@types%2fstats.js cache-miss
+296 http fetch GET 200 https://registry.npmjs.org/promise-worker-transferable 26ms (cache miss)
+297 silly packumentCache full:https://registry.npmjs.org/promise-worker-transferable set size:undefined disposed:false
+298 silly fetch manifest @tweenjs/tween.js@~23.1.3
+299 silly packumentCache full:https://registry.npmjs.org/@tweenjs%2ftween.js cache-miss
+300 http fetch GET 200 https://registry.npmjs.org/cross-spawn 55ms (cache miss)
+301 silly packumentCache full:https://registry.npmjs.org/cross-spawn set size:undefined disposed:false
+302 silly fetch manifest @dimforge/rapier3d-compat@~0.12.0
+303 silly packumentCache full:https://registry.npmjs.org/@dimforge%2frapier3d-compat cache-miss
+304 http fetch GET 200 https://registry.npmjs.org/meshoptimizer 58ms (cache miss)
+305 silly packumentCache full:https://registry.npmjs.org/meshoptimizer set size:undefined disposed:false
+306 silly fetch manifest three@^0.170.0
+307 silly packumentCache full:https://registry.npmjs.org/three cache-hit
+308 silly fetch manifest @types/draco3d@^1.4.0
+309 silly packumentCache full:https://registry.npmjs.org/@types%2fdraco3d cache-miss
+310 http fetch GET 200 https://registry.npmjs.org/@use-gesture%2fcore 68ms (cache miss)
+311 silly packumentCache full:https://registry.npmjs.org/@use-gesture%2fcore set size:undefined disposed:false
+312 silly fetch manifest @types/offscreencanvas@^2019.6.4
+313 silly packumentCache full:https://registry.npmjs.org/@types%2foffscreencanvas cache-miss
+314 http fetch GET 200 https://registry.npmjs.org/fflate 71ms (cache miss)
+315 silly packumentCache full:https://registry.npmjs.org/fflate set size:undefined disposed:false
+316 silly fetch manifest @types/webxr@^0.5.2
+317 silly packumentCache full:https://registry.npmjs.org/@types%2fwebxr cache-hit
+318 silly fetch manifest draco3d@^1.4.1
+319 silly packumentCache full:https://registry.npmjs.org/draco3d cache-miss
+320 http fetch GET 200 https://registry.npmjs.org/draco3d 29ms (cache miss)
+321 silly packumentCache full:https://registry.npmjs.org/draco3d set size:undefined disposed:false
+322 silly fetch manifest fflate@^0.6.9
+323 silly packumentCache full:https://registry.npmjs.org/fflate cache-miss
+324 http cache https://registry.npmjs.org/fflate 8ms (cache hit)
+325 silly packumentCache full:https://registry.npmjs.org/fflate set size:220550 disposed:false
+326 silly fetch manifest potpack@^1.0.1
+327 silly packumentCache full:https://registry.npmjs.org/potpack cache-miss
+328 http fetch GET 200 https://registry.npmjs.org/potpack 33ms (cache miss)
+329 silly packumentCache full:https://registry.npmjs.org/potpack set size:undefined disposed:false
+330 silly fetch manifest bidi-js@^1.0.2
+331 silly packumentCache full:https://registry.npmjs.org/bidi-js cache-miss
+332 http fetch GET 200 https://registry.npmjs.org/bidi-js 21ms (cache miss)
+333 silly packumentCache full:https://registry.npmjs.org/bidi-js set size:undefined disposed:false
+334 silly fetch manifest troika-three-utils@^0.52.5
+335 silly packumentCache full:https://registry.npmjs.org/troika-three-utils cache-miss
+336 http fetch GET 200 https://registry.npmjs.org/troika-three-utils 25ms (cache miss)
+337 silly packumentCache full:https://registry.npmjs.org/troika-three-utils set size:undefined disposed:false
+338 silly fetch manifest troika-worker-utils@^0.52.0
+339 silly packumentCache full:https://registry.npmjs.org/troika-worker-utils cache-miss
+340 http fetch GET 200 https://registry.npmjs.org/troika-worker-utils 24ms (cache miss)
+341 silly packumentCache full:https://registry.npmjs.org/troika-worker-utils set size:undefined disposed:false
+342 silly fetch manifest webgl-sdf-generator@1.1.1
+343 silly packumentCache full:https://registry.npmjs.org/webgl-sdf-generator cache-miss
+344 http fetch GET 200 https://registry.npmjs.org/webgl-sdf-generator 22ms (cache miss)
+345 silly packumentCache full:https://registry.npmjs.org/webgl-sdf-generator set size:undefined disposed:false
+346 silly fetch manifest zustand@^4.3.2
+347 silly packumentCache full:https://registry.npmjs.org/zustand cache-hit
+348 http fetch GET 200 https://registry.npmjs.org/webgl-constants 285ms (cache miss)
+349 silly packumentCache full:https://registry.npmjs.org/webgl-constants set size:undefined disposed:false
+350 http fetch GET 200 https://registry.npmjs.org/@types%2foffscreencanvas 301ms (cache miss)
+351 silly packumentCache full:https://registry.npmjs.org/@types%2foffscreencanvas set size:undefined disposed:false
+352 http fetch GET 200 https://registry.npmjs.org/@types%2fstats.js 554ms (cache miss)
+353 silly packumentCache full:https://registry.npmjs.org/@types%2fstats.js set size:undefined disposed:false
+354 http fetch GET 200 https://registry.npmjs.org/@tweenjs%2ftween.js 556ms (cache miss)
+355 silly packumentCache full:https://registry.npmjs.org/@tweenjs%2ftween.js set size:undefined disposed:false
+356 http fetch GET 200 https://registry.npmjs.org/@types%2fdraco3d 607ms (cache miss)
+357 silly packumentCache full:https://registry.npmjs.org/@types%2fdraco3d set size:undefined disposed:false
+358 http fetch GET 200 https://registry.npmjs.org/@dimforge%2frapier3d-compat 621ms (cache miss)
+359 silly packumentCache full:https://registry.npmjs.org/@dimforge%2frapier3d-compat set size:undefined disposed:false
+360 silly placeDep ROOT promise-worker-transferable@1.0.4 OK for: @monogrid/gainmap-js@3.7.3 want: ^1.0.4
+361 silly fetch manifest is-promise@^2.1.0
+362 silly packumentCache full:https://registry.npmjs.org/is-promise cache-miss
+363 silly fetch manifest lie@^3.0.2
+364 silly packumentCache full:https://registry.npmjs.org/lie cache-miss
+365 http fetch GET 200 https://registry.npmjs.org/is-promise 23ms (cache miss)
+366 silly packumentCache full:https://registry.npmjs.org/is-promise set size:undefined disposed:false
+367 http fetch GET 200 https://registry.npmjs.org/lie 25ms (cache miss)
+368 silly packumentCache full:https://registry.npmjs.org/lie set size:undefined disposed:false
+369 silly fetch manifest react@>=19 <19.4
+370 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+371 http cache https://registry.npmjs.org/react 24ms (cache hit)
+372 silly packumentCache full:https://registry.npmjs.org/react set size:7165577 disposed:false
+373 silly fetch manifest react-dom@>=19 <19.4
+374 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+375 http cache https://registry.npmjs.org/react-dom 62ms (cache hit)
+376 silly packumentCache full:https://registry.npmjs.org/react-dom set size:9691519 disposed:false
+377 silly placeDep ROOT @types/webxr@0.5.24 OK for: @react-three/fiber@9.8.2 want: *
+378 silly placeDep ROOT base64-js@1.5.1 OK for: @react-three/fiber@9.8.2 want: ^1.5.1
+379 silly placeDep ROOT buffer@6.0.3 OK for: @react-three/fiber@9.8.2 want: ^6.0.3
+380 silly placeDep ROOT its-fine@2.1.1 OK for: @react-three/fiber@9.8.2 want: ^2.1.1
+381 silly placeDep ROOT react-use-measure@2.1.7 OK for: @react-three/fiber@9.8.2 want: ^2.1.7
+382 silly fetch manifest ieee754@^1.2.1
+383 silly packumentCache full:https://registry.npmjs.org/ieee754 cache-miss
+384 silly fetch manifest @types/react-reconciler@^0.28.9
+385 silly packumentCache full:https://registry.npmjs.org/@types%2freact-reconciler cache-miss
+386 http fetch GET 200 https://registry.npmjs.org/@types%2freact-reconciler 39ms (cache miss)
+387 silly packumentCache full:https://registry.npmjs.org/@types%2freact-reconciler set size:undefined disposed:false
+388 http fetch GET 200 https://registry.npmjs.org/ieee754 42ms (cache miss)
+389 silly packumentCache full:https://registry.npmjs.org/ieee754 set size:undefined disposed:false
+390 silly placeDep ROOT @dimforge/rapier3d-compat@0.12.0 OK for: @types/three@0.187.0 want: ~0.12.0
+391 silly placeDep ROOT @tweenjs/tween.js@23.1.3 OK for: @types/three@0.187.0 want: ~23.1.3
+392 silly placeDep ROOT @types/stats.js@0.17.4 OK for: @types/three@0.187.0 want: *
+393 silly placeDep ROOT fflate@0.8.3 OK for: @types/three@0.187.0 want: ~0.8.3
+394 silly placeDep ROOT meshoptimizer@1.1.1 OK for: @types/three@0.187.0 want: ~1.1.1
+395 silly placeDep ROOT @use-gesture/core@10.3.1 OK for: @use-gesture/react@10.3.1 want: 10.3.1
+396 silly placeDep ROOT ieee754@1.2.1 OK for: buffer@6.0.3 want: ^1.2.1
+397 silly placeDep ROOT cross-spawn@7.0.6 OK for: cross-env@7.0.3 want: ^7.0.1
+398 silly fetch manifest which@^2.0.1
+399 silly packumentCache full:https://registry.npmjs.org/which cache-miss
+400 silly fetch manifest path-key@^3.1.0
+401 silly packumentCache full:https://registry.npmjs.org/path-key cache-miss
+402 silly fetch manifest shebang-command@^2.0.0
+403 silly packumentCache full:https://registry.npmjs.org/shebang-command cache-miss
+404 http fetch GET 200 https://registry.npmjs.org/which 28ms (cache miss)
+405 silly packumentCache full:https://registry.npmjs.org/which set size:undefined disposed:false
+406 http fetch GET 200 https://registry.npmjs.org/path-key 31ms (cache miss)
+407 silly packumentCache full:https://registry.npmjs.org/path-key set size:undefined disposed:false
+408 http fetch GET 200 https://registry.npmjs.org/shebang-command 32ms (cache miss)
+409 silly packumentCache full:https://registry.npmjs.org/shebang-command set size:undefined disposed:false
+410 silly placeDep ROOT path-key@3.1.1 OK for: cross-spawn@7.0.6 want: ^3.1.0
+411 silly placeDep ROOT shebang-command@2.0.0 OK for: cross-spawn@7.0.6 want: ^2.0.0
+412 silly placeDep ROOT which@2.0.2 OK for: cross-spawn@7.0.6 want: ^2.0.1
+413 silly fetch manifest shebang-regex@^3.0.0
+414 silly packumentCache full:https://registry.npmjs.org/shebang-regex cache-miss
+415 silly fetch manifest isexe@^2.0.0
+416 silly packumentCache full:https://registry.npmjs.org/isexe cache-miss
+417 http fetch GET 200 https://registry.npmjs.org/shebang-regex 23ms (cache miss)
+418 silly packumentCache full:https://registry.npmjs.org/shebang-regex set size:undefined disposed:false
+419 http fetch GET 200 https://registry.npmjs.org/isexe 25ms (cache miss)
+420 silly packumentCache full:https://registry.npmjs.org/isexe set size:undefined disposed:false
+421 silly placeDep ROOT webgl-constants@1.1.1 OK for: detect-gpu@5.0.70 want: ^1.1.1
+422 silly fetch manifest @types/react@*
+423 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+424 http cache https://registry.npmjs.org/@types%2freact 14ms (cache hit)
+425 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:2672183 disposed:false
+426 silly placeDep ROOT @types/react-reconciler@0.28.9 OK for: its-fine@2.1.1 want: ^0.28.9
+427 silly placeDep ROOT is-promise@2.2.2 OK for: promise-worker-transferable@1.0.4 want: ^2.1.0
+428 silly placeDep ROOT lie@3.3.0 OK for: promise-worker-transferable@1.0.4 want: ^3.0.2
+429 silly fetch manifest immediate@~3.0.5
+430 silly packumentCache full:https://registry.npmjs.org/immediate cache-miss
+431 http fetch GET 200 https://registry.npmjs.org/immediate 24ms (cache miss)
+432 silly packumentCache full:https://registry.npmjs.org/immediate set size:undefined disposed:false
+433 silly placeDep ROOT immediate@3.0.6 OK for: lie@3.3.0 want: ~3.0.5
+434 silly placeDep ROOT shebang-regex@3.0.0 OK for: shebang-command@2.0.0 want: ^3.0.0
+435 silly placeDep node_modules/stats-gl three@0.170.0 OK for: stats-gl@2.4.2 want: ^0.170.0
+436 silly placeDep ROOT @types/draco3d@1.4.10 OK for: three-stdlib@2.36.1 want: ^1.4.0
+437 silly placeDep ROOT @types/offscreencanvas@2019.7.3 OK for: three-stdlib@2.36.1 want: ^2019.6.4
+438 silly placeDep ROOT draco3d@1.5.9 OK for: three-stdlib@2.36.1 want: ^1.4.1
+439 silly placeDep node_modules/three-stdlib fflate@0.6.11 OK for: three-stdlib@2.36.1 want: ^0.6.9
+440 silly placeDep ROOT potpack@1.0.2 OK for: three-stdlib@2.36.1 want: ^1.0.1
+441 silly fetch manifest three@>=0.125.0
+442 silly packumentCache full:https://registry.npmjs.org/three cache-hit
+443 silly placeDep ROOT bidi-js@1.1.0 OK for: troika-three-text@0.52.5 want: ^1.0.2
+444 silly placeDep ROOT troika-three-utils@0.52.5 OK for: troika-three-text@0.52.5 want: ^0.52.5
+445 silly placeDep ROOT troika-worker-utils@0.52.0 OK for: troika-three-text@0.52.5 want: ^0.52.0
+446 silly placeDep ROOT webgl-sdf-generator@1.1.1 OK for: troika-three-text@0.52.5 want: 1.1.1
+447 silly fetch manifest require-from-string@^2.0.2
+448 silly packumentCache full:https://registry.npmjs.org/require-from-string cache-miss
+449 http fetch GET 200 https://registry.npmjs.org/require-from-string 32ms (cache miss)
+450 silly packumentCache full:https://registry.npmjs.org/require-from-string set size:undefined disposed:false
+451 silly placeDep ROOT require-from-string@2.0.2 OK for: bidi-js@1.1.0 want: ^2.0.2
+452 silly fetch manifest @types/react@>=16.8
+453 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+454 http cache https://registry.npmjs.org/@types%2freact 17ms (cache hit)
+455 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:2672183 disposed:false
+456 silly fetch manifest react@>=16.8
+457 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+458 http cache https://registry.npmjs.org/react 56ms (cache hit)
+459 silly packumentCache full:https://registry.npmjs.org/react set size:7165577 disposed:false
+460 silly placeDep node_modules/tunnel-rat zustand@4.5.7 OK for: tunnel-rat@0.1.2 want: ^4.3.2
+461 silly placeDep ROOT isexe@2.0.0 OK for: which@2.0.2 want: ^2.0.0
+462 silly reify moves {}
+463 silly audit bulk request {
+463 silly audit   '@alloc/quick-lru': [ '5.3.0' ],
+463 silly audit   '@emnapi/runtime': [ '1.11.3' ],
+463 silly audit   '@esbuild/aix-ppc64': [ '0.28.2' ],
+463 silly audit   '@esbuild/android-arm': [ '0.28.2' ],
+463 silly audit   '@esbuild/android-arm64': [ '0.28.2' ],
+463 silly audit   '@esbuild/android-x64': [ '0.28.2' ],
+463 silly audit   '@esbuild/darwin-arm64': [ '0.28.2' ],
+463 silly audit   '@esbuild/darwin-x64': [ '0.28.2' ],
+463 silly audit   '@esbuild/freebsd-arm64': [ '0.28.2' ],
+463 silly audit   '@esbuild/freebsd-x64': [ '0.28.2' ],
+463 silly audit   '@esbuild/linux-arm': [ '0.28.2' ],
+463 silly audit   '@esbuild/linux-arm64': [ '0.28.2' ],
+463 silly audit   '@esbuild/linux-ia32': [ '0.28.2' ],
+463 silly audit   '@esbuild/linux-loong64': [ '0.28.2' ],
+463 silly audit   '@esbuild/linux-mips64el': [ '0.28.2' ],
+463 silly audit   '@esbuild/linux-ppc64': [ '0.28.2' ],
+463 silly audit   '@esbuild/linux-riscv64': [ '0.28.2' ],
+463 silly audit   '@esbuild/linux-s390x': [ '0.28.2' ],
+463 silly audit   '@esbuild/linux-x64': [ '0.28.2' ],
+463 silly audit   '@esbuild/netbsd-arm64': [ '0.28.2' ],
+463 silly audit   '@esbuild/netbsd-x64': [ '0.28.2' ],
+463 silly audit   '@esbuild/openbsd-arm64': [ '0.28.2' ],
+463 silly audit   '@esbuild/openbsd-x64': [ '0.28.2' ],
+463 silly audit   '@esbuild/openharmony-arm64': [ '0.28.2' ],
+463 silly audit   '@esbuild/sunos-x64': [ '0.28.2' ],
+463 silly audit   '@esbuild/win32-arm64': [ '0.28.2' ],
+463 silly audit   '@esbuild/win32-ia32': [ '0.28.2' ],
+463 silly audit   '@esbuild/win32-x64': [ '0.28.2' ],
+463 silly audit   '@fontsource/inter': [ '5.3.0' ],
+463 silly audit   '@fontsource/manrope': [ '5.3.0' ],
+463 silly audit   '@hookform/resolvers': [ '5.9.2' ],
+463 silly audit   '@img/colour': [ '1.1.0' ],
+463 silly audit   '@img/sharp-darwin-arm64': [ '0.35.5' ],
+463 silly audit   '@img/sharp-darwin-x64': [ '0.35.5' ],
+463 silly audit   '@img/sharp-freebsd-wasm32': [ '0.35.5' ],
+463 silly audit   '@img/sharp-libvips-darwin-arm64': [ '1.3.4' ],
+463 silly audit   '@img/sharp-libvips-darwin-x64': [ '1.3.4' ],
+463 silly audit   '@img/sharp-libvips-linux-arm': [ '1.3.4' ],
+463 silly audit   '@img/sharp-libvips-linux-arm64': [ '1.3.4' ],
+463 silly audit   '@img/sharp-libvips-linux-ppc64': [ '1.3.4' ],
+463 silly audit   '@img/sharp-libvips-linux-riscv64': [ '1.3.4' ],
+463 silly audit   '@img/sharp-libvips-linux-s390x': [ '1.3.4' ],
+463 silly audit   '@img/sharp-libvips-linux-x64': [ '1.3.4' ],
+463 silly audit   '@img/sharp-libvips-linuxmusl-arm64': [ '1.3.4' ],
+463 silly audit   '@img/sharp-libvips-linuxmusl-x64': [ '1.3.4' ],
+463 silly audit   '@img/sharp-linux-arm': [ '0.35.5' ],
+463 silly audit   '@img/sharp-linux-arm64': [ '0.35.5' ],
+463 silly audit   '@img/sharp-linux-ppc64': [ '0.35.5' ],
+463 silly audit   '@img/sharp-linux-riscv64': [ '0.35.5' ],
+463 silly audit   '@img/sharp-linux-s390x': [ '0.35.5' ],
+463 silly audit   '@img/sharp-linux-x64': [ '0.35.5' ],
+463 silly audit   '@img/sharp-linuxmusl-arm64': [ '0.35.5' ],
+463 silly audit   '@img/sharp-linuxmusl-x64': [ '0.35.5' ],
+463 silly audit   '@img/sharp-wasm32': [ '0.35.5' ],
+463 silly audit   '@img/sharp-webcontainers-wasm32': [ '0.35.5' ],
+463 silly audit   '@img/sharp-win32-arm64': [ '0.35.5' ],
+463 silly audit   '@img/sharp-win32-ia32': [ '0.35.5' ],
+463 silly audit   '@img/sharp-win32-x64': [ '0.35.5' ],
+463 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+463 silly audit   '@jridgewell/remapping': [ '2.3.5' ],
+463 silly audit   '@jridgewell/resolve-uri': [ '3.1.3' ],
+463 silly audit   '@jridgewell/sourcemap-codec': [ '1.6.0' ],
+463 silly audit   '@jridgewell/trace-mapping': [ '0.3.31' ],
+463 silly audit   '@next/env': [ '16.4.6' ],
+463 silly audit   '@next/swc-darwin-arm64': [ '16.4.6' ],
+463 silly audit   '@next/swc-darwin-x64': [ '16.4.6' ],
+463 silly audit   '@next/swc-linux-arm64-gnu': [ '16.4.6' ],
+463 silly audit   '@next/swc-linux-arm64-musl': [ '16.4.6' ],
+463 silly audit   '@next/swc-linux-x64-gnu': [ '16.4.6' ],
+463 silly audit   '@next/swc-linux-x64-musl': [ '16.4.6' ],
+463 silly audit   '@next/swc-win32-arm64-msvc': [ '16.4.6' ],
+463 silly audit   '@next/swc-win32-x64-msvc': [ '16.4.6' ],
+463 silly audit   '@playwright/test': [ '1.65.1' ],
+463 silly audit   '@standard-schema/utils': [ '0.3.0' ],
+463 silly audit   '@swc/helpers': [ '0.5.23' ],
+463 silly audit   '@tailwindcss/node': [ '4.3.5' ],
+463 silly audit   '@tailwindcss/oxide': [ '4.3.5' ],
+463 silly audit   '@tailwindcss/oxide-android-arm64': [ '4.3.5' ],
+463 silly audit   '@tailwindcss/oxide-darwin-arm64': [ '4.3.5' ],
+463 silly audit   '@tailwindcss/oxide-darwin-x64': [ '4.3.5' ],
+463 silly audit   '@tailwindcss/oxide-freebsd-x64': [ '4.3.5' ],
+463 silly audit   '@tailwindcss/oxide-linux-arm-gnueabihf': [ '4.3.5' ],
+463 silly audit   '@tailwindcss/oxide-linux-arm64-gnu': [ '4.3.5' ],
+463 silly audit   '@tailwindcss/oxide-linux-arm64-musl': [ '4.3.5' ],
+463 silly audit   '@tailwindcss/oxide-linux-x64-gnu': [ '4.3.5' ],
+463 silly audit   '@tailwindcss/oxide-linux-x64-musl': [ '4.3.5' ],
+463 silly audit   '@tailwindcss/oxide-wasm32-wasi': [ '4.3.5' ],
+463 silly audit   tslib: [ '2.9.1', '2.8.1' ],
+463 silly audit   '@tailwindcss/oxide-win32-arm64-msvc': [ '4.3.5' ],
+463 silly audit   '@tailwindcss/oxide-win32-x64-msvc': [ '4.3.5' ],
+463 silly audit   '@tailwindcss/postcss': [ '4.3.5' ],
+463 silly audit   '@types/node': [ '22.20.5' ],
+463 silly audit   '@types/react': [ '19.3.0' ],
+463 silly audit   '@types/react-dom': [ '19.3.0' ],
+463 silly audit   'baseline-browser-mapping': [ '2.11.38' ],
+463 silly audit   'caniuse-lite': [ '1.0.30001826' ],
+463 silly audit   'client-only': [ '0.0.1' ],
+463 silly audit   csstype: [ '3.2.4' ],
+463 silly audit   'detect-libc': [ '2.1.2' ],
+463 silly audit   'enhanced-resolve': [ '5.27.0' ],
+463 silly audit   esbuild: [ '0.28.2' ],
+463 silly audit   'framer-motion': [ '12.43.0' ],
+463 silly audit   fsevents: [ '2.3.3' ],
+463 silly audit   'graceful-fs': [ '4.2.12' ],
+463 silly audit   jiti: [ '2.7.0' ],
+463 silly audit   lightningcss: [ '1.33.0' ],
+463 silly audit   'lightningcss-android-arm64': [ '1.33.0' ],
+463 silly audit   'lightningcss-darwin-arm64': [ '1.33.0' ],
+463 silly audit   'lightningcss-darwin-x64': [ '1.33.0' ],
+463 silly audit   'lightningcss-freebsd-x64': [ '1.33.0' ],
+463 silly audit   'lightningcss-linux-arm-gnueabihf': [ '1.33.0' ],
+463 silly audit   'lightningcss-linux-arm64-gnu': [ '1.33.0' ],
+463 silly audit   'lightningcss-linux-arm64-musl': [ '1.33.0' ],
+463 silly audit   'lightningcss-linux-x64-gnu': [ '1.33.0' ],
+463 silly audit   'lightningcss-linux-x64-musl': [ '1.33.0' ],
+463 silly audit   'lightningcss-win32-arm64-msvc': [ '1.33.0' ],
+463 silly audit   'lightningcss-win32-x64-msvc': [ '1.33.0' ],
+463 silly audit   'lucide-react': [ '0.468.0' ],
+463 silly audit   'magic-string': [ '1.4.5' ],
+463 silly audit   'motion-dom': [ '12.43.0' ],
+463 silly audit   'motion-utils': [ '12.39.0' ],
+463 silly audit   nanoid: [ '3.3.20' ],
+463 silly audit   next: [ '16.4.6' ],
+463 silly audit   postcss: [ '8.5.23', '8.5.33' ],
+463 silly audit   picocolors: [ '1.1.1' ],
+463 silly audit   playwright: [ '1.65.1' ],
+463 silly audit   'playwright-core': [ '1.65.1' ],
+463 silly audit   react: [ '19.3.1' ],
+463 silly audit   'react-dom': [ '19.3.1' ],
+463 silly audit   'react-hook-form': [ '7.92.0' ],
+463 silly audit   scheduler: [ '0.28.0' ],
+463 silly audit   semver: [ '7.8.6' ],
+463 silly audit   sharp: [ '0.35.5' ],
+463 silly audit   'source-map-js': [ '1.2.4' ],
+463 silly audit   'styled-jsx': [ '5.1.6' ],
+463 silly audit   tailwindcss: [ '4.3.5' ],
+463 silly audit   tapable: [ '2.3.4' ],
+463 silly audit   tsx: [ '4.23.15' ],
+463 silly audit   typescript: [ '5.9.3' ],
+463 silly audit   'undici-types': [ '6.21.0' ],
+463 silly audit   zod: [ '4.6.7' ],
+463 silly audit   '@fontsource/playfair-display': [ '5.3.0' ],
+463 silly audit   '@react-three/drei': [ '10.7.9' ],
+463 silly audit   '@react-three/fiber': [ '9.8.2' ],
+463 silly audit   three: [ '0.187.0', '0.170.0' ],
+463 silly audit   '@babel/runtime': [ '7.29.15' ],
+463 silly audit   '@mediapipe/tasks-vision': [ '0.10.17' ],
+463 silly audit   '@monogrid/gainmap-js': [ '3.7.3' ],
+463 silly audit   '@use-gesture/react': [ '10.3.1' ],
+463 silly audit   'camera-controls': [ '3.1.2' ],
+463 silly audit   'cross-env': [ '7.0.3' ],
+463 silly audit   'detect-gpu': [ '5.0.70' ],
+463 silly audit   'glsl-noise': [ '0.0.0' ],
+463 silly audit   'hls.js': [ '1.7.4' ],
+463 silly audit   maath: [ '0.10.8' ],
+463 silly audit   '@types/three': [ '0.187.0' ],
+463 silly audit   meshline: [ '3.3.1' ],
+463 silly audit   'stats-gl': [ '2.4.2' ],
+463 silly audit   'stats.js': [ '0.17.0' ],
+463 silly audit   'suspend-react': [ '0.1.3' ],
+463 silly audit   'three-mesh-bvh': [ '0.8.3' ],
+463 silly audit   'three-stdlib': [ '2.36.1' ],
+463 silly audit   'troika-three-text': [ '0.52.5' ],
+463 silly audit   'tunnel-rat': [ '0.1.2' ],
+463 silly audit   'use-sync-external-store': [ '1.7.0' ],
+463 silly audit   'utility-types': [ '3.11.0' ],
+463 silly audit   zustand: [ '5.1.0', '4.5.7' ],
+463 silly audit   'promise-worker-transferable': [ '1.0.4' ],
+463 silly audit   '@types/webxr': [ '0.5.24' ],
+463 silly audit   'base64-js': [ '1.5.1' ],
+463 silly audit   buffer: [ '6.0.3' ],
+463 silly audit   'its-fine': [ '2.1.1' ],
+463 silly audit   'react-use-measure': [ '2.1.7' ],
+463 silly audit   '@dimforge/rapier3d-compat': [ '0.12.0' ],
+463 silly audit   '@tweenjs/tween.js': [ '23.1.3' ],
+463 silly audit   '@types/stats.js': [ '0.17.4' ],
+463 silly audit   fflate: [ '0.8.3', '0.6.11' ],
+463 silly audit   meshoptimizer: [ '1.1.1' ],
+463 silly audit   '@use-gesture/core': [ '10.3.1' ],
+463 silly audit   ieee754: [ '1.2.1' ],
+463 silly audit   'cross-spawn': [ '7.0.6' ],
+463 silly audit   'path-key': [ '3.1.1' ],
+463 silly audit   'shebang-command': [ '2.0.0' ],
+463 silly audit   which: [ '2.0.2' ],
+463 silly audit   'webgl-constants': [ '1.1.1' ],
+463 silly audit   '@types/react-reconciler': [ '0.28.9' ],
+463 silly audit   'is-promise': [ '2.2.2' ],
+463 silly audit   lie: [ '3.3.0' ],
+463 silly audit   immediate: [ '3.0.6' ],
+463 silly audit   'shebang-regex': [ '3.0.0' ],
+463 silly audit   '@types/draco3d': [ '1.4.10' ],
+463 silly audit   '@types/offscreencanvas': [ '2019.7.3' ],
+463 silly audit   draco3d: [ '1.5.9' ],
+463 silly audit   potpack: [ '1.0.2' ],
+463 silly audit   'bidi-js': [ '1.1.0' ],
+463 silly audit   'troika-three-utils': [ '0.52.5' ],
+463 silly audit   'troika-worker-utils': [ '0.52.0' ],
+463 silly audit   'webgl-sdf-generator': [ '1.1.1' ],
+463 silly audit   'require-from-string': [ '2.0.2' ],
+463 silly audit   isexe: [ '2.0.0' ],
+463 silly audit   '@emnapi/core': [ '1.11.3' ],
+463 silly audit   '@emnapi/wasi-threads': [ '1.2.3' ],
+463 silly audit   '@napi-rs/wasm-runtime': [ '1.2.2' ],
+463 silly audit   '@tybys/wasm-util': [ '0.10.3' ]
+463 silly audit }
+464 http cache webgl-sdf-generator@https://registry.npmjs.org/webgl-sdf-generator/-/webgl-sdf-generator-1.1.1.tgz 0ms (cache hit)
+465 http cache troika-worker-utils@https://registry.npmjs.org/troika-worker-utils/-/troika-worker-utils-0.52.0.tgz 0ms (cache hit)
+466 http cache require-from-string@https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz 0ms (cache hit)
+467 http cache troika-three-utils@https://registry.npmjs.org/troika-three-utils/-/troika-three-utils-0.52.5.tgz 0ms (cache hit)
+468 http cache @types/offscreencanvas@https://registry.npmjs.org/@types/offscreencanvas/-/offscreencanvas-2019.7.3.tgz 0ms (cache hit)
+469 http cache bidi-js@https://registry.npmjs.org/bidi-js/-/bidi-js-1.1.0.tgz 0ms (cache hit)
+470 http cache isexe@https://registry.npmjs.org/isexe/-/isexe-2.0.0.tgz 0ms (cache hit)
+471 http cache potpack@https://registry.npmjs.org/potpack/-/potpack-1.0.2.tgz 0ms (cache hit)
+472 http cache @types/draco3d@https://registry.npmjs.org/@types/draco3d/-/draco3d-1.4.10.tgz 0ms (cache hit)
+473 http cache immediate@https://registry.npmjs.org/immediate/-/immediate-3.0.6.tgz 0ms (cache hit)
+474 http cache draco3d@https://registry.npmjs.org/draco3d/-/draco3d-1.5.9.tgz 0ms (cache hit)
+475 http cache lie@https://registry.npmjs.org/lie/-/lie-3.3.0.tgz 0ms (cache hit)
+476 http cache shebang-regex@https://registry.npmjs.org/shebang-regex/-/shebang-regex-3.0.0.tgz 0ms (cache hit)
+477 http cache is-promise@https://registry.npmjs.org/is-promise/-/is-promise-2.2.2.tgz 0ms (cache hit)
+478 http cache webgl-constants@https://registry.npmjs.org/webgl-constants/-/webgl-constants-1.1.1.tgz 0ms (cache hit)
+479 http cache @types/react-reconciler@https://registry.npmjs.org/@types/react-reconciler/-/react-reconciler-0.28.9.tgz 0ms (cache hit)
+480 http cache shebang-command@https://registry.npmjs.org/shebang-command/-/shebang-command-2.0.0.tgz 0ms (cache hit)
+481 http cache which@https://registry.npmjs.org/which/-/which-2.0.2.tgz 0ms (cache hit)
+482 http cache path-key@https://registry.npmjs.org/path-key/-/path-key-3.1.1.tgz 0ms (cache hit)
+483 http cache cross-spawn@https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.0.6.tgz 0ms (cache hit)
+484 http cache @use-gesture/core@https://registry.npmjs.org/@use-gesture/core/-/core-10.3.1.tgz 0ms (cache hit)
+485 http cache ieee754@https://registry.npmjs.org/ieee754/-/ieee754-1.2.1.tgz 0ms (cache hit)
+486 http cache meshoptimizer@https://registry.npmjs.org/meshoptimizer/-/meshoptimizer-1.1.1.tgz 0ms (cache hit)
+487 http cache fflate@https://registry.npmjs.org/fflate/-/fflate-0.8.3.tgz 0ms (cache hit)
+488 http cache @types/stats.js@https://registry.npmjs.org/@types/stats.js/-/stats.js-0.17.4.tgz 0ms (cache hit)
+489 http cache @tweenjs/tween.js@https://registry.npmjs.org/@tweenjs/tween.js/-/tween.js-23.1.3.tgz 0ms (cache hit)
+490 http cache its-fine@https://registry.npmjs.org/its-fine/-/its-fine-2.1.1.tgz 0ms (cache hit)
+491 http cache @dimforge/rapier3d-compat@https://registry.npmjs.org/@dimforge/rapier3d-compat/-/rapier3d-compat-0.12.0.tgz 1ms (cache hit)
+492 http cache @types/webxr@https://registry.npmjs.org/@types/webxr/-/webxr-0.5.24.tgz 0ms (cache hit)
+493 http cache react-use-measure@https://registry.npmjs.org/react-use-measure/-/react-use-measure-2.1.7.tgz 0ms (cache hit)
+494 http cache buffer@https://registry.npmjs.org/buffer/-/buffer-6.0.3.tgz 0ms (cache hit)
+495 http cache base64-js@https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz 0ms (cache hit)
+496 http cache promise-worker-transferable@https://registry.npmjs.org/promise-worker-transferable/-/promise-worker-transferable-1.0.4.tgz 0ms (cache hit)
+497 http cache zustand@https://registry.npmjs.org/zustand/-/zustand-5.1.0.tgz 0ms (cache hit)
+498 http cache utility-types@https://registry.npmjs.org/utility-types/-/utility-types-3.11.0.tgz 0ms (cache hit)
+499 http cache tunnel-rat@https://registry.npmjs.org/tunnel-rat/-/tunnel-rat-0.1.2.tgz 0ms (cache hit)
+500 http cache troika-three-text@https://registry.npmjs.org/troika-three-text/-/troika-three-text-0.52.5.tgz 0ms (cache hit)
+501 http cache use-sync-external-store@https://registry.npmjs.org/use-sync-external-store/-/use-sync-external-store-1.7.0.tgz 0ms (cache hit)
+502 http cache three-stdlib@https://registry.npmjs.org/three-stdlib/-/three-stdlib-2.36.1.tgz 0ms (cache hit)
+503 http cache three-mesh-bvh@https://registry.npmjs.org/three-mesh-bvh/-/three-mesh-bvh-0.8.3.tgz 0ms (cache hit)
+504 http cache suspend-react@https://registry.npmjs.org/suspend-react/-/suspend-react-0.1.3.tgz 0ms (cache hit)
+505 http cache stats.js@https://registry.npmjs.org/stats.js/-/stats.js-0.17.0.tgz 0ms (cache hit)
+506 http cache @types/three@https://registry.npmjs.org/@types/three/-/three-0.187.0.tgz 0ms (cache hit)
+507 http cache stats-gl@https://registry.npmjs.org/stats-gl/-/stats-gl-2.4.2.tgz 0ms (cache hit)
+508 http cache meshline@https://registry.npmjs.org/meshline/-/meshline-3.3.1.tgz 0ms (cache hit)
+509 http cache maath@https://registry.npmjs.org/maath/-/maath-0.10.8.tgz 0ms (cache hit)
+510 http cache glsl-noise@https://registry.npmjs.org/glsl-noise/-/glsl-noise-0.0.0.tgz 0ms (cache hit)
+511 http cache hls.js@https://registry.npmjs.org/hls.js/-/hls.js-1.7.4.tgz 0ms (cache hit)
+512 http cache detect-gpu@https://registry.npmjs.org/detect-gpu/-/detect-gpu-5.0.70.tgz 0ms (cache hit)
+513 http cache cross-env@https://registry.npmjs.org/cross-env/-/cross-env-7.0.3.tgz 0ms (cache hit)
+514 http cache @use-gesture/react@https://registry.npmjs.org/@use-gesture/react/-/react-10.3.1.tgz 0ms (cache hit)
+515 http cache @monogrid/gainmap-js@https://registry.npmjs.org/@monogrid/gainmap-js/-/gainmap-js-3.7.3.tgz 0ms (cache hit)
+516 http cache three@https://registry.npmjs.org/three/-/three-0.187.0.tgz 0ms (cache hit)
+517 http cache camera-controls@https://registry.npmjs.org/camera-controls/-/camera-controls-3.1.2.tgz 0ms (cache hit)
+518 http cache @babel/runtime@https://registry.npmjs.org/@babel/runtime/-/runtime-7.29.15.tgz 0ms (cache hit)
+519 http cache @mediapipe/tasks-vision@https://registry.npmjs.org/@mediapipe/tasks-vision/-/tasks-vision-0.10.17.tgz 0ms (cache hit)
+520 http cache @react-three/fiber@https://registry.npmjs.org/@react-three/fiber/-/fiber-9.8.2.tgz 0ms (cache hit)
+521 http cache @fontsource/playfair-display@https://registry.npmjs.org/@fontsource/playfair-display/-/playfair-display-5.3.0.tgz 0ms (cache hit)
+522 http cache @react-three/drei@https://registry.npmjs.org/@react-three/drei/-/drei-10.7.9.tgz 0ms (cache hit)
+523 http cache fflate@https://registry.npmjs.org/fflate/-/fflate-0.6.11.tgz 0ms (cache hit)
+524 http cache zustand@https://registry.npmjs.org/zustand/-/zustand-4.5.7.tgz 0ms (cache hit)
+525 silly tarball no local data for webgl-sdf-generator@https://registry.npmjs.org/webgl-sdf-generator/-/webgl-sdf-generator-1.1.1.tgz. Extracting by manifest.
+526 silly tarball no local data for troika-worker-utils@https://registry.npmjs.org/troika-worker-utils/-/troika-worker-utils-0.52.0.tgz. Extracting by manifest.
+527 silly tarball no local data for require-from-string@https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz. Extracting by manifest.
+528 silly tarball no local data for troika-three-utils@https://registry.npmjs.org/troika-three-utils/-/troika-three-utils-0.52.5.tgz. Extracting by manifest.
+529 silly tarball no local data for @types/offscreencanvas@https://registry.npmjs.org/@types/offscreencanvas/-/offscreencanvas-2019.7.3.tgz. Extracting by manifest.
+530 silly tarball no local data for bidi-js@https://registry.npmjs.org/bidi-js/-/bidi-js-1.1.0.tgz. Extracting by manifest.
+531 http cache three@https://registry.npmjs.org/three/-/three-0.170.0.tgz 0ms (cache hit)
+532 silly tarball no local data for isexe@https://registry.npmjs.org/isexe/-/isexe-2.0.0.tgz. Extracting by manifest.
+533 silly tarball no local data for potpack@https://registry.npmjs.org/potpack/-/potpack-1.0.2.tgz. Extracting by manifest.
+534 silly tarball no local data for @types/draco3d@https://registry.npmjs.org/@types/draco3d/-/draco3d-1.4.10.tgz. Extracting by manifest.
+535 silly tarball no local data for immediate@https://registry.npmjs.org/immediate/-/immediate-3.0.6.tgz. Extracting by manifest.
+536 silly tarball no local data for draco3d@https://registry.npmjs.org/draco3d/-/draco3d-1.5.9.tgz. Extracting by manifest.
+537 silly tarball no local data for lie@https://registry.npmjs.org/lie/-/lie-3.3.0.tgz. Extracting by manifest.
+538 silly tarball no local data for shebang-regex@https://registry.npmjs.org/shebang-regex/-/shebang-regex-3.0.0.tgz. Extracting by manifest.
+539 silly tarball no local data for is-promise@https://registry.npmjs.org/is-promise/-/is-promise-2.2.2.tgz. Extracting by manifest.
+540 silly tarball no local data for webgl-constants@https://registry.npmjs.org/webgl-constants/-/webgl-constants-1.1.1.tgz. Extracting by manifest.
+541 silly tarball no local data for @types/react-reconciler@https://registry.npmjs.org/@types/react-reconciler/-/react-reconciler-0.28.9.tgz. Extracting by manifest.
+542 silly tarball no local data for shebang-command@https://registry.npmjs.org/shebang-command/-/shebang-command-2.0.0.tgz. Extracting by manifest.
+543 silly tarball no local data for which@https://registry.npmjs.org/which/-/which-2.0.2.tgz. Extracting by manifest.
+544 silly tarball no local data for path-key@https://registry.npmjs.org/path-key/-/path-key-3.1.1.tgz. Extracting by manifest.
+545 silly tarball no local data for cross-spawn@https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.0.6.tgz. Extracting by manifest.
+546 silly tarball no local data for @use-gesture/core@https://registry.npmjs.org/@use-gesture/core/-/core-10.3.1.tgz. Extracting by manifest.
+547 silly tarball no local data for ieee754@https://registry.npmjs.org/ieee754/-/ieee754-1.2.1.tgz. Extracting by manifest.
+548 silly tarball no local data for meshoptimizer@https://registry.npmjs.org/meshoptimizer/-/meshoptimizer-1.1.1.tgz. Extracting by manifest.
+549 silly tarball no local data for fflate@https://registry.npmjs.org/fflate/-/fflate-0.8.3.tgz. Extracting by manifest.
+550 silly tarball no local data for @types/stats.js@https://registry.npmjs.org/@types/stats.js/-/stats.js-0.17.4.tgz. Extracting by manifest.
+551 silly tarball no local data for @tweenjs/tween.js@https://registry.npmjs.org/@tweenjs/tween.js/-/tween.js-23.1.3.tgz. Extracting by manifest.
+552 silly tarball no local data for its-fine@https://registry.npmjs.org/its-fine/-/its-fine-2.1.1.tgz. Extracting by manifest.
+553 silly tarball no local data for @dimforge/rapier3d-compat@https://registry.npmjs.org/@dimforge/rapier3d-compat/-/rapier3d-compat-0.12.0.tgz. Extracting by manifest.
+554 silly tarball no local data for @types/webxr@https://registry.npmjs.org/@types/webxr/-/webxr-0.5.24.tgz. Extracting by manifest.
+555 silly tarball no local data for react-use-measure@https://registry.npmjs.org/react-use-measure/-/react-use-measure-2.1.7.tgz. Extracting by manifest.
+556 silly tarball no local data for buffer@https://registry.npmjs.org/buffer/-/buffer-6.0.3.tgz. Extracting by manifest.
+557 silly tarball no local data for base64-js@https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz. Extracting by manifest.
+558 silly tarball no local data for promise-worker-transferable@https://registry.npmjs.org/promise-worker-transferable/-/promise-worker-transferable-1.0.4.tgz. Extracting by manifest.
+559 silly tarball no local data for zustand@https://registry.npmjs.org/zustand/-/zustand-5.1.0.tgz. Extracting by manifest.
+560 silly tarball no local data for utility-types@https://registry.npmjs.org/utility-types/-/utility-types-3.11.0.tgz. Extracting by manifest.
+561 silly tarball no local data for tunnel-rat@https://registry.npmjs.org/tunnel-rat/-/tunnel-rat-0.1.2.tgz. Extracting by manifest.
+562 silly tarball no local data for troika-three-text@https://registry.npmjs.org/troika-three-text/-/troika-three-text-0.52.5.tgz. Extracting by manifest.
+563 silly tarball no local data for use-sync-external-store@https://registry.npmjs.org/use-sync-external-store/-/use-sync-external-store-1.7.0.tgz. Extracting by manifest.
+564 silly tarball no local data for three-stdlib@https://registry.npmjs.org/three-stdlib/-/three-stdlib-2.36.1.tgz. Extracting by manifest.
+565 silly tarball no local data for three-mesh-bvh@https://registry.npmjs.org/three-mesh-bvh/-/three-mesh-bvh-0.8.3.tgz. Extracting by manifest.
+566 silly tarball no local data for suspend-react@https://registry.npmjs.org/suspend-react/-/suspend-react-0.1.3.tgz. Extracting by manifest.
+567 silly tarball no local data for stats.js@https://registry.npmjs.org/stats.js/-/stats.js-0.17.0.tgz. Extracting by manifest.
+568 silly tarball no local data for @types/three@https://registry.npmjs.org/@types/three/-/three-0.187.0.tgz. Extracting by manifest.
+569 silly tarball no local data for stats-gl@https://registry.npmjs.org/stats-gl/-/stats-gl-2.4.2.tgz. Extracting by manifest.
+570 silly tarball no local data for meshline@https://registry.npmjs.org/meshline/-/meshline-3.3.1.tgz. Extracting by manifest.
+571 silly tarball no local data for maath@https://registry.npmjs.org/maath/-/maath-0.10.8.tgz. Extracting by manifest.
+572 silly tarball no local data for glsl-noise@https://registry.npmjs.org/glsl-noise/-/glsl-noise-0.0.0.tgz. Extracting by manifest.
+573 silly tarball no local data for hls.js@https://registry.npmjs.org/hls.js/-/hls.js-1.7.4.tgz. Extracting by manifest.
+574 silly tarball no local data for detect-gpu@https://registry.npmjs.org/detect-gpu/-/detect-gpu-5.0.70.tgz. Extracting by manifest.
+575 silly tarball no local data for cross-env@https://registry.npmjs.org/cross-env/-/cross-env-7.0.3.tgz. Extracting by manifest.
+576 silly tarball no local data for @use-gesture/react@https://registry.npmjs.org/@use-gesture/react/-/react-10.3.1.tgz. Extracting by manifest.
+577 silly tarball no local data for @monogrid/gainmap-js@https://registry.npmjs.org/@monogrid/gainmap-js/-/gainmap-js-3.7.3.tgz. Extracting by manifest.
+578 silly tarball no local data for three@https://registry.npmjs.org/three/-/three-0.187.0.tgz. Extracting by manifest.
+579 silly tarball no local data for camera-controls@https://registry.npmjs.org/camera-controls/-/camera-controls-3.1.2.tgz. Extracting by manifest.
+580 silly tarball no local data for @babel/runtime@https://registry.npmjs.org/@babel/runtime/-/runtime-7.29.15.tgz. Extracting by manifest.
+581 silly tarball no local data for @mediapipe/tasks-vision@https://registry.npmjs.org/@mediapipe/tasks-vision/-/tasks-vision-0.10.17.tgz. Extracting by manifest.
+582 silly tarball no local data for @react-three/fiber@https://registry.npmjs.org/@react-three/fiber/-/fiber-9.8.2.tgz. Extracting by manifest.
+583 silly tarball no local data for @fontsource/playfair-display@https://registry.npmjs.org/@fontsource/playfair-display/-/playfair-display-5.3.0.tgz. Extracting by manifest.
+584 silly tarball no local data for @react-three/drei@https://registry.npmjs.org/@react-three/drei/-/drei-10.7.9.tgz. Extracting by manifest.
+585 silly tarball no local data for fflate@https://registry.npmjs.org/fflate/-/fflate-0.6.11.tgz. Extracting by manifest.
+586 silly tarball no local data for zustand@https://registry.npmjs.org/zustand/-/zustand-4.5.7.tgz. Extracting by manifest.
+587 silly tarball no local data for three@https://registry.npmjs.org/three/-/three-0.170.0.tgz. Extracting by manifest.
+588 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 372ms
+589 silly audit report {}
+590 http fetch GET 200 https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz 1150ms (cache miss)
+591 http fetch GET 200 https://registry.npmjs.org/@types/react-reconciler/-/react-reconciler-0.28.9.tgz 1269ms (cache miss)
+592 http fetch GET 200 https://registry.npmjs.org/ieee754/-/ieee754-1.2.1.tgz 1412ms (cache miss)
+593 http fetch GET 200 https://registry.npmjs.org/shebang-command/-/shebang-command-2.0.0.tgz 1498ms (cache miss)
+594 http fetch GET 200 https://registry.npmjs.org/@types/offscreencanvas/-/offscreencanvas-2019.7.3.tgz 1537ms (cache miss)
+595 http fetch GET 200 https://registry.npmjs.org/path-key/-/path-key-3.1.1.tgz 1554ms (cache miss)
+596 http fetch GET 200 https://registry.npmjs.org/react-use-measure/-/react-use-measure-2.1.7.tgz 1552ms (cache miss)
+597 http fetch GET 200 https://registry.npmjs.org/use-sync-external-store/-/use-sync-external-store-1.7.0.tgz 1564ms (cache miss)
+598 http fetch GET 200 https://registry.npmjs.org/@types/stats.js/-/stats.js-0.17.4.tgz 1592ms (cache miss)
+599 http fetch GET 200 https://registry.npmjs.org/shebang-regex/-/shebang-regex-3.0.0.tgz 1607ms (cache miss)
+600 http fetch GET 200 https://registry.npmjs.org/stats-gl/-/stats-gl-2.4.2.tgz 1600ms (cache miss)
+601 http fetch GET 200 https://registry.npmjs.org/@types/webxr/-/webxr-0.5.24.tgz 1623ms (cache miss)
+602 http fetch GET 200 https://registry.npmjs.org/glsl-noise/-/glsl-noise-0.0.0.tgz 1626ms (cache miss)
+603 http fetch GET 200 https://registry.npmjs.org/stats.js/-/stats.js-0.17.0.tgz 1636ms (cache miss)
+604 http fetch GET 200 https://registry.npmjs.org/is-promise/-/is-promise-2.2.2.tgz 1664ms (cache miss)
+605 http fetch GET 200 https://registry.npmjs.org/which/-/which-2.0.2.tgz 1671ms (cache miss)
+606 http fetch GET 200 https://registry.npmjs.org/potpack/-/potpack-1.0.2.tgz 1733ms (cache miss)
+607 http fetch GET 200 https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz 1730ms (cache miss)
+608 http fetch GET 200 https://registry.npmjs.org/@types/draco3d/-/draco3d-1.4.10.tgz 1748ms (cache miss)
+609 http fetch GET 200 https://registry.npmjs.org/buffer/-/buffer-6.0.3.tgz 1782ms (cache miss)
+610 http fetch GET 200 https://registry.npmjs.org/suspend-react/-/suspend-react-0.1.3.tgz 1776ms (cache miss)
+611 http fetch GET 200 https://registry.npmjs.org/isexe/-/isexe-2.0.0.tgz 1846ms (cache miss)
+612 http fetch GET 200 https://registry.npmjs.org/immediate/-/immediate-3.0.6.tgz 1851ms (cache miss)
+613 http fetch GET 200 https://registry.npmjs.org/webgl-sdf-generator/-/webgl-sdf-generator-1.1.1.tgz 1981ms (cache miss)
+614 http fetch GET 200 https://registry.npmjs.org/its-fine/-/its-fine-2.1.1.tgz 1980ms (cache miss)
+615 http fetch GET 200 https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.0.6.tgz 2105ms (cache miss)
+616 http fetch GET 200 https://registry.npmjs.org/@tweenjs/tween.js/-/tween.js-23.1.3.tgz 2120ms (cache miss)
+617 http fetch GET 200 https://registry.npmjs.org/promise-worker-transferable/-/promise-worker-transferable-1.0.4.tgz 2142ms (cache miss)
+618 http fetch GET 200 https://registry.npmjs.org/meshline/-/meshline-3.3.1.tgz 2165ms (cache miss)
+619 http fetch GET 200 https://registry.npmjs.org/lie/-/lie-3.3.0.tgz 2197ms (cache miss)
+620 http fetch GET 200 https://registry.npmjs.org/cross-env/-/cross-env-7.0.3.tgz 2187ms (cache miss)
+621 http fetch GET 200 https://registry.npmjs.org/camera-controls/-/camera-controls-3.1.2.tgz 2203ms (cache miss)
+622 http fetch GET 200 https://registry.npmjs.org/troika-worker-utils/-/troika-worker-utils-0.52.0.tgz 2298ms (cache miss)
+623 http fetch GET 200 https://registry.npmjs.org/meshoptimizer/-/meshoptimizer-1.1.1.tgz 2391ms (cache miss)
+624 http fetch GET 200 https://registry.npmjs.org/webgl-constants/-/webgl-constants-1.1.1.tgz 2441ms (cache miss)
+625 http fetch GET 200 https://registry.npmjs.org/tunnel-rat/-/tunnel-rat-0.1.2.tgz 2436ms (cache miss)
+626 http fetch GET 200 https://registry.npmjs.org/fflate/-/fflate-0.6.11.tgz 2428ms (cache miss)
+627 http fetch GET 200 https://registry.npmjs.org/bidi-js/-/bidi-js-1.1.0.tgz 2466ms (cache miss)
+628 http fetch GET 200 https://registry.npmjs.org/utility-types/-/utility-types-3.11.0.tgz 2456ms (cache miss)
+629 http fetch GET 200 https://registry.npmjs.org/fflate/-/fflate-0.8.3.tgz 2599ms (cache miss)
+630 http fetch GET 200 https://registry.npmjs.org/draco3d/-/draco3d-1.5.9.tgz 2658ms (cache miss)
+631 http fetch GET 200 https://registry.npmjs.org/@use-gesture/react/-/react-10.3.1.tgz 2764ms (cache miss)
+632 http fetch GET 200 https://registry.npmjs.org/troika-three-utils/-/troika-three-utils-0.52.5.tgz 2882ms (cache miss)
+633 http fetch GET 200 https://registry.npmjs.org/zustand/-/zustand-5.1.0.tgz 2932ms (cache miss)
+634 http fetch GET 200 https://registry.npmjs.org/detect-gpu/-/detect-gpu-5.0.70.tgz 3071ms (cache miss)
+635 http fetch GET 200 https://registry.npmjs.org/troika-three-text/-/troika-three-text-0.52.5.tgz 3091ms (cache miss)
+636 http fetch GET 200 https://registry.npmjs.org/@react-three/fiber/-/fiber-9.8.2.tgz 3331ms (cache miss)
+637 http fetch GET 200 https://registry.npmjs.org/@use-gesture/core/-/core-10.3.1.tgz 3657ms (cache miss)
+638 http fetch GET 200 https://registry.npmjs.org/@dimforge/rapier3d-compat/-/rapier3d-compat-0.12.0.tgz 3736ms (cache miss)
+639 http fetch GET 200 https://registry.npmjs.org/three-mesh-bvh/-/three-mesh-bvh-0.8.3.tgz 3897ms (cache miss)
+640 http fetch GET 200 https://registry.npmjs.org/maath/-/maath-0.10.8.tgz 3896ms (cache miss)
+641 http fetch GET 200 https://registry.npmjs.org/zustand/-/zustand-4.5.7.tgz 4063ms (cache miss)
+642 http fetch GET 200 https://registry.npmjs.org/@monogrid/gainmap-js/-/gainmap-js-3.7.3.tgz 4116ms (cache miss)
+643 http fetch GET 200 https://registry.npmjs.org/@fontsource/playfair-display/-/playfair-display-5.3.0.tgz 4213ms (cache miss)
+644 http fetch GET 200 https://registry.npmjs.org/@mediapipe/tasks-vision/-/tasks-vision-0.10.17.tgz 4380ms (cache miss)
+645 http fetch GET 200 https://registry.npmjs.org/@babel/runtime/-/runtime-7.29.15.tgz 4624ms (cache miss)
+646 http fetch GET 200 https://registry.npmjs.org/@react-three/drei/-/drei-10.7.9.tgz 5318ms (cache miss)
+647 http fetch GET 200 https://registry.npmjs.org/hls.js/-/hls.js-1.7.4.tgz 5385ms (cache miss)
+648 http fetch GET 200 https://registry.npmjs.org/@types/three/-/three-0.187.0.tgz 9018ms (cache miss)
+649 http fetch GET 200 https://registry.npmjs.org/three-stdlib/-/three-stdlib-2.36.1.tgz 9993ms (cache miss)
+650 http fetch GET 200 https://registry.npmjs.org/three/-/three-0.170.0.tgz 10030ms (cache miss)
+651 http fetch GET 200 https://registry.npmjs.org/three/-/three-0.187.0.tgz 10882ms (cache miss)
+652 silly ADD node_modules/isexe
+653 silly ADD node_modules/require-from-string
+654 silly ADD node_modules/webgl-sdf-generator
+655 silly ADD node_modules/troika-worker-utils
+656 silly ADD node_modules/troika-three-utils
+657 silly ADD node_modules/bidi-js
+658 silly ADD node_modules/potpack
+659 silly ADD node_modules/draco3d
+660 silly ADD node_modules/@types/offscreencanvas
+661 silly ADD node_modules/@types/draco3d
+662 silly ADD node_modules/shebang-regex
+663 silly ADD node_modules/immediate
+664 silly ADD node_modules/lie
+665 silly ADD node_modules/is-promise
+666 silly ADD node_modules/@types/react-reconciler
+667 silly ADD node_modules/webgl-constants
+668 silly ADD node_modules/which
+669 silly ADD node_modules/shebang-command
+670 silly ADD node_modules/path-key
+671 silly ADD node_modules/cross-spawn
+672 silly ADD node_modules/ieee754
+673 silly ADD node_modules/@use-gesture/core
+674 silly ADD node_modules/meshoptimizer
+675 silly ADD node_modules/fflate
+676 silly ADD node_modules/@types/stats.js
+677 silly ADD node_modules/@tweenjs/tween.js
+678 silly ADD node_modules/@dimforge/rapier3d-compat
+679 silly ADD node_modules/react-use-measure
+680 silly ADD node_modules/its-fine
+681 silly ADD node_modules/buffer
+682 silly ADD node_modules/base64-js
+683 silly ADD node_modules/@types/webxr
+684 silly ADD node_modules/promise-worker-transferable
+685 silly ADD node_modules/zustand
+686 silly ADD node_modules/utility-types
+687 silly ADD node_modules/use-sync-external-store
+688 silly ADD node_modules/tunnel-rat
+689 silly ADD node_modules/tunnel-rat/node_modules/zustand
+690 silly ADD node_modules/troika-three-text
+691 silly ADD node_modules/three-stdlib
+692 silly ADD node_modules/three-stdlib/node_modules/fflate
+693 silly ADD node_modules/three-mesh-bvh
+694 silly ADD node_modules/suspend-react
+695 silly ADD node_modules/stats.js
+696 silly ADD node_modules/stats-gl
+697 silly ADD node_modules/stats-gl/node_modules/three
+698 silly ADD node_modules/meshline
+699 silly ADD node_modules/@types/three
+700 silly ADD node_modules/maath
+701 silly ADD node_modules/hls.js
+702 silly ADD node_modules/glsl-noise
+703 silly ADD node_modules/detect-gpu
+704 silly ADD node_modules/cross-env
+705 silly ADD node_modules/camera-controls
+706 silly ADD node_modules/@use-gesture/react
+707 silly ADD node_modules/@monogrid/gainmap-js
+708 silly ADD node_modules/@mediapipe/tasks-vision
+709 silly ADD node_modules/@babel/runtime
+710 silly ADD node_modules/three
+711 silly ADD node_modules/@react-three/fiber
+712 silly ADD node_modules/@react-three/drei
+713 silly ADD node_modules/@fontsource/playfair-display
+714 verbose cwd D:\trippybabademo
+715 verbose os Windows_NT 10.0.26300
+716 verbose node v25.2.1
+717 verbose npm  v11.6.2
+718 verbose exit 0
+719 info ok

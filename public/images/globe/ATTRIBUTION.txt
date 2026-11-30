@@ -1,0 +1,1 @@
+World boundaries: Natural Earth public domain data via johan/world.geo.json. Emerald texture created for TrippyBaba.

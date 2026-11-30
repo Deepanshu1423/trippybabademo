@@ -1,0 +1,145 @@
+# TrippyBaba
+
+A responsive, frontend-only travel demo built with Next.js App Router, TypeScript,
+Tailwind CSS, Manrope/Inter, Lucide, Framer Motion, React Hook Form and Zod.
+The design uses the JustWravel site's trip discovery patterns as a reference,
+with original TrippyBaba layouts, copy and styling.
+
+## Run locally
+
+Requires Node.js 20.9+ and npm.
+
+```sh
+npm install
+npm run dev
+```
+
+Open http://localhost:3000. If PowerShell blocks `npm.ps1`, use `npm.cmd` in place
+of `npm` (for example `npm.cmd run dev`). No environment variables are required.
+
+```sh
+npm run typecheck
+npm test
+npm run build
+npm start
+```
+
+`npm start` serves the production build. Keep the project local until publication
+is explicitly requested.
+
+## Brand and themes
+
+The header and footer use the original plain TrippyBaba logo matching the supplied
+reference, downloaded from https://www.trippybabatours.com/img/logos/plain_logo.png
+and stored at `public/images/brand/plain_logo.png`. CSS displays the artwork with
+its transparent padding hidden; the light header uses a black rendering and the
+dark header/footer retain the original white artwork.
+
+The header's sun/moon switch changes every route between light and dark themes.
+The first visit follows the system preference. An explicit selection is saved as
+`trippybaba-theme` in localStorage and applied before paint on subsequent visits.
+Supported browsers reveal the new theme in a circle from the toggle. Browsers
+without View Transitions switch immediately. Reduced-motion preferences disable
+the ripple and entrance animations. Each route opens from the top, with alternating
+left/right text entrances on the homepage and neutral hero overlays in both themes.
+
+## What's included
+
+- Cinematic, pausable four-destination hero with high-resolution local photographs.
+- Destination, month and category search with URL-backed package filters.
+- 24 sample packages and 18 destinations, with dynamic detail pages.
+- Domestic/international menus, expandable mobile navigation and mobile filters.
+- Price, duration, season and category filters, sorting, result counts and load more.
+- Package galleries, daily itinerary accordions, inclusions, exclusions and a downloadable text itinerary.
+- Sample departure dates, month/region filters and waitlist demonstration.
+- Persistent browser-local wishlist, toast notifications and empty states.
+- Validated enquiry modal, custom trip form and contact form with local success states.
+- About, travel journal, policies, FAQ, loading/error UI and a custom 404 page.
+- Responsive layouts and reduced-motion support.
+
+All prices, departures, availability and reviews are explicitly illustrative.
+Enquiries are validated locally and never sent or saved. There is no backend,
+authentication, payment processing, analytics or real booking service. The contact
+information and social links intentionally remain placeholders.
+
+## Project structure
+
+```text
+src/app/                    Routes, metadata, global styling
+src/components/layout/      Header, footer, wishlist and enquiry providers
+src/components/home/        Hero, search, home sections and trending trips
+src/components/packages/    Cards, listing, filters, details and departures
+src/components/destinations/ Destination cards and listing
+src/components/forms/       React Hook Form / Zod enquiry form
+src/components/ui/          Motion wrappers, headings and FAQ
+src/data/                   Typed packages, destinations and journal content
+src/types/                  Shared model types
+src/lib/                    Filtering, formatting and contact configuration
+public/images/              Local brand, hero and destination assets
+scripts/                    Photo download helpers
+tests/                      Catalogue/filter unit tests and browser scenarios
+```
+
+The base stylesheet is `src/app/globals.css`; general visual refinements
+and responsive typography are in `src/app/refinements.css`. The screenshot-led
+homepage design is in `src/app/home-redesign.css`, with an adventure hero,
+circular category ribbon, seasonal and month-filtered poster-card carousels,
+Best Sellers, campaign banners and a custom destination collection. Its palette
+combines navy, ocean teal and warm gold. Fonts are installed
+locally, so the demo does not require Google Fonts requests.
+
+## Browser verification
+
+```sh
+npm run test:e2e
+```
+
+Playwright uses an installed Google Chrome browser at desktop and iPhone viewport
+sizes. The configuration starts a local server if none is running. On systems
+without Chrome, change `launchOptions.channel` in `playwright.config.ts` to an
+installed Chromium channel or install Playwright's Chromium browser and remove
+the channel setting. Set `PLAYWRIGHT_BASE_URL` to test a running production server.
+Browser output is written to `test-results/`.
+
+Scenarios cover search, filters, sorting, loading more results, wishlist reloads,
+gallery selection, itinerary downloads, enquiry validation/success, departures,
+FAQ, mobile navigation, route responses and image availability.
+
+## Replacing mock data
+
+Keep the `TravelPackage`, `Destination` and `Blog` types in `src/types/index.ts`
+as the boundary for future API responses. Replace the exports in `src/data/`
+with a data access layer, fetch records in server pages and pass typed data to
+client components. Replace the catalogue imports in listing and related-trip
+components at the same time. Move server-side filtering, pagination, validation,
+and availability checks into that layer when connecting real services.
+
+Replace the enquiry form's local submit handler only when a real endpoint and
+appropriate data handling are ready. Validate again on the server. Never place
+API secrets in client components or `NEXT_PUBLIC_` environment variables.
+
+Add a real assistance URL in `src/lib/config.ts` when it is ready. Replace contact
+placeholders, social links and policy copy with approved business information.
+Sample departures are fixed from November 2026 through October 2027; update
+their dates and travel seasons together before presenting live availability.
+
+## Photography
+
+Travel photographs are stored locally. Source photo identifiers are documented in
+`scripts/download-assets.mjs` and `scripts/download-hero.mjs` (Unsplash). Run those
+scripts to refresh the images. The hero download helper falls back to the existing
+local photo if a remote download fails. Destination photographs and the community
+gallery are illustrative rather than evidence of completed TrippyBaba trips.
+
+Five original campaign artworks were created with the built-in imagegen tool.
+The hero, winter banner and Himachal/Meghalaya/Spiti poster backgrounds are saved
+as PNG and optimized WebP under `public/images/creative/`. Their complete prompt
+set and output paths are in `public/images/creative/ARTWORK.txt`. The artwork is
+illustrative; package titles and prices are live, accessible HTML rather than
+text baked into images. No competitor artwork, reviews or statistics are used.
+
+Destination corrections use [Pangong Lake](https://unsplash.com/photos/OXjY56wNoOg),
+[Key Monastery](https://unsplash.com/s/photos/key-monastery),
+[Meghalaya's waterfalls](https://unsplash.com/photos/jAmrQ59vD_0),
+[Bhutan's Tiger's Nest](https://unsplash.com/photos/Q0IkDV2i4S4), and
+[the Uttarakhand Himalayas](https://unsplash.com/photos/2qN_70dRbPU).

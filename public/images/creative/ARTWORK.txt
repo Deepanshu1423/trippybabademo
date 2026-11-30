@@ -1,0 +1,86 @@
+TRIPPYBABA — ORIGINAL CAMPAIGN ARTWORK
+
+Created with the built-in image_gen tool. No CLI or API key was used.
+All scenes are illustrative campaign artwork, not photographs of actual tours.
+Original PNG files and optimized WebP versions are saved together in this folder.
+The website uses the WebP versions through the Next.js Image component.
+Destination photographs elsewhere remain separate from these illustrations.
+
+FINAL SAVED ASSETS
+public/images/creative/adventure-hero.webp
+public/images/creative/winter-escape.webp
+public/images/creative/himachal-poster.webp
+public/images/creative/meghalaya-poster.webp
+public/images/creative/spiti-poster.webp
+
+FINAL PROMPT SET
+
+adventure-hero
+Use case: photorealistic-natural. Asset type: cinematic travel website hero
+background for Indian travel brand TrippyBaba. Create an exceptionally beautiful
+wide landscape photograph, ratio 16:9, a lone Indian backpacker in a muted
+rust-orange jacket with a trekking backpack seen from behind on a rocky Himalayan
+ridge, layered dramatic blue and teal mountain ranges disappearing into mist,
+glowing sunrise behind distant snowy peaks, small prayer flags far in the middle
+distance. Composition: backpacker on the central third slightly right,
+magnificent landscape across the image, left third calm low-detail darker teal
+mountain ridges suitable for large white website headline. Right third also low
+detail for website overlay cards. Realistic natural editorial photography, fine
+atmospheric depth, warm sun against cold mountain blue, inspiring freedom and
+adventure. Rich deep navy shadows, teal valleys and subtle warm amber light. No
+typography, no letters, no logos, no watermarks, no UI, no frame.
+
+winter-escape
+Use case: ads-marketing. Asset type: wide seasonal travel campaign background,
+original artwork for TrippyBaba's winter holidays banner. Create premium
+photorealistic editorial travel collage with a wide panoramic 3:1 composition.
+A magical snow-covered Himalayan valley, tiny colourful alpine village, a
+monastery inspired by Spiti in the right third, soaring white Himalayan peaks,
+a distant curving road and a small group of hikers with rust orange and dark teal
+backpacks seen from behind in the bottom right. Snowy pine branches with a few
+warm fairy lights frame the upper right corner. Soft falling snow and warm
+sunrise light. Left 50 percent of image contains a calm pale icy blue snowy sky
+and distant soft mountains for a dark navy text overlay in HTML. Tasteful,
+sophisticated winter travel campaign, rich photographic detail, pale glacier
+blue, white, teal and restrained gold. No Santa or animals, no typography, no
+numbers, no lettering, no watermarks, no logos, no UI, no frame.
+
+himachal-poster
+Use case: ads-marketing. Asset type: premium vertical 2:3 travel poster background
+for TrippyBaba, absolutely no text. Original photographic collage of Himachal
+Pradesh mountain backpacking: dramatic snowy pine forest and Himalayan peaks in
+the upper background, a small curving road, two young adult Indian hikers with
+muted rust-orange and teal backpacks seen from behind in the lower middle,
+natural mountain stream and tiny timber cabin. Cohesive realistic composite
+travel artwork, sophisticated editorial campaign, cool icy blue and teal, soft
+warm sunrise highlights. Leave upper 20% as a low-detail pale sky for live website
+destination heading. Keep lower 30% very dark navy with subtle mountain
+silhouettes so live website details can overlay. No text, no letters, no words,
+no logos, no frame, no watermark. Beautiful natural believable photography,
+not cartoon.
+
+meghalaya-poster
+Use case: ads-marketing. Asset type: premium vertical 2:3 travel poster background
+for TrippyBaba, no text. Original elegant photographic travel collage inspired
+by Meghalaya: immense lush green waterfall plunging into turquoise water, a
+living root bridge nestled in the forest in middle third, mist-covered rolling
+hills in background, tiny wooden canoe on crystalline water toward lower middle.
+Tasteful two layered scenes joined by a subtle torn-paper edge, adventurous but
+lush and sophisticated. Forest emerald and peacock teal with soft gold morning
+light. Leave upper 20% relatively low detail for live destination headline and
+bottom 30% deep dark navy/forest with simple water texture for website package
+details. No typography, no writing, no letters, no logos, no watermarks, no
+borders, no map. Photorealistic professional travel campaign artwork.
+
+spiti-poster
+Use case: ads-marketing. Asset type: premium vertical 2:3 travel poster background
+for TrippyBaba, no text. Original photorealistic travel campaign collage inspired
+by Spiti Valley: iconic white tiered hillside Tibetan Buddhist monastery inspired
+by Key Monastery in middle third, vast ochre and slate-blue high altitude desert
+mountains behind, winding road with a tiny white vehicle below, soft atmospheric
+snow dusting high peaks, a short strand of prayer flags in upper right.
+Sophisticated cinematic editorial photo composite, crisp details, rich slate
+blue and muted earthy gold. Leave upper 20% quiet blue sky for a live website
+headline. Bottom 30% gradually deep dark navy with subdued mountain textures for
+live package details. No lettering, no text, no logos, no watermark, no frame,
+no UI.
