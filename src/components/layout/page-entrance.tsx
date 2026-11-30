@@ -19,6 +19,7 @@ export function PageEntrance({ children }: { children: ReactNode }) {
     let index = 0;
     elements.forEach(element => {
       if (element.closest('.adventure-hero') || element.parentElement?.closest('.poster-content, .custom-destination-title')) return;
+      if (element.matches('.ribbon-category > span') && window.matchMedia('(max-width: 700px)').matches) return;
       // Animate without changing React-owned attributes during streamed hydration.
       const animation = element.animate([
         { opacity: 0, translate: `${index % 2 ? 45 : -45}px 0` },

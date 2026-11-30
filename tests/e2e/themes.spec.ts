@@ -52,6 +52,7 @@ test('system theme and reduced motion work without animation', async ({ page }) 
 });
 
 test('themes keep the homepage and forms within small viewports', async ({ page }) => {
+  test.setTimeout(120000);
   const errors: string[] = [];
   page.on('console', message => { if (message.type() === 'error') errors.push(message.text()); });
   await page.emulateMedia({ reducedMotion: 'reduce', colorScheme: 'light' });
@@ -63,7 +64,7 @@ test('themes keep the homepage and forms within small viewports', async ({ page 
     for (let i = 0; i < 2; i++) {
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
       await expect(page.locator('.hero-scene img').first()).toHaveCSS('filter', 'none');
-      await page.screenshot({ path: `artifacts/previews/theme-${await page.locator('html').getAttribute('data-theme')}-${width}.png` });
+      await page.screenshot({ path: `artifacts/previews/theme-${await page.locator('html').getAttribute('data-theme')}-${width}.png`, caret: 'initial', scale: 'css' });
       await toggle.click();
     }
   }

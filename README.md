@@ -43,9 +43,18 @@ without View Transitions switch immediately. Reduced-motion preferences disable
 the ripple and entrance animations. Each route opens from the top, with alternating
 left/right text entrances on the homepage and neutral hero overlays in both themes.
 
+## Phone layout
+
+At widths up to 700px, all ten travel category icons fit in one row. Their full
+names remain available to screen readers and through the links' titles. Package
+collections, package listings and customised destinations use a fanned card deck.
+Swipe left or right to bring the next card to the front; arrows and keyboard
+navigation are also available. Only the front card exposes interactive controls.
+Tabs and month filters wrap to fit. The desktop carousels and grids are preserved.
+
 ## What's included
 
-- Cinematic, pausable four-destination hero with high-resolution local photographs.
+- Cinematic four-destination hero with automatic transitions and destination dots.
 - Destination, month and category search with URL-backed package filters.
 - 24 sample packages and 18 destinations, with dynamic detail pages.
 - Domestic/international menus, expandable mobile navigation and mobile filters.

@@ -4,16 +4,16 @@ import { destinations } from '../../src/data/destinations';
 import { blogs } from '../../src/data/content';
 
 test('homepage imagery, slider, search and responsive layout', async ({ page }, info) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
   const errors: string[] = [];
   page.on('pageerror', error => errors.push(error.message));
   await page.goto('/');
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Book your');
-  await page.getByRole('button', { name: 'Pause destination slideshow' }).click();
   await page.getByRole('button', { name: 'Show Bali', exact: true }).click();
   await expect(page.locator('.hero-destination-name')).toHaveText('Bali');
   await page.getByRole('button', { name: 'Show Kashmir', exact: true }).click();
   await expect.poll(() => page.locator('.hero-scene img').first().evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0)).toBe(true);
-  await page.screenshot({ path: `test-results/home-${info.project.name}.png`, fullPage: false });
+  await page.screenshot({ path: `test-results/home-${info.project.name}.png`, fullPage: false, caret: 'initial' });
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
   await page.getByLabel('Destination', { exact: true }).fill('bali');
   await page.getByLabel('Travel month', { exact: true }).selectOption('December');
@@ -58,9 +58,11 @@ test('homepage collections filter trips, open enquiries and switch campaigns', a
 
 test('package filters, sorting, load more and empty states', async ({ page }, info) => {
   await page.goto('/packages');
-  await expect(page.locator('.package-grid .package-card')).toHaveCount(9);
+  if (info.project.name === 'mobile') await expect(page.locator('.deck-package')).toHaveAttribute('data-total', '9');
+  else await expect(page.locator('.package-grid .package-card')).toHaveCount(9);
   await page.getByRole('button', { name: /A few more adventures/ }).click();
-  await expect(page.locator('.package-grid .package-card')).toHaveCount(18);
+  if (info.project.name === 'mobile') await expect(page.locator('.deck-package')).toHaveAttribute('data-total', '18');
+  else await expect(page.locator('.package-grid .package-card')).toHaveCount(18);
   await page.getByLabel('Sort packages').selectOption('price-asc');
   await expect(page.locator('.package-grid .package-card').first()).toContainText('Rishikesh');
   if (info.project.name === 'mobile') await page.getByRole('button', { name: 'Filters', exact: true }).click();
@@ -74,7 +76,8 @@ test('package filters, sorting, load more and empty states', async ({ page }, in
   await page.goto('/packages?destination=nowhere');
   await expect(page.getByRole('heading', { name: 'The right trip is still out there.' })).toBeVisible();
   await page.getByRole('button', { name: 'Clear filters', exact: true }).click();
-  await expect(page.locator('.package-grid .package-card')).toHaveCount(9);
+  if (info.project.name === 'mobile') await expect(page.locator('.deck-package')).toHaveAttribute('data-total', '9');
+  else await expect(page.locator('.package-grid .package-card')).toHaveCount(9);
 });
 
 test('wishlist survives reload and can be removed', async ({ page }) => {

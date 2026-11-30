@@ -1,0 +1,99 @@
+/* Phone layouts only: desktop collections retain their existing layout. */
+@media (max-width: 700px) {
+  .container, .screenshot-home .container { width: calc(100% - 32px); }
+  main, .page-entrance, .listing-results, .detail-layout > *, .contact-grid > *, .custom-page-grid > * { min-width: 0; }
+
+  .travel-ribbon-section { padding-block: 24px 4px; }
+  .travel-ribbon { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 4px; width: 100%; margin: 0; padding: 8px; overflow: visible; border: 1px solid var(--line); border-radius: 18px; box-shadow: none; }
+  .ribbon-category { width: auto; min-width: 0; min-height: 44px; display: grid; place-items: center; position: relative; }
+  .ribbon-photo { width: 100%; max-width: 48px; border-width: 2px; outline-width: 1px; }
+  .ribbon-photo > svg { width: 40%; height: 40%; }
+  .ribbon-category > span { position: absolute; width: 1px; height: 1px; padding: 0; margin: 0; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+  .ribbon-category:focus-visible { border-radius: 50%; outline-offset: 2px; }
+
+  .showcase .showcase-controls, .custom-collection .showcase-controls { display: none; }
+  .showcase-heading { align-items: flex-start; }
+  .showcase-heading h2 { font-size: clamp(1.65rem, 7vw, 2rem); }
+  .showcase-heading .eyebrow { line-height: 1.65; overflow-wrap: anywhere; }
+  .showcase-tabs { display: flex; flex-wrap: wrap; overflow: visible; gap: 4px; padding: 5px; border-radius: 14px; width: 100%; margin-bottom: 16px; }
+  .showcase-tabs > button, .showcase-bestsellers .showcase-tabs > button, .showcase-seasonal .showcase-tabs > button { flex: 1 1 calc(50% - 4px); min-width: 0; min-height: 40px; padding: 8px; font-size: .875rem; white-space: normal; border-radius: 10px; }
+  .showcase-bestsellers .showcase-tabs > button { flex-basis: calc(33.333% - 4px); }
+  .departure-month-pills { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0 0 16px; padding: 0; gap: 6px; overflow: visible; }
+  .departure-month-pills > button { min-width: 0; min-height: 38px; padding: 6px 3px; white-space: normal; font-size: .8125rem; }
+  .showcase-bottom { gap: 12px; }
+  .showcase-dots { flex-wrap: wrap; max-width: 100%; min-width: 0; gap: 7px; }
+  .showcase-bottom .demo-caption { margin: 0; }
+
+  .mobile-card-deck { --deck-card-height: 460px; min-width: 0; width: 100%; padding-top: 16px; overflow: clip; }
+  .deck-stage { position: relative; height: calc(var(--deck-card-height) + 32px); margin-inline: 20px; isolation: isolate; }
+  .deck-stage:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 18px; }
+  .deck-card { position: absolute; inset: 0 0 auto; height: var(--deck-card-height); transform-origin: 50% 70%; border-radius: 18px; user-select: none; -webkit-user-select: none; box-shadow: 0 12px 24px #00000024; background: var(--surface); will-change: transform; }
+  .deck-card > * { width: 100%; height: 100%; border: 1px solid var(--line); border-radius: 18px; margin: 0; }
+  .deck-card img { -webkit-user-drag: none; }
+  .deck-back { cursor: default; }
+  .deck-front { cursor: grab; }
+  .deck-front:active { cursor: grabbing; }
+  .deck-card .poster-heading { top: 63px; left: 14px; right: 14px; }
+  .deck-card .poster-heading > strong { font-size: 2.3rem; }
+  .deck-card .poster-heading > span { font-size: .625rem; margin-bottom: 8px; }
+  .deck-card .poster-heading > em { font-size: .8125rem; line-height: 1.4; }
+  .deck-card .poster-content { padding: 16px; }
+  .deck-card .poster-content h3 { font-size: .9375rem; line-height: 1.45; min-height: 0; }
+  .deck-card .poster-badge { font-size: .6875rem; left: 12px; top: 13px; }
+  .deck-card .poster-route { margin-top: 8px; font-size: .6875rem; max-width: 100%; }
+  .deck-card .poster-facts { margin-top: 9px; padding-top: 9px; font-size: .6875rem; }
+  .deck-card .poster-price { margin-top: 9px; }
+  .deck-card .poster-price strong { font-size: 1.35rem; }
+  .deck-card .poster-actions { margin-top: 10px; }
+  .deck-card .poster-actions a, .deck-card .poster-actions button { min-height: 40px; font-size: .8125rem; }
+  .deck-navigation { display: flex; align-items: center; justify-content: center; gap: 22px; padding: 4px 0 12px; }
+  .deck-navigation .icon-button { width: 40px; height: 40px; background: var(--surface); color: var(--accent); }
+  .deck-navigation > div { display: flex; flex-direction: column; align-items: center; min-width: 114px; gap: 2px; }
+  .deck-counter { font-size: .875rem; font-weight: 700; color: var(--text); }
+  .deck-hint { display: flex; align-items: center; gap: 6px; font-size: .75rem; color: var(--muted); }
+  .deck-package { --deck-card-height: 478px; }
+  .deck-package .package-card > article { display: flex; flex-direction: column; height: 100%; }
+  .deck-package .package-image { height: 177px; flex-shrink: 0; }
+  .deck-package .package-body { display: flex; flex-direction: column; flex: 1; padding: 15px; min-height: 0; }
+  .deck-package .package-title h3 { min-height: 0; margin-block: 10px 8px; font-size: .9375rem; line-height: 1.4; }
+  .deck-package .package-meta { font-size: .6875rem; gap: 5px; }
+  .deck-package .package-route { font-size: .75rem; padding-bottom: 10px; }
+  .deck-package .package-price { margin-block: 10px; }
+  .deck-package .package-price strong { font-size: 1.4rem; }
+  .deck-package .package-actions { margin-top: auto; gap: 6px; }
+  .deck-package .package-actions .btn { min-height: 40px; font-size: .75rem; padding-inline: 5px; }
+  .deck-destination { --deck-card-height: 335px; }
+  .deck-destination .custom-destination-title h3 { font-size: 2.5rem; }
+  .deck-destination .custom-destination-title p { font-size: .875rem; }
+
+  .listing-layout { grid-template-columns: minmax(0, 1fr); }
+  .listing-results .package-grid { display: block; }
+  .listing-toolbar, .listing-tools, .destination-toolbar, .departures-toolbar, .filter-chips { flex-wrap: wrap; min-width: 0; }
+  .listing-tools { margin-left: 0; width: 100%; justify-content: space-between; gap: 8px; }
+  .sort-select { min-width: 0; flex: 1; max-width: 210px; }
+  .sort-select > select { width: 100%; max-width: 100%; }
+  .detail-section-nav { flex-wrap: wrap; overflow: visible; gap: 10px 18px; }
+  .detail-section-nav > a { padding-block: 5px; }
+  .filter-chips > button { max-width: 100%; overflow-wrap: anywhere; }
+  .form-grid { grid-template-columns: minmax(0, 1fr); }
+  .form-grid > *, .enquiry-form input, .enquiry-form select, .enquiry-form textarea { min-width: 0; max-width: 100%; }
+  .form-card { padding-inline: 20px; }
+  .contact-details p, .article-body, .policy-content { overflow-wrap: anywhere; }
+  .footer-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .footer-grid > div { min-width: 0; }
+  .footer-grid a, .footer-bottom { overflow-wrap: anywhere; }
+  .destinations-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .destinations-grid .destination-card { height: 230px; }
+  .destinations-grid .destination-overlay { padding: 14px; }
+  .destinations-grid .destination-overlay h3 { font-size: 1.125rem; }
+}
+
+@media (max-width: 360px) {
+  .deck-stage { margin-inline: 16px; }
+  .deck-card .poster-content { padding: 13px; }
+  .deck-card .poster-heading > strong { font-size: 2rem; }
+  .deck-card .poster-facts { gap: 5px; }
+  .deck-package .package-body { padding: 12px; }
+  .deck-package .package-meta > span:last-child { font-size: .625rem; }
+  .destinations-grid { grid-template-columns: minmax(0, 1fr); }
+}

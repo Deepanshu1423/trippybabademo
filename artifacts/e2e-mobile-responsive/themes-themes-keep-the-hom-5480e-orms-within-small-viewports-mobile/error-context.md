@@ -1,0 +1,1252 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: themes.spec.ts >> themes keep the homepage and forms within small viewports
+- Location: tests\e2e\themes.spec.ts:54:1
+
+# Error details
+
+```
+Test timeout of 60000ms exceeded.
+```
+
+```
+Error: locator.click: Test timeout of 60000ms exceeded.
+Call log:
+  - waiting for getByRole('switch', { name: 'Dark theme' })
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=f3e1]:
+  - link "Skip to content" [ref=f3e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=f3e6]:
+    - text: Extraordinary places. Thoughtfully curated.
+    - link "Discover the winter collection" [ref=f3e7] [cursor=pointer]:
+      - /url: /upcoming-trips
+  - banner [ref=f3e8]:
+    - generic [ref=f3e9]:
+      - link "TrippyBaba home" [ref=f3e10] [cursor=pointer]:
+        - /url: /
+        - img "Trippy Baba - Pay less travel more" [ref=f3e12]
+      - generic [ref=f3e13]:
+        - switch "Dark theme" [ref=f3e14] [cursor=pointer]
+        - link "Search trips" [ref=f3e28] [cursor=pointer]:
+          - /url: /packages
+        - link "Wishlist, 0 saved trips" [ref=f3e32] [cursor=pointer]:
+          - /url: /wishlist
+        - button "Plan a trip" [ref=f3e35] [cursor=pointer]
+        - button "Open navigation" [ref=f3e36] [cursor=pointer]
+  - main [ref=f3e38]:
+    - generic [ref=f3e40]:
+      - region "Featured travel destinations" [ref=f3e41]:
+        - img "Illustrative artwork of a backpacker overlooking Himalayan peaks at sunrise" [ref=f3e43]
+        - generic [ref=f3e45]:
+          - generic [ref=f3e46]:
+            - generic [ref=f3e47]: EXPLORE MORE. SPEND LESS.
+            - heading [level=1] [ref=f3e49]:
+              - text: Book your trip to
+              - link "Kashmir" [ref=f3e51] [cursor=pointer]:
+                - /url: /destinations/kashmir
+            - paragraph [ref=f3e52]: Wander. Connect. Come alive.
+            - paragraph [ref=f3e53]: Big adventures. Good company. Prices that feel right.Find your next story with TrippyBaba.
+            - generic [ref=f3e54]:
+              - generic [ref=f3e55]:
+                - generic [ref=f3e59]: Destination
+                - combobox "Destination" [ref=f3e60]
+                - button "Find My Trip" [ref=f3e61] [cursor=pointer]
+              - generic [ref=f3e66]:
+                - generic [ref=f3e67]:
+                  - generic [ref=f3e70]: Travel month
+                  - combobox "Travel month" [ref=f3e71] [cursor=pointer]:
+                    - option "Any month" [selected]
+                    - option "January"
+                    - option "February"
+                    - option "March"
+                    - option "April"
+                    - option "May"
+                    - option "June"
+                    - option "July"
+                    - option "August"
+                    - option "September"
+                    - option "October"
+                    - option "November"
+                    - option "December"
+                - generic [ref=f3e72]:
+                  - generic [ref=f3e74]: Trip category
+                  - combobox "Trip category" [ref=f3e75] [cursor=pointer]:
+                    - option "Every travel style" [selected]
+                    - option "Backpacking Trips"
+                    - option "International Trips"
+                    - option "Domestic Trips"
+                    - option "Weekend Getaways"
+                    - option "Himalayan Treks"
+                    - option "Road Trips"
+                    - option "Honeymoon Packages"
+                    - option "All Girls Trips"
+                    - option "Customized Tours"
+            - generic [ref=f3e76]:
+              - generic [ref=f3e77]:
+                - button "Show Kashmir" [pressed] [ref=f3e78] [cursor=pointer]
+                - button "Show Himachal" [ref=f3e79] [cursor=pointer]
+                - button "Show Bali" [ref=f3e80] [cursor=pointer]
+                - button "Show Thailand" [ref=f3e81] [cursor=pointer]
+              - button "Previous destination" [ref=f3e82] [cursor=pointer]
+              - button "Next destination" [ref=f3e85] [cursor=pointer]
+              - button "Pause destination slideshow" [ref=f3e88] [cursor=pointer]
+              - generic [ref=f3e92]: Illustrative travel imagery
+          - generic [ref=f3e93]:
+            - generic [ref=f3e98]:
+              - strong [ref=f3e99]: "24"
+              - generic [ref=f3e100]: Sample adventures
+            - generic [ref=f3e105]:
+              - strong [ref=f3e106]: "18"
+              - generic [ref=f3e107]: Destinations to discover
+            - generic [ref=f3e111]:
+              - strong [ref=f3e112]: "9"
+              - generic [ref=f3e113]: Ways to get away
+            - generic [ref=f3e117]:
+              - strong [ref=f3e118]: Your pace
+              - generic [ref=f3e119]: Trips made around you
+      - region "Discover travel categories" [ref=f3e120]:
+        - generic [ref=f3e121]:
+          - link "Winter escapes" [ref=f3e122] [cursor=pointer]:
+            - /url: /packages?month=December
+            - img "Winter adventures" [ref=f3e124]
+          - link "Backpacking Trips" [ref=f3e131] [cursor=pointer]:
+            - /url: /packages?category=Backpacking%20Trips
+            - img "Backpacking Trips" [ref=f3e133]
+            - generic [ref=f3e134]: Backpacking
+          - link "International Trips" [ref=f3e135] [cursor=pointer]:
+            - /url: /packages?category=International%20Trips
+            - img "International Trips" [ref=f3e137]
+            - generic [ref=f3e138]: International
+          - link "Domestic Trips" [ref=f3e139] [cursor=pointer]:
+            - /url: /packages?category=Domestic%20Trips
+            - img "Domestic Trips" [ref=f3e141]
+            - generic [ref=f3e142]: Domestic
+          - link "Weekend Getaways" [ref=f3e143] [cursor=pointer]:
+            - /url: /packages?category=Weekend%20Getaways
+            - img "Weekend Getaways" [ref=f3e145]
+            - generic [ref=f3e146]: Weekend escapes
+          - link "Himalayan Treks" [ref=f3e147] [cursor=pointer]:
+            - /url: /packages?category=Himalayan%20Treks
+            - img "Himalayan Treks" [ref=f3e149]
+            - generic [ref=f3e150]: Himalayan treks
+          - link "Road Trips" [ref=f3e151] [cursor=pointer]:
+            - /url: /packages?category=Road%20Trips
+            - img "Road Trips" [ref=f3e153]
+            - generic [ref=f3e154]: Road trips
+          - link "Honeymoon Packages" [ref=f3e155] [cursor=pointer]:
+            - /url: /packages?category=Honeymoon%20Packages
+            - img "Honeymoon Packages" [ref=f3e157]
+            - generic [ref=f3e158]: Honeymoon
+          - link "All Girls Trips" [ref=f3e159] [cursor=pointer]:
+            - /url: /packages?category=All%20Girls%20Trips
+            - img "All Girls Trips" [ref=f3e161]
+            - generic [ref=f3e162]: All girls trips
+          - link "Customized Tours" [ref=f3e163] [cursor=pointer]:
+            - /url: /customized-trips
+            - img "Customized Tours" [ref=f3e165]
+            - generic [ref=f3e166]: Just your way
+      - generic [ref=f3e167]:
+        - generic [ref=f3e168]:
+          - generic [ref=f3e169]:
+            - generic [ref=f3e170]: MAKE THE HOLIDAYS A LITTLE MORE YOU
+            - heading "Christmas & New Year escapes" [level=2] [ref=f3e173]
+          - generic [ref=f3e174]:
+            - button "Previous Christmas & New Year escapes" [disabled] [ref=f3e175]
+            - button "Next Christmas & New Year escapes" [ref=f3e178] [cursor=pointer]
+        - tablist "Christmas & New Year escapes categories" [ref=f3e181]:
+          - tab "North India" [selected] [ref=f3e182] [cursor=pointer]
+          - tab "International" [ref=f3e183] [cursor=pointer]
+          - tab "North East" [ref=f3e184] [cursor=pointer]
+          - tab "South India" [ref=f3e185] [cursor=pointer]
+        - tabpanel [ref=f3e186]:
+          - article [ref=f3e187]:
+            - img "Kashmir illustrative travel photography" [ref=f3e188]
+            - 'link "Explore Kashmir: A Little Piece of Paradise" [ref=f3e190] [cursor=pointer]':
+              - /url: /packages/kashmir-a-little-piece-of-paradise
+            - generic [ref=f3e191]: Winter collection
+            - 'button "Save Kashmir: A Little Piece of Paradise to wishlist" [ref=f3e192] [cursor=pointer]'
+            - generic [aria-hidden]:
+              - generic: A SEASON TO REMEMBER
+              - strong: Kashmir
+              - emphasis: a little closer to paradise
+            - generic [ref=f3e195]:
+              - heading [level=3] [ref=f3e196]:
+                - 'link "Kashmir: A Little Piece of Paradise" [ref=f3e197] [cursor=pointer]':
+                  - /url: /packages/kashmir-a-little-piece-of-paradise
+              - generic [ref=f3e198]: Srinagar to Pahalgam
+              - generic [ref=f3e202]:
+                - generic [ref=f3e203]: 5N / 6D
+                - generic [ref=f3e207]: Nov – Apr
+              - generic [ref=f3e210]:
+                - generic [ref=f3e211]:
+                  - deletion [ref=f3e212]: ₹19,999
+                  - strong [ref=f3e213]: ₹15,999 / person
+                - generic [ref=f3e214]: Save₹4,000
+              - generic [ref=f3e215]:
+                - link "View Trip" [ref=f3e216] [cursor=pointer]:
+                  - /url: /packages/kashmir-a-little-piece-of-paradise
+                - button "Get a Quote" [ref=f3e217] [cursor=pointer]
+          - article [ref=f3e218]:
+            - img "Himachal Pradesh illustrative travel artwork" [ref=f3e219]
+            - 'link "Explore Manali & Kasol: Mountain Calling" [ref=f3e221] [cursor=pointer]':
+              - /url: /packages/manali-kasol-mountain-calling
+            - generic [ref=f3e222]: Winter collection
+            - 'button "Save Manali & Kasol: Mountain Calling to wishlist" [ref=f3e223] [cursor=pointer]'
+            - generic [aria-hidden]:
+              - generic: A SEASON TO REMEMBER
+              - strong: Himachal
+              - emphasis: follow the mountain calling
+            - generic [ref=f3e226]:
+              - heading [level=3] [ref=f3e227]:
+                - 'link "Manali & Kasol: Mountain Calling" [ref=f3e228] [cursor=pointer]':
+                  - /url: /packages/manali-kasol-mountain-calling
+              - generic [ref=f3e229]: Delhi to Kasol
+              - generic [ref=f3e233]:
+                - generic [ref=f3e234]: 5N / 6D
+                - generic [ref=f3e238]: Nov – Apr
+              - generic [ref=f3e241]:
+                - generic [ref=f3e242]:
+                  - deletion [ref=f3e243]: ₹12,999
+                  - strong [ref=f3e244]: ₹8,999 / person
+                - generic [ref=f3e245]: Save₹4,000
+              - generic [ref=f3e246]:
+                - link "View Trip" [ref=f3e247] [cursor=pointer]:
+                  - /url: /packages/manali-kasol-mountain-calling
+                - button "Get a Quote" [ref=f3e248] [cursor=pointer]
+          - article [ref=f3e249]:
+            - img "Rajasthan illustrative travel photography" [ref=f3e250]
+            - 'link "Explore Rajasthan: Colours of the Desert" [ref=f3e252] [cursor=pointer]':
+              - /url: /packages/rajasthan-colours-of-the-desert
+            - generic [ref=f3e253]: Winter collection
+            - 'button "Save Rajasthan: Colours of the Desert to wishlist" [ref=f3e254] [cursor=pointer]'
+            - generic [aria-hidden]:
+              - generic: A SEASON TO REMEMBER
+              - strong: Rajasthan
+              - emphasis: a thousand colourful stories
+            - generic [ref=f3e257]:
+              - heading [level=3] [ref=f3e258]:
+                - 'link "Rajasthan: Colours of the Desert" [ref=f3e259] [cursor=pointer]':
+                  - /url: /packages/rajasthan-colours-of-the-desert
+              - generic [ref=f3e260]: Jaipur to Jaisalmer
+              - generic [ref=f3e264]:
+                - generic [ref=f3e265]: 6N / 7D
+                - generic [ref=f3e269]: Nov – Apr
+              - generic [ref=f3e272]:
+                - generic [ref=f3e273]:
+                  - deletion [ref=f3e274]: ₹20,999
+                  - strong [ref=f3e275]: ₹16,999 / person
+                - generic [ref=f3e276]: Save₹4,000
+              - generic [ref=f3e277]:
+                - link "View Trip" [ref=f3e278] [cursor=pointer]:
+                  - /url: /packages/rajasthan-colours-of-the-desert
+                - button "Get a Quote" [ref=f3e279] [cursor=pointer]
+          - article [ref=f3e280]:
+            - img "Uttarakhand illustrative travel photography" [ref=f3e281]
+            - 'link "Explore Rishikesh: A Riverside Weekend" [ref=f3e283] [cursor=pointer]':
+              - /url: /packages/rishikesh-a-riverside-weekend
+            - generic [ref=f3e284]: Winter collection
+            - 'button "Save Rishikesh: A Riverside Weekend to wishlist" [ref=f3e285] [cursor=pointer]'
+            - generic [aria-hidden]:
+              - generic: A SEASON TO REMEMBER
+              - strong: Uttarakhand
+              - emphasis: leave the everyday behind
+            - generic [ref=f3e288]:
+              - heading [level=3] [ref=f3e289]:
+                - 'link "Rishikesh: A Riverside Weekend" [ref=f3e290] [cursor=pointer]':
+                  - /url: /packages/rishikesh-a-riverside-weekend
+              - generic [ref=f3e291]: Delhi to Delhi
+              - generic [ref=f3e295]:
+                - generic [ref=f3e296]: 2N / 3D
+                - generic [ref=f3e300]: Nov – Apr
+              - generic [ref=f3e303]:
+                - generic [ref=f3e304]:
+                  - deletion [ref=f3e305]: ₹9,999
+                  - strong [ref=f3e306]: ₹5,999 / person
+                - generic [ref=f3e307]: Save₹4,000
+              - generic [ref=f3e308]:
+                - link "View Trip" [ref=f3e309] [cursor=pointer]:
+                  - /url: /packages/rishikesh-a-riverside-weekend
+                - button "Get a Quote" [ref=f3e310] [cursor=pointer]
+        - generic [ref=f3e311]:
+          - paragraph [ref=f3e312]: Illustrative art & photography · Sample prices and departures
+          - generic [ref=f3e313]:
+            - button "Show Christmas & New Year escapes page 1" [pressed] [ref=f3e314] [cursor=pointer]
+            - button "Show Christmas & New Year escapes page 2" [ref=f3e315] [cursor=pointer]
+          - link "View all trips" [ref=f3e316] [cursor=pointer]:
+            - /url: /packages?month=December
+      - region "Seasonal travel offers" [ref=f3e317]:
+        - generic [ref=f3e318]:
+          - img "Original winter campaign artwork with snowy Himalayan scenery and hikers" [ref=f3e319]
+          - generic [ref=f3e321]:
+            - generic [ref=f3e322]: CHRISTMAS & NEW YEAR COLLECTION
+            - heading [level=2] [ref=f3e328]:
+              - text: Make this winter
+              - emphasis [ref=f3e329]: one to remember.
+            - paragraph [ref=f3e330]: Snowy trails. Cosy stays. A brand-new kind of New Year.
+            - generic [ref=f3e331]:
+              - link "Explore winter trips" [ref=f3e332] [cursor=pointer]:
+                - /url: /packages?month=December
+              - generic [ref=f3e333]:
+                - text: Sample trips from
+                - strong [ref=f3e334]: ₹5,999
+          - generic [ref=f3e335]: TRIPPYBABAWINTER EDITION 2026–27
+        - generic [ref=f3e336]:
+          - button "Show winter campaign" [pressed] [ref=f3e337] [cursor=pointer]
+          - button "Show tropical campaign" [ref=f3e338] [cursor=pointer]
+      - generic [ref=f3e339]:
+        - generic [ref=f3e340]:
+          - generic [ref=f3e341]:
+            - generic [ref=f3e342]: PICK A DATE. MAKE A MEMORY.
+            - heading "Upcoming Trips" [level=2] [ref=f3e345]
+          - generic [ref=f3e346]:
+            - button "Previous Upcoming Trips" [disabled] [ref=f3e347]
+            - button "Next Upcoming Trips" [ref=f3e350] [cursor=pointer]
+        - tablist "Upcoming Trips categories" [ref=f3e353]:
+          - tab "Domestic" [selected] [ref=f3e354] [cursor=pointer]
+          - tab "International" [ref=f3e355] [cursor=pointer]
+        - generic "Filter departure month" [ref=f3e356]:
+          - button "All Months" [pressed] [ref=f3e357] [cursor=pointer]
+          - button "Nov" [ref=f3e358] [cursor=pointer]
+          - button "Dec" [ref=f3e359] [cursor=pointer]
+          - button "Jan" [ref=f3e360] [cursor=pointer]
+          - button "Feb" [ref=f3e361] [cursor=pointer]
+          - button "Mar" [ref=f3e362] [cursor=pointer]
+          - button "Apr" [ref=f3e363] [cursor=pointer]
+          - button "May" [ref=f3e364] [cursor=pointer]
+          - button "Jun" [ref=f3e365] [cursor=pointer]
+          - button "Sep" [ref=f3e366] [cursor=pointer]
+          - button "Oct" [ref=f3e367] [cursor=pointer]
+        - tabpanel [ref=f3e368]:
+          - article [ref=f3e369]:
+            - img "Kashmir illustrative travel photography" [ref=f3e370]
+            - 'link "Explore Kashmir: A Little Piece of Paradise" [ref=f3e372] [cursor=pointer]':
+              - /url: /packages/kashmir-a-little-piece-of-paradise
+            - generic [ref=f3e373]: Bestseller
+            - 'button "Save Kashmir: A Little Piece of Paradise to wishlist" [ref=f3e374] [cursor=pointer]'
+            - generic [aria-hidden]:
+              - generic: FIND YOUR TRIPPY SIDE
+              - strong: Kashmir
+              - emphasis: a little closer to paradise
+            - generic [ref=f3e377]:
+              - heading [level=3] [ref=f3e378]:
+                - 'link "Kashmir: A Little Piece of Paradise" [ref=f3e379] [cursor=pointer]':
+                  - /url: /packages/kashmir-a-little-piece-of-paradise
+              - generic [ref=f3e380]: Srinagar to Pahalgam
+              - generic [ref=f3e384]:
+                - generic [ref=f3e385]: 5N / 6D
+                - generic [ref=f3e389]: 28 Nov 2026
+              - generic [ref=f3e392]:
+                - generic [ref=f3e393]:
+                  - deletion [ref=f3e394]: ₹19,999
+                  - strong [ref=f3e395]: ₹15,999 / person
+                - generic [ref=f3e396]: Save₹4,000
+              - generic [ref=f3e397]:
+                - link "View Trip" [ref=f3e398] [cursor=pointer]:
+                  - /url: /packages/kashmir-a-little-piece-of-paradise
+                - button "Get a Quote" [ref=f3e399] [cursor=pointer]
+          - article [ref=f3e400]:
+            - img "Himachal Pradesh illustrative travel artwork" [ref=f3e401]
+            - 'link "Explore Manali & Kasol: Mountain Calling" [ref=f3e403] [cursor=pointer]':
+              - /url: /packages/manali-kasol-mountain-calling
+            - generic [ref=f3e404]: Community pick
+            - 'button "Save Manali & Kasol: Mountain Calling to wishlist" [ref=f3e405] [cursor=pointer]'
+            - generic [aria-hidden]:
+              - generic: FIND YOUR TRIPPY SIDE
+              - strong: Himachal
+              - emphasis: follow the mountain calling
+            - generic [ref=f3e408]:
+              - heading [level=3] [ref=f3e409]:
+                - 'link "Manali & Kasol: Mountain Calling" [ref=f3e410] [cursor=pointer]':
+                  - /url: /packages/manali-kasol-mountain-calling
+              - generic [ref=f3e411]: Delhi to Kasol
+              - generic [ref=f3e415]:
+                - generic [ref=f3e416]: 5N / 6D
+                - generic [ref=f3e420]: 28 Nov 2026
+              - generic [ref=f3e423]:
+                - generic [ref=f3e424]:
+                  - deletion [ref=f3e425]: ₹12,999
+                  - strong [ref=f3e426]: ₹8,999 / person
+                - generic [ref=f3e427]: Save₹4,000
+              - generic [ref=f3e428]:
+                - link "View Trip" [ref=f3e429] [cursor=pointer]:
+                  - /url: /packages/manali-kasol-mountain-calling
+                - button "Get a Quote" [ref=f3e430] [cursor=pointer]
+          - article [ref=f3e431]:
+            - img "Spiti Valley illustrative travel artwork" [ref=f3e432]
+            - 'link "Explore Spiti Valley: The Great Escape" [ref=f3e434] [cursor=pointer]':
+              - /url: /packages/spiti-valley-the-great-escape
+            - generic [ref=f3e435]: Curated escape
+            - 'button "Save Spiti Valley: The Great Escape to wishlist" [ref=f3e436] [cursor=pointer]'
+            - generic [aria-hidden]:
+              - generic: FIND YOUR TRIPPY SIDE
+              - strong: Spiti Valley
+              - emphasis: take the road less travelled
+            - generic [ref=f3e439]:
+              - heading [level=3] [ref=f3e440]:
+                - 'link "Spiti Valley: The Great Escape" [ref=f3e441] [cursor=pointer]':
+                  - /url: /packages/spiti-valley-the-great-escape
+              - generic [ref=f3e442]: Shimla to Shimla
+              - generic [ref=f3e446]:
+                - generic [ref=f3e447]: 7N / 8D
+                - generic [ref=f3e451]: 13 Mar 2027
+              - generic [ref=f3e454]:
+                - generic [ref=f3e455]:
+                  - deletion [ref=f3e456]: ₹22,999
+                  - strong [ref=f3e457]: ₹18,999 / person
+                - generic [ref=f3e458]: Save₹4,000
+              - generic [ref=f3e459]:
+                - link "View Trip" [ref=f3e460] [cursor=pointer]:
+                  - /url: /packages/spiti-valley-the-great-escape
+                - button "Get a Quote" [ref=f3e461] [cursor=pointer]
+          - article [ref=f3e462]:
+            - img "Ladakh illustrative travel photography" [ref=f3e463]
+            - 'link "Explore Ladakh: Roads to Remember" [ref=f3e465] [cursor=pointer]':
+              - /url: /packages/ladakh-roads-to-remember
+            - generic [ref=f3e466]: Curated escape
+            - 'button "Save Ladakh: Roads to Remember to wishlist" [ref=f3e467] [cursor=pointer]'
+            - generic [aria-hidden]:
+              - generic: FIND YOUR TRIPPY SIDE
+              - strong: Ladakh
+              - emphasis: where the wild roads lead
+            - generic [ref=f3e470]:
+              - heading [level=3] [ref=f3e471]:
+                - 'link "Ladakh: Roads to Remember" [ref=f3e472] [cursor=pointer]':
+                  - /url: /packages/ladakh-roads-to-remember
+              - generic [ref=f3e473]: Leh to Leh
+              - generic [ref=f3e477]:
+                - generic [ref=f3e478]: 6N / 7D
+                - generic [ref=f3e482]: 13 Mar 2027
+              - generic [ref=f3e485]:
+                - generic [ref=f3e486]:
+                  - deletion [ref=f3e487]: ₹26,999
+                  - strong [ref=f3e488]: ₹22,999 / person
+                - generic [ref=f3e489]: Save₹4,000
+              - generic [ref=f3e490]:
+                - link "View Trip" [ref=f3e491] [cursor=pointer]:
+                  - /url: /packages/ladakh-roads-to-remember
+                - button "Get a Quote" [ref=f3e492] [cursor=pointer]
+          - article [ref=f3e493]:
+            - img "Meghalaya illustrative travel artwork" [ref=f3e494]
+            - 'link "Explore Meghalaya: Into the Clouds" [ref=f3e496] [cursor=pointer]':
+              - /url: /packages/meghalaya-into-the-clouds
+            - generic [ref=f3e497]: Bestseller
+            - 'button "Save Meghalaya: Into the Clouds to wishlist" [ref=f3e498] [cursor=pointer]'
+            - generic [aria-hidden]:
+              - generic: FIND YOUR TRIPPY SIDE
+              - strong: Meghalaya
+              - emphasis: somewhere above the clouds
+            - generic [ref=f3e501]:
+              - heading [level=3] [ref=f3e502]:
+                - 'link "Meghalaya: Into the Clouds" [ref=f3e503] [cursor=pointer]':
+                  - /url: /packages/meghalaya-into-the-clouds
+              - generic [ref=f3e504]: Guwahati to Cherrapunji
+              - generic [ref=f3e508]:
+                - generic [ref=f3e509]: 5N / 6D
+                - generic [ref=f3e513]: 28 Nov 2026
+              - generic [ref=f3e516]:
+                - generic [ref=f3e517]:
+                  - deletion [ref=f3e518]: ₹21,999
+                  - strong [ref=f3e519]: ₹17,999 / person
+                - generic [ref=f3e520]: Save₹4,000
+              - generic [ref=f3e521]:
+                - link "View Trip" [ref=f3e522] [cursor=pointer]:
+                  - /url: /packages/meghalaya-into-the-clouds
+                - button "Get a Quote" [ref=f3e523] [cursor=pointer]
+          - article [ref=f3e524]:
+            - img "Kerala illustrative travel photography" [ref=f3e525]
+            - 'link "Explore Kerala: Backwaters & Beautiful Days" [ref=f3e527] [cursor=pointer]':
+              - /url: /packages/kerala-backwaters-beautiful-days
+            - generic [ref=f3e528]: Curated escape
+            - 'button "Save Kerala: Backwaters & Beautiful Days to wishlist" [ref=f3e529] [cursor=pointer]'
+            - generic [aria-hidden]:
+              - generic: FIND YOUR TRIPPY SIDE
+              - strong: Kerala
+              - emphasis: slow down. breathe it in.
+            - generic [ref=f3e532]:
+              - heading [level=3] [ref=f3e533]:
+                - 'link "Kerala: Backwaters & Beautiful Days" [ref=f3e534] [cursor=pointer]':
+                  - /url: /packages/kerala-backwaters-beautiful-days
+              - generic [ref=f3e535]: Kochi to Alleppey
+              - generic [ref=f3e539]:
+                - generic [ref=f3e540]: 5N / 6D
+                - generic [ref=f3e544]: 28 Nov 2026
+              - generic [ref=f3e547]:
+                - generic [ref=f3e548]:
+                  - deletion [ref=f3e549]: ₹18,999
+                  - strong [ref=f3e550]: ₹14,999 / person
+                - generic [ref=f3e551]: Save₹4,000
+              - generic [ref=f3e552]:
+                - link "View Trip" [ref=f3e553] [cursor=pointer]:
+                  - /url: /packages/kerala-backwaters-beautiful-days
+                - button "Get a Quote" [ref=f3e554] [cursor=pointer]
+          - article [ref=f3e555]:
+            - img "Goa illustrative travel photography" [ref=f3e556]
+            - 'link "Explore Goa: A Well-deserved Pause" [ref=f3e558] [cursor=pointer]':
+              - /url: /packages/goa-a-well-deserved-pause
+            - generic [ref=f3e559]: Curated escape
+            - 'button "Save Goa: A Well-deserved Pause to wishlist" [ref=f3e560] [cursor=pointer]'
+            - generic [aria-hidden]:
+              - generic: FIND YOUR TRIPPY SIDE
+              - strong: Goa
+              - emphasis: sunsets look good on you
+            - generic [ref=f3e563]:
+              - heading [level=3] [ref=f3e564]:
+                - 'link "Goa: A Well-deserved Pause" [ref=f3e565] [cursor=pointer]':
+                  - /url: /packages/goa-a-well-deserved-pause
+              - generic [ref=f3e566]: Goa to South Goa
+              - generic [ref=f3e570]:
+                - generic [ref=f3e571]: 3N / 4D
+                - generic [ref=f3e575]: 28 Nov 2026
+              - generic [ref=f3e578]:
+                - generic [ref=f3e579]:
+                  - deletion [ref=f3e580]: ₹11,999
+                  - strong [ref=f3e581]: ₹7,999 / person
+                - generic [ref=f3e582]: Save₹4,000
+              - generic [ref=f3e583]:
+                - link "View Trip" [ref=f3e584] [cursor=pointer]:
+                  - /url: /packages/goa-a-well-deserved-pause
+                - button "Get a Quote" [ref=f3e585] [cursor=pointer]
+          - article [ref=f3e586]:
+            - img "Rajasthan illustrative travel photography" [ref=f3e587]
+            - 'link "Explore Rajasthan: Colours of the Desert" [ref=f3e589] [cursor=pointer]':
+              - /url: /packages/rajasthan-colours-of-the-desert
+            - generic [ref=f3e590]: Bestseller
+            - 'button "Save Rajasthan: Colours of the Desert to wishlist" [ref=f3e591] [cursor=pointer]'
+            - generic [aria-hidden]:
+              - generic: FIND YOUR TRIPPY SIDE
+              - strong: Rajasthan
+              - emphasis: a thousand colourful stories
+            - generic [ref=f3e594]:
+              - heading [level=3] [ref=f3e595]:
+                - 'link "Rajasthan: Colours of the Desert" [ref=f3e596] [cursor=pointer]':
+                  - /url: /packages/rajasthan-colours-of-the-desert
+              - generic [ref=f3e597]: Jaipur to Jaisalmer
+              - generic [ref=f3e601]:
+                - generic [ref=f3e602]: 6N / 7D
+                - generic [ref=f3e606]: 28 Nov 2026
+              - generic [ref=f3e609]:
+                - generic [ref=f3e610]:
+                  - deletion [ref=f3e611]: ₹20,999
+                  - strong [ref=f3e612]: ₹16,999 / person
+                - generic [ref=f3e613]: Save₹4,000
+              - generic [ref=f3e614]:
+                - link "View Trip" [ref=f3e615] [cursor=pointer]:
+                  - /url: /packages/rajasthan-colours-of-the-desert
+                - button "Get a Quote" [ref=f3e616] [cursor=pointer]
+          - article [ref=f3e617]:
+            - img "Andaman illustrative travel photography" [ref=f3e618]
+            - 'link "Explore Andaman: Somewhere in the Blue" [ref=f3e620] [cursor=pointer]':
+              - /url: /packages/andaman-somewhere-in-the-blue
+            - generic [ref=f3e621]: Curated escape
+            - 'button "Save Andaman: Somewhere in the Blue to wishlist" [ref=f3e622] [cursor=pointer]'
+            - generic [aria-hidden]:
+              - generic: FIND YOUR TRIPPY SIDE
+              - strong: Andaman
+              - emphasis: somewhere in the blue
+            - generic [ref=f3e625]:
+              - heading [level=3] [ref=f3e626]:
+                - 'link "Andaman: Somewhere in the Blue" [ref=f3e627] [cursor=pointer]':
+                  - /url: /packages/andaman-somewhere-in-the-blue
+              - generic [ref=f3e628]: Port Blair to Neil Island
+              - generic [ref=f3e632]:
+                - generic [ref=f3e633]: 5N / 6D
+                - generic [ref=f3e637]: 28 Nov 2026
+              - generic [ref=f3e640]:
+                - generic [ref=f3e641]:
+                  - deletion [ref=f3e642]: ₹27,999
+                  - strong [ref=f3e643]: ₹23,999 / person
+                - generic [ref=f3e644]: Save₹4,000
+              - generic [ref=f3e645]:
+                - link "View Trip" [ref=f3e646] [cursor=pointer]:
+                  - /url: /packages/andaman-somewhere-in-the-blue
+                - button "Get a Quote" [ref=f3e647] [cursor=pointer]
+          - article [ref=f3e648]:
+            - img "Uttarakhand illustrative travel photography" [ref=f3e649]
+            - 'link "Explore Rishikesh: A Riverside Weekend" [ref=f3e651] [cursor=pointer]':
+              - /url: /packages/rishikesh-a-riverside-weekend
+            - generic [ref=f3e652]: Curated escape
+            - 'button "Save Rishikesh: A Riverside Weekend to wishlist" [ref=f3e653] [cursor=pointer]'
+            - generic [aria-hidden]:
+              - generic: FIND YOUR TRIPPY SIDE
+              - strong: Uttarakhand
+              - emphasis: leave the everyday behind
+            - generic [ref=f3e656]:
+              - heading [level=3] [ref=f3e657]:
+                - 'link "Rishikesh: A Riverside Weekend" [ref=f3e658] [cursor=pointer]':
+                  - /url: /packages/rishikesh-a-riverside-weekend
+              - generic [ref=f3e659]: Delhi to Delhi
+              - generic [ref=f3e663]:
+                - generic [ref=f3e664]: 2N / 3D
+                - generic [ref=f3e668]: 28 Nov 2026
+              - generic [ref=f3e671]:
+                - generic [ref=f3e672]:
+                  - deletion [ref=f3e673]: ₹9,999
+                  - strong [ref=f3e674]: ₹5,999 / person
+                - generic [ref=f3e675]: Save₹4,000
+              - generic [ref=f3e676]:
+                - link "View Trip" [ref=f3e677] [cursor=pointer]:
+                  - /url: /packages/rishikesh-a-riverside-weekend
+                - button "Get a Quote" [ref=f3e678] [cursor=pointer]
+          - article [ref=f3e679]:
+            - img "Uttarakhand illustrative travel photography" [ref=f3e680]
+            - 'link "Explore Chopta & Tungnath: Above the Everyday" [ref=f3e682] [cursor=pointer]':
+              - /url: /packages/chopta-tungnath-above-the-everyday
+            - generic [ref=f3e683]: Bestseller
+            - 'button "Save Chopta & Tungnath: Above the Everyday to wishlist" [ref=f3e684] [cursor=pointer]'
+            - generic [aria-hidden]:
+              - generic: FIND YOUR TRIPPY SIDE
+              - strong: Uttarakhand
+              - emphasis: leave the everyday behind
+            - generic [ref=f3e687]:
+              - heading [level=3] [ref=f3e688]:
+                - 'link "Chopta & Tungnath: Above the Everyday" [ref=f3e689] [cursor=pointer]':
+                  - /url: /packages/chopta-tungnath-above-the-everyday
+              - generic [ref=f3e690]: Rishikesh to Rishikesh
+              - generic [ref=f3e694]:
+                - generic [ref=f3e695]: 4N / 5D
+                - generic [ref=f3e699]: 13 Mar 2027
+              - generic [ref=f3e702]:
+                - generic [ref=f3e703]:
+                  - deletion [ref=f3e704]: ₹13,999
+                  - strong [ref=f3e705]: ₹9,999 / person
+                - generic [ref=f3e706]: Save₹4,000
+              - generic [ref=f3e707]:
+                - link "View Trip" [ref=f3e708] [cursor=pointer]:
+                  - /url: /packages/chopta-tungnath-above-the-everyday
+                - button "Get a Quote" [ref=f3e709] [cursor=pointer]
+          - article [ref=f3e710]:
+            - img "Himachal Pradesh illustrative travel artwork" [ref=f3e711]
+            - 'link "Explore Triund: A Weekend under the Stars" [ref=f3e713] [cursor=pointer]':
+              - /url: /packages/triund-a-weekend-under-the-stars
+            - generic [ref=f3e714]: Curated escape
+            - 'button "Save Triund: A Weekend under the Stars to wishlist" [ref=f3e715] [cursor=pointer]'
+            - generic [aria-hidden]:
+              - generic: FIND YOUR TRIPPY SIDE
+              - strong: Himachal
+              - emphasis: follow the mountain calling
+            - generic [ref=f3e718]:
+              - heading [level=3] [ref=f3e719]:
+                - 'link "Triund: A Weekend under the Stars" [ref=f3e720] [cursor=pointer]':
+                  - /url: /packages/triund-a-weekend-under-the-stars
+              - generic [ref=f3e721]: Dharamshala to Triund
+              - generic [ref=f3e725]:
+                - generic [ref=f3e726]: 2N / 3D
+                - generic [ref=f3e730]: 28 Nov 2026
+              - generic [ref=f3e733]:
+                - generic [ref=f3e734]:
+                  - deletion [ref=f3e735]: ₹10,499
+                  - strong [ref=f3e736]: ₹6,499 / person
+                - generic [ref=f3e737]: Save₹4,000
+              - generic [ref=f3e738]:
+                - link "View Trip" [ref=f3e739] [cursor=pointer]:
+                  - /url: /packages/triund-a-weekend-under-the-stars
+                - button "Get a Quote" [ref=f3e740] [cursor=pointer]
+          - article [ref=f3e741]:
+            - img "Meghalaya illustrative travel artwork" [ref=f3e742]
+            - 'link "Explore Meghalaya: Girls on the Go" [ref=f3e744] [cursor=pointer]':
+              - /url: /packages/meghalaya-girls-on-the-go
+            - generic [ref=f3e745]: Bestseller
+            - 'button "Save Meghalaya: Girls on the Go to wishlist" [ref=f3e746] [cursor=pointer]'
+            - generic [aria-hidden]:
+              - generic: FIND YOUR TRIPPY SIDE
+              - strong: Meghalaya
+              - emphasis: somewhere above the clouds
+            - generic [ref=f3e749]:
+              - heading [level=3] [ref=f3e750]:
+                - 'link "Meghalaya: Girls on the Go" [ref=f3e751] [cursor=pointer]':
+                  - /url: /packages/meghalaya-girls-on-the-go
+              - generic [ref=f3e752]: Guwahati to Dawki
+              - generic [ref=f3e756]:
+                - generic [ref=f3e757]: 5N / 6D
+                - generic [ref=f3e761]: 28 Nov 2026
+              - generic [ref=f3e764]:
+                - generic [ref=f3e765]:
+                  - deletion [ref=f3e766]: ₹22,999
+                  - strong [ref=f3e767]: ₹18,999 / person
+                - generic [ref=f3e768]: Save₹4,000
+              - generic [ref=f3e769]:
+                - link "View Trip" [ref=f3e770] [cursor=pointer]:
+                  - /url: /packages/meghalaya-girls-on-the-go
+                - button "Get a Quote" [ref=f3e771] [cursor=pointer]
+          - article [ref=f3e772]:
+            - img "Kerala illustrative travel photography" [ref=f3e773]
+            - 'link "Explore Kerala: Your Journey, Your Pace" [ref=f3e775] [cursor=pointer]':
+              - /url: /packages/kerala-your-journey-your-pace
+            - generic [ref=f3e776]: Curated escape
+            - 'button "Save Kerala: Your Journey, Your Pace to wishlist" [ref=f3e777] [cursor=pointer]'
+            - generic [aria-hidden]:
+              - generic: FIND YOUR TRIPPY SIDE
+              - strong: Kerala
+              - emphasis: slow down. breathe it in.
+            - generic [ref=f3e780]:
+              - heading [level=3] [ref=f3e781]:
+                - 'link "Kerala: Your Journey, Your Pace" [ref=f3e782] [cursor=pointer]':
+                  - /url: /packages/kerala-your-journey-your-pace
+              - generic [ref=f3e783]: Kochi to Kumarakom
+              - generic [ref=f3e787]:
+                - generic [ref=f3e788]: 6N / 7D
+                - generic [ref=f3e792]: 28 Nov 2026
+              - generic [ref=f3e795]:
+                - generic [ref=f3e796]:
+                  - deletion [ref=f3e797]: ₹25,999
+                  - strong [ref=f3e798]: ₹21,999 / person
+                - generic [ref=f3e799]: Save₹4,000
+              - generic [ref=f3e800]:
+                - link "View Trip" [ref=f3e801] [cursor=pointer]:
+                  - /url: /packages/kerala-your-journey-your-pace
+                - button "Get a Quote" [ref=f3e802] [cursor=pointer]
+          - article [ref=f3e803]:
+            - img "Kashmir illustrative travel photography" [ref=f3e804]
+            - 'link "Explore Kashmir for Two: A Mountain Love Story" [ref=f3e806] [cursor=pointer]':
+              - /url: /packages/kashmir-for-two-a-mountain-love-story
+            - generic [ref=f3e807]: Curated escape
+            - 'button "Save Kashmir for Two: A Mountain Love Story to wishlist" [ref=f3e808] [cursor=pointer]'
+            - generic [aria-hidden]:
+              - generic: FIND YOUR TRIPPY SIDE
+              - strong: Kashmir
+              - emphasis: a little closer to paradise
+            - generic [ref=f3e811]:
+              - heading [level=3] [ref=f3e812]:
+                - 'link "Kashmir for Two: A Mountain Love Story" [ref=f3e813] [cursor=pointer]':
+                  - /url: /packages/kashmir-for-two-a-mountain-love-story
+              - generic [ref=f3e814]: Srinagar to Gulmarg
+              - generic [ref=f3e818]:
+                - generic [ref=f3e819]: 6N / 7D
+                - generic [ref=f3e823]: 28 Nov 2026
+              - generic [ref=f3e826]:
+                - generic [ref=f3e827]:
+                  - deletion [ref=f3e828]: ₹28,999
+                  - strong [ref=f3e829]: ₹24,999 / person
+                - generic [ref=f3e830]: Save₹4,000
+              - generic [ref=f3e831]:
+                - link "View Trip" [ref=f3e832] [cursor=pointer]:
+                  - /url: /packages/kashmir-for-two-a-mountain-love-story
+                - button "Get a Quote" [ref=f3e833] [cursor=pointer]
+        - generic [ref=f3e834]:
+          - paragraph [ref=f3e835]: Illustrative art & photography · Sample prices and departures
+          - generic [ref=f3e836]:
+            - button "Show Upcoming Trips page 1" [pressed] [ref=f3e837] [cursor=pointer]
+            - button "Show Upcoming Trips page 2" [ref=f3e838] [cursor=pointer]
+            - button "Show Upcoming Trips page 3" [ref=f3e839] [cursor=pointer]
+            - button "Show Upcoming Trips page 4" [ref=f3e840] [cursor=pointer]
+            - button "Show Upcoming Trips page 5" [ref=f3e841] [cursor=pointer]
+            - button "Show Upcoming Trips page 6" [ref=f3e842] [cursor=pointer]
+            - button "Show Upcoming Trips page 7" [ref=f3e843] [cursor=pointer]
+            - button "Show Upcoming Trips page 8" [ref=f3e844] [cursor=pointer]
+          - link "View all trips" [ref=f3e845] [cursor=pointer]:
+            - /url: /upcoming-trips
+      - generic [ref=f3e846]:
+        - generic [ref=f3e847]:
+          - generic [ref=f3e848]:
+            - generic [ref=f3e849]: YOUR NEXT GREAT STORY STARTS HERE
+            - heading "Best Sellers" [level=2] [ref=f3e852]
+          - generic [ref=f3e853]:
+            - button "Previous Best Sellers" [disabled] [ref=f3e854]
+            - button "Next Best Sellers" [ref=f3e857] [cursor=pointer]
+        - tablist "Best Sellers categories" [ref=f3e860]:
+          - tab "Backpacking" [selected] [ref=f3e861] [cursor=pointer]
+          - tab "International" [ref=f3e862] [cursor=pointer]
+          - tab "Road Trips" [ref=f3e863] [cursor=pointer]
+          - tab "Treks" [ref=f3e864] [cursor=pointer]
+          - tab "All Girls" [ref=f3e865] [cursor=pointer]
+        - tabpanel [ref=f3e866]:
+          - article [ref=f3e867]:
+            - img "Himachal Pradesh illustrative travel artwork" [ref=f3e868]
+            - 'link "Explore Manali & Kasol: Mountain Calling" [ref=f3e870] [cursor=pointer]':
+              - /url: /packages/manali-kasol-mountain-calling
+            - generic [ref=f3e871]: Community pick
+            - 'button "Save Manali & Kasol: Mountain Calling to wishlist" [ref=f3e872] [cursor=pointer]'
+            - generic [aria-hidden]:
+              - generic: FIND YOUR TRIPPY SIDE
+              - strong: Himachal
+              - emphasis: follow the mountain calling
+            - generic [ref=f3e875]:
+              - heading [level=3] [ref=f3e876]:
+                - 'link "Manali & Kasol: Mountain Calling" [ref=f3e877] [cursor=pointer]':
+                  - /url: /packages/manali-kasol-mountain-calling
+              - generic [ref=f3e878]: Delhi to Kasol
+              - generic [ref=f3e882]:
+                - generic [ref=f3e883]: 5N / 6D
+                - generic [ref=f3e887]: Nov – Apr
+              - generic [ref=f3e890]:
+                - generic [ref=f3e891]:
+                  - deletion [ref=f3e892]: ₹12,999
+                  - strong [ref=f3e893]: ₹8,999 / person
+                - generic [ref=f3e894]: Save₹4,000
+              - generic [ref=f3e895]:
+                - link "View Trip" [ref=f3e896] [cursor=pointer]:
+                  - /url: /packages/manali-kasol-mountain-calling
+                - button "Get a Quote" [ref=f3e897] [cursor=pointer]
+          - article [ref=f3e898]:
+            - img "Meghalaya illustrative travel artwork" [ref=f3e899]
+            - 'link "Explore Meghalaya: Into the Clouds" [ref=f3e901] [cursor=pointer]':
+              - /url: /packages/meghalaya-into-the-clouds
+            - generic [ref=f3e902]: Bestseller
+            - 'button "Save Meghalaya: Into the Clouds to wishlist" [ref=f3e903] [cursor=pointer]'
+            - generic [aria-hidden]:
+              - generic: FIND YOUR TRIPPY SIDE
+              - strong: Meghalaya
+              - emphasis: somewhere above the clouds
+            - generic [ref=f3e906]:
+              - heading [level=3] [ref=f3e907]:
+                - 'link "Meghalaya: Into the Clouds" [ref=f3e908] [cursor=pointer]':
+                  - /url: /packages/meghalaya-into-the-clouds
+              - generic [ref=f3e909]: Guwahati to Cherrapunji
+              - generic [ref=f3e913]:
+                - generic [ref=f3e914]: 5N / 6D
+                - generic [ref=f3e918]: Nov – Apr
+              - generic [ref=f3e921]:
+                - generic [ref=f3e922]:
+                  - deletion [ref=f3e923]: ₹21,999
+                  - strong [ref=f3e924]: ₹17,999 / person
+                - generic [ref=f3e925]: Save₹4,000
+              - generic [ref=f3e926]:
+                - link "View Trip" [ref=f3e927] [cursor=pointer]:
+                  - /url: /packages/meghalaya-into-the-clouds
+                - button "Get a Quote" [ref=f3e928] [cursor=pointer]
+          - article [ref=f3e929]:
+            - img "Bhutan illustrative travel photography" [ref=f3e930]
+            - 'link "Explore Bhutan: Happiness along the Way" [ref=f3e932] [cursor=pointer]':
+              - /url: /packages/bhutan-happiness-along-the-way
+            - generic [ref=f3e933]: Bestseller
+            - 'button "Save Bhutan: Happiness along the Way to wishlist" [ref=f3e934] [cursor=pointer]'
+            - generic [aria-hidden]:
+              - generic: FIND YOUR TRIPPY SIDE
+              - strong: Bhutan
+              - emphasis: new places. new perspectives.
+            - generic [ref=f3e937]:
+              - heading [level=3] [ref=f3e938]:
+                - 'link "Bhutan: Happiness along the Way" [ref=f3e939] [cursor=pointer]':
+                  - /url: /packages/bhutan-happiness-along-the-way
+              - generic [ref=f3e940]: Paro to Punakha
+              - generic [ref=f3e944]:
+                - generic [ref=f3e945]: 6N / 7D
+                - generic [ref=f3e949]: Nov – Apr
+              - generic [ref=f3e952]:
+                - generic [ref=f3e953]:
+                  - deletion [ref=f3e954]: ₹35,999
+                  - strong [ref=f3e955]: ₹28,999 / person
+                - generic [ref=f3e956]: Save₹7,000
+              - generic [ref=f3e957]:
+                - link "View Trip" [ref=f3e958] [cursor=pointer]:
+                  - /url: /packages/bhutan-happiness-along-the-way
+                - button "Get a Quote" [ref=f3e959] [cursor=pointer]
+        - generic [ref=f3e960]:
+          - paragraph [ref=f3e961]: Illustrative art & photography · Sample prices and departures
+          - generic [ref=f3e962]:
+            - button "Show Best Sellers page 1" [pressed] [ref=f3e963] [cursor=pointer]
+            - button "Show Best Sellers page 2" [ref=f3e964] [cursor=pointer]
+          - link "View all trips" [ref=f3e965] [cursor=pointer]:
+            - /url: /packages
+      - generic [ref=f3e966]:
+        - generic [ref=f3e967]:
+          - generic [ref=f3e968]: PAY LESS. TRAVEL MORE.
+          - heading "Big dreams. A smarter budget." [level=2] [ref=f3e972]: Big dreams.A smarter budget.
+          - paragraph [ref=f3e973]: Your next adventure should fit your life.Build an itinerary around the things that matter to you.
+          - generic [ref=f3e974]:
+            - generic [ref=f3e975]: Your destination
+            - generic [ref=f3e979]: Your budget
+            - generic [ref=f3e983]: Your dates
+          - link "Make it my kind of trip" [ref=f3e986] [cursor=pointer]:
+            - /url: /customized-trips
+        - generic [aria-hidden] [ref=f3e987]:
+          - generic [ref=f3e988]: take the scenic route
+          - generic [ref=f3e991]: a little island time
+          - generic [ref=f3e994]: find a new perspective
+          - generic [ref=f3e997]: ✦
+      - generic [ref=f3e998]:
+        - generic [ref=f3e999]:
+          - generic [ref=f3e1000]:
+            - generic [ref=f3e1001]: A LITTLE MORE PERSONAL
+            - heading "Customized Tours" [level=2] [ref=f3e1002]
+          - generic [ref=f3e1003]:
+            - button "Previous customized destinations" [ref=f3e1004] [cursor=pointer]
+            - button "Next customized destinations" [ref=f3e1007] [cursor=pointer]
+        - tablist "Customized tour destinations" [ref=f3e1010]:
+          - tab "International" [selected] [ref=f3e1011] [cursor=pointer]
+          - tab "Within India" [ref=f3e1012] [cursor=pointer]
+        - tabpanel [ref=f3e1013]:
+          - link "Bali travel scenery 2 sample trips Bali Island days, endless ways Your dates. Your way." [ref=f3e1014] [cursor=pointer]:
+            - /url: /destinations/bali
+            - img "Bali travel scenery" [ref=f3e1015]
+            - generic [ref=f3e1016]: 2 sample trips
+            - generic [ref=f3e1017]:
+              - heading "Bali" [level=3] [ref=f3e1018]
+              - paragraph [ref=f3e1019]: Island days, endless ways
+              - generic [ref=f3e1020]: Your dates. Your way.
+          - link "Thailand travel scenery 1 sample trip Thailand A different kind of everyday Your dates. Your way." [ref=f3e1021] [cursor=pointer]:
+            - /url: /destinations/thailand
+            - img "Thailand travel scenery" [ref=f3e1022]
+            - generic [ref=f3e1023]: 1 sample trip
+            - generic [ref=f3e1024]:
+              - heading "Thailand" [level=3] [ref=f3e1025]
+              - paragraph [ref=f3e1026]: A different kind of everyday
+              - generic [ref=f3e1027]: Your dates. Your way.
+          - link "Vietnam travel scenery 1 sample trip Vietnam Made for curious souls Your dates. Your way." [ref=f3e1028] [cursor=pointer]:
+            - /url: /destinations/vietnam
+            - img "Vietnam travel scenery" [ref=f3e1029]
+            - generic [ref=f3e1030]: 1 sample trip
+            - generic [ref=f3e1031]:
+              - heading "Vietnam" [level=3] [ref=f3e1032]
+              - paragraph [ref=f3e1033]: Made for curious souls
+              - generic [ref=f3e1034]: Your dates. Your way.
+          - link "Dubai travel scenery 1 sample trip Dubai Beyond the skyline Your dates. Your way." [ref=f3e1035] [cursor=pointer]:
+            - /url: /destinations/dubai
+            - img "Dubai travel scenery" [ref=f3e1036]
+            - generic [ref=f3e1037]: 1 sample trip
+            - generic [ref=f3e1038]:
+              - heading "Dubai" [level=3] [ref=f3e1039]
+              - paragraph [ref=f3e1040]: Beyond the skyline
+              - generic [ref=f3e1041]: Your dates. Your way.
+          - link "Singapore travel scenery 1 sample trip Singapore Small island, big discoveries Your dates. Your way." [ref=f3e1042] [cursor=pointer]:
+            - /url: /destinations/singapore
+            - img "Singapore travel scenery" [ref=f3e1043]
+            - generic [ref=f3e1044]: 1 sample trip
+            - generic [ref=f3e1045]:
+              - heading "Singapore" [level=3] [ref=f3e1046]
+              - paragraph [ref=f3e1047]: Small island, big discoveries
+              - generic [ref=f3e1048]: Your dates. Your way.
+          - link "Bhutan travel scenery 1 sample trip Bhutan A breath of something different Your dates. Your way." [ref=f3e1049] [cursor=pointer]:
+            - /url: /destinations/bhutan
+            - img "Bhutan travel scenery" [ref=f3e1050]
+            - generic [ref=f3e1051]: 1 sample trip
+            - generic [ref=f3e1052]:
+              - heading "Bhutan" [level=3] [ref=f3e1053]
+              - paragraph [ref=f3e1054]: A breath of something different
+              - generic [ref=f3e1055]: Your dates. Your way.
+          - link "Maldives travel scenery 1 sample trip Maldives Let the world wait Your dates. Your way." [ref=f3e1056] [cursor=pointer]:
+            - /url: /destinations/maldives
+            - img "Maldives travel scenery" [ref=f3e1057]
+            - generic [ref=f3e1058]: 1 sample trip
+            - generic [ref=f3e1059]:
+              - heading "Maldives" [level=3] [ref=f3e1060]
+              - paragraph [ref=f3e1061]: Let the world wait
+              - generic [ref=f3e1062]: Your dates. Your way.
+          - link "Malaysia travel scenery 1 sample trip Malaysia A world of little wonders Your dates. Your way." [ref=f3e1063] [cursor=pointer]:
+            - /url: /destinations/malaysia
+            - img "Malaysia travel scenery" [ref=f3e1064]
+            - generic [ref=f3e1065]: 1 sample trip
+            - generic [ref=f3e1066]:
+              - heading "Malaysia" [level=3] [ref=f3e1067]
+              - paragraph [ref=f3e1068]: A world of little wonders
+              - generic [ref=f3e1069]: Your dates. Your way.
+        - generic [ref=f3e1070]:
+          - paragraph [ref=f3e1071]: Somewhere you’ve always wanted to go. A trip that’s entirely yours.
+          - link "Plan a custom trip" [ref=f3e1072] [cursor=pointer]:
+            - /url: /customized-trips
+      - generic [ref=f3e1074]:
+        - generic [ref=f3e1076]:
+          - generic [ref=f3e1077]: A LITTLE MORE HEART IN EVERY JOURNEY
+          - heading "Why go the TrippyBaba way?" [level=2] [ref=f3e1078]
+          - paragraph [ref=f3e1079]: Because how you travel matters just as much as where you go.
+        - generic [ref=f3e1080]:
+          - generic [ref=f3e1081]:
+            - heading "Big experiences. Fair prices." [level=3] [ref=f3e1086]
+            - paragraph [ref=f3e1087]: More of what makes a trip memorable, with a budget that makes sense.
+          - generic [ref=f3e1088]:
+            - heading "Every detail, thought through." [level=3] [ref=f3e1092]
+            - paragraph [ref=f3e1093]: Thoughtful routes, local moments and just enough room for the unexpected.
+          - generic [ref=f3e1094]:
+            - heading "Your trip. Your rhythm." [level=3] [ref=f3e1101]
+            - paragraph [ref=f3e1102]: A group adventure or a private escape — find a travel style that feels like you.
+          - generic [ref=f3e1103]:
+            - heading "A little help along the way." [level=3] [ref=f3e1107]
+            - paragraph [ref=f3e1108]: A travel support approach built around the questions that matter to you.
+          - generic [ref=f3e1109]:
+            - heading "Beyond the usual." [level=3] [ref=f3e1113]
+            - paragraph [ref=f3e1114]: Quiet trails, little-known corners and places that stay with you.
+          - generic [ref=f3e1115]:
+            - heading "Strangers to travel buddies." [level=3] [ref=f3e1122]
+            - paragraph [ref=f3e1123]: Shared sunsets and good conversations. That’s the beauty of going together.
+      - generic [ref=f3e1126]:
+        - generic [ref=f3e1129]:
+          - generic [ref=f3e1130]: GOOD PLACES. EVEN BETTER COMPANY.
+          - heading "A trip ends. The stories don’t." [level=2] [ref=f3e1131]
+          - paragraph [ref=f3e1132]: A glimpse of the moments we travel for. Illustrative community gallery.
+        - generic [ref=f3e1133]:
+          - generic [ref=f3e1134]:
+            - img "Mountain hiking inspiration" [ref=f3e1135]
+            - generic [ref=f3e1136]: take the long way
+          - generic [ref=f3e1137]:
+            - img "Friends sharing a moment" [ref=f3e1138]
+            - generic [ref=f3e1139]: find your people
+          - generic [ref=f3e1140]:
+            - img "Island travel inspiration" [ref=f3e1141]
+            - generic [ref=f3e1142]: stay a little longer
+          - generic [ref=f3e1143]:
+            - img "Mountain road trip inspiration" [ref=f3e1144]
+            - generic [ref=f3e1145]: make it a memory
+        - generic [ref=f3e1146]:
+          - generic [ref=f3e1147]:
+            - heading "The little things that stay with you." [level=3] [ref=f3e1151]: The little thingsthat stay with you.
+            - generic [ref=f3e1152]: Fictional reviews · Layout demo
+          - generic [ref=f3e1153]:
+            - paragraph [ref=f3e1154]: “The kind of trip where you forget to check your phone. Mountain mornings, new friends and so many little moments I’d love to relive.”
+            - generic [ref=f3e1155]:
+              - generic [ref=f3e1156]: AM
+              - generic [ref=f3e1157]:
+                - strong [ref=f3e1158]: Aarav M.
+                - generic [ref=f3e1159]: A mountain escape · Sample review
+          - generic [ref=f3e1160]:
+            - button "Previous sample review" [ref=f3e1161] [cursor=pointer]
+            - button "Next sample review" [ref=f3e1164] [cursor=pointer]
+      - generic [ref=f3e1168]:
+        - generic [ref=f3e1169]:
+          - generic [ref=f3e1170]:
+            - generic [ref=f3e1171]: FUEL FOR YOUR WANDERLUST
+            - heading "A little inspiration for the road." [level=2] [ref=f3e1172]
+            - paragraph [ref=f3e1173]: Travel stories, thoughtful tips and reasons to pack that bag.
+          - link "Read the journal" [ref=f3e1174] [cursor=pointer]:
+            - /url: /blogs
+        - generic [ref=f3e1175]:
+          - generic [ref=f3e1176]:
+            - link [ref=f3e1177] [cursor=pointer]:
+              - /url: /blogs/a-slower-side-of-kashmir
+              - img "The Kashmir you discover when you slow down" [ref=f3e1178]
+            - generic [ref=f3e1179]:
+              - generic [ref=f3e1180]: Destination stories
+              - generic [ref=f3e1181]: 5 min read
+            - heading [level=3] [ref=f3e1182]:
+              - link "The Kashmir you discover when you slow down" [ref=f3e1183] [cursor=pointer]:
+                - /url: /blogs/a-slower-side-of-kashmir
+            - paragraph [ref=f3e1184]: "Beyond the postcard views: lake mornings, little cafés and the joy of taking your time."
+            - link "Read the story" [ref=f3e1185] [cursor=pointer]:
+              - /url: /blogs/a-slower-side-of-kashmir
+          - generic [ref=f3e1186]:
+            - link [ref=f3e1187] [cursor=pointer]:
+              - /url: /blogs/your-first-group-trip
+              - img "Your first group trip? Here’s your starting point" [ref=f3e1188]
+            - generic [ref=f3e1189]:
+              - generic [ref=f3e1190]: Travel together
+              - generic [ref=f3e1191]: 4 min read
+            - heading [level=3] [ref=f3e1192]:
+              - link "Your first group trip? Here’s your starting point" [ref=f3e1193] [cursor=pointer]:
+                - /url: /blogs/your-first-group-trip
+            - paragraph [ref=f3e1194]: A small guide to packing light, meeting new people and saying yes to a new adventure.
+            - link "Read the story" [ref=f3e1195] [cursor=pointer]:
+              - /url: /blogs/your-first-group-trip
+          - generic [ref=f3e1196]:
+            - link [ref=f3e1197] [cursor=pointer]:
+              - /url: /blogs/bali-beyond-the-beaches
+              - 'img "Bali beyond the beaches: a curious traveller’s guide" [ref=f3e1198]'
+            - generic [ref=f3e1199]:
+              - generic [ref=f3e1200]: Travel inspiration
+              - generic [ref=f3e1201]: 6 min read
+            - heading [level=3] [ref=f3e1202]:
+              - 'link "Bali beyond the beaches: a curious traveller’s guide" [ref=f3e1203] [cursor=pointer]':
+                - /url: /blogs/bali-beyond-the-beaches
+            - paragraph [ref=f3e1204]: Rice terraces, creative corners and a slower island rhythm. There’s more to discover.
+            - link "Read the story" [ref=f3e1205] [cursor=pointer]:
+              - /url: /blogs/bali-beyond-the-beaches
+      - generic [ref=f3e1207]:
+        - generic [ref=f3e1208]:
+          - generic [ref=f3e1209]: A FEW THINGS YOU MIGHT BE WONDERING
+          - heading "Good questions. Honest answers." [level=2] [ref=f3e1210]: Good questions.Honest answers.
+          - paragraph [ref=f3e1211]: Still have something on your mind?We’re here to help you figure it out.
+          - link "Let’s talk travel" [ref=f3e1212] [cursor=pointer]:
+            - /url: /contact
+        - generic [ref=f3e1213]:
+          - generic [ref=f3e1214]:
+            - heading [level=3] [ref=f3e1215]:
+              - button "How do I book a trip with TrippyBaba?" [expanded] [ref=f3e1216] [cursor=pointer]
+            - paragraph [ref=f3e1219]: Choose a package and select Enquire Now. This frontend demo lets you try the full enquiry flow. It does not make a booking or send your details to a travel team.
+          - heading [level=3] [ref=f3e1221]:
+            - button "Can I join a group trip as a solo traveller?" [ref=f3e1222] [cursor=pointer]
+          - heading [level=3] [ref=f3e1225]:
+            - button "Can you customise my itinerary?" [ref=f3e1226] [cursor=pointer]
+          - heading [level=3] [ref=f3e1229]:
+            - button "How do payments and cancellations work?" [ref=f3e1230] [cursor=pointer]
+          - heading [level=3] [ref=f3e1233]:
+            - button "What is included in a package?" [ref=f3e1234] [cursor=pointer]
+          - heading [level=3] [ref=f3e1237]:
+            - button "Can I plan a private trip for a group?" [ref=f3e1238] [cursor=pointer]
+  - contentinfo [ref=f3e1240]:
+    - generic [ref=f3e1241]:
+      - generic [ref=f3e1242]:
+        - generic [ref=f3e1243]:
+          - generic [ref=f3e1244]: THE WORLD IS CALLING
+          - heading "Collect moments. Leave the ordinary behind." [level=2] [ref=f3e1245]: Collect moments.Leave the ordinary behind.
+        - link "Find your next adventure" [ref=f3e1246] [cursor=pointer]:
+          - /url: /customized-trips
+      - generic [ref=f3e1250]:
+        - generic [ref=f3e1251]:
+          - link "TrippyBaba home" [ref=f3e1252] [cursor=pointer]:
+            - /url: /
+            - img "Trippy Baba - Pay less travel more" [ref=f3e1254]
+          - paragraph [ref=f3e1255]: For the curious souls, the mountain chasers and the “let’s just go” kind of people.
+          - generic [ref=f3e1256]:
+            - link "Instagram contact information" [ref=f3e1257] [cursor=pointer]:
+              - /url: /contact#social
+            - link "Facebook contact information" [ref=f3e1261] [cursor=pointer]:
+              - /url: /contact#social
+            - link "YouTube contact information" [ref=f3e1264] [cursor=pointer]:
+              - /url: /contact#social
+        - generic [ref=f3e1268]:
+          - heading "Discover TrippyBaba" [level=3] [ref=f3e1269]
+          - link "Our story" [ref=f3e1270] [cursor=pointer]:
+            - /url: /about
+          - link "All trips" [ref=f3e1271] [cursor=pointer]:
+            - /url: /packages
+          - link "Upcoming departures" [ref=f3e1272] [cursor=pointer]:
+            - /url: /upcoming-trips
+          - link "Customised trips" [ref=f3e1273] [cursor=pointer]:
+            - /url: /customized-trips
+          - link "Travel journal" [ref=f3e1274] [cursor=pointer]:
+            - /url: /blogs
+          - link "Get in touch" [ref=f3e1275] [cursor=pointer]:
+            - /url: /contact
+        - generic [ref=f3e1276]:
+          - heading "Explore India" [level=3] [ref=f3e1277]
+          - link "Kashmir" [ref=f3e1278] [cursor=pointer]:
+            - /url: /destinations/kashmir
+          - link "Himachal Pradesh" [ref=f3e1279] [cursor=pointer]:
+            - /url: /destinations/himachal
+          - link "Spiti Valley" [ref=f3e1280] [cursor=pointer]:
+            - /url: /destinations/spiti
+          - link "Ladakh" [ref=f3e1281] [cursor=pointer]:
+            - /url: /destinations/ladakh
+          - link "Meghalaya" [ref=f3e1282] [cursor=pointer]:
+            - /url: /destinations/meghalaya
+          - link "Kerala" [ref=f3e1283] [cursor=pointer]:
+            - /url: /destinations/kerala
+        - generic [ref=f3e1284]:
+          - heading "Go international" [level=3] [ref=f3e1285]
+          - link "Bali" [ref=f3e1286] [cursor=pointer]:
+            - /url: /destinations/bali
+          - link "Thailand" [ref=f3e1287] [cursor=pointer]:
+            - /url: /destinations/thailand
+          - link "Vietnam" [ref=f3e1288] [cursor=pointer]:
+            - /url: /destinations/vietnam
+          - link "Dubai" [ref=f3e1289] [cursor=pointer]:
+            - /url: /destinations/dubai
+          - link "Bhutan" [ref=f3e1290] [cursor=pointer]:
+            - /url: /destinations/bhutan
+          - link "Maldives" [ref=f3e1291] [cursor=pointer]:
+            - /url: /destinations/maldives
+        - generic [ref=f3e1292]:
+          - heading "Your kind of travel" [level=3] [ref=f3e1293]
+          - link "Backpacking Trips" [ref=f3e1294] [cursor=pointer]:
+            - /url: /packages?category=Backpacking%20Trips
+          - link "Road Trips" [ref=f3e1295] [cursor=pointer]:
+            - /url: /packages?category=Road%20Trips
+          - link "Himalayan Treks" [ref=f3e1296] [cursor=pointer]:
+            - /url: /packages?category=Himalayan%20Treks
+          - link "All Girls Trips" [ref=f3e1297] [cursor=pointer]:
+            - /url: /packages?category=All%20Girls%20Trips
+          - heading "Say hello" [level=3] [ref=f3e1298]
+          - link "Contact details coming soon" [ref=f3e1299] [cursor=pointer]:
+            - /url: /contact
+          - paragraph [ref=f3e1303]: Made for adventures in India & beyond
+      - generic [ref=f3e1307]:
+        - generic [ref=f3e1308]: © 2026 TrippyBaba. A frontend travel demo.
+        - generic [ref=f3e1309]:
+          - link "Privacy Policy" [ref=f3e1310] [cursor=pointer]:
+            - /url: /policies/privacy
+          - link "Terms & Conditions" [ref=f3e1311] [cursor=pointer]:
+            - /url: /policies/terms
+          - link "Cancellation Policy" [ref=f3e1312] [cursor=pointer]:
+            - /url: /policies/cancellation
+      - paragraph [ref=f3e1313]: Sample prices, departures, availability and traveller stories are for demonstration only. No bookings, payments or enquiries are processed.
+  - button "Open travel assistance" [ref=f3e1314] [cursor=pointer]:
+    - generic [ref=f3e1317]: Let’s plan a trip
+  - generic [ref=f3e1322] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f3e1323]
+    - generic [ref=f3e1327]:
+      - button "Open issues overlay" [ref=f3e1328]:
+        - generic [ref=f3e1329]:
+          - generic [aria-hidden] [ref=f3e1330]: "0"
+          - generic [ref=f3e1331]: "1"
+        - generic [ref=f3e1332]: Issue
+      - button "Collapse issues badge" [ref=f3e1333]
+  - alert [ref=f3e1336]
+```
+
+# Test source
+
+```ts
+  1  | import { test, expect } from '@playwright/test';
+  2  | 
+  3  | test('theme toggle reveals from its centre and persists through navigation and reload', async ({ page }) => {
+  4  |   await page.emulateMedia({ colorScheme: 'light', reducedMotion: 'no-preference' });
+  5  |   const errors: string[] = [];
+  6  |   page.on('pageerror', error => errors.push(error.message));
+  7  |   page.on('console', message => { if (message.type() === 'error') errors.push(message.text()); });
+  8  |   await page.goto('/');
+  9  |   const toggle = page.getByRole('switch', { name: 'Dark theme' });
+  10 |   await expect(toggle).toHaveAttribute('aria-checked', 'false');
+  11 |   await expect(page.locator('.site-header .original-logo')).toHaveAttribute('src', /plain_logo/);
+  12 |   await page.evaluate(async () => { await document.fonts.ready; });
+  13 |   await page.waitForFunction(() => getComputedStyle(document.querySelector('.adventure-copy h1')!).opacity === '1');
+  14 |   await toggle.click();
+  15 |   await expect(toggle).toHaveAttribute('aria-checked', 'true');
+  16 |   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+  17 |   const animations = await page.evaluate(() => document.getAnimations().filter(animation => (animation.effect as KeyframeEffect)?.pseudoElement === '::view-transition-new(root)').map(animation => (animation.effect as KeyframeEffect).getKeyframes()));
+  18 |   expect(animations.length).toBe(1);
+  19 |   expect(animations[0][0].clipPath).toMatch(/^circle\(0px at /);
+  20 |   await page.waitForFunction(() => !document.getAnimations().some(animation => (animation.effect as KeyframeEffect)?.pseudoElement === '::view-transition-new(root)'));
+  21 |   await toggle.click();
+  22 |   await expect(toggle).toHaveAttribute('aria-checked', 'false');
+  23 |   await page.waitForFunction(() => !document.getAnimations().some(animation => (animation.effect as KeyframeEffect)?.pseudoElement === '::view-transition-new(root)'));
+  24 |   await toggle.click();
+  25 |   await expect(toggle).toHaveAttribute('aria-checked', 'true');
+  26 |   await page.waitForFunction(() => !document.getAnimations().some(animation => (animation.effect as KeyframeEffect)?.pseudoElement === '::view-transition-new(root)'));
+  27 |   await page.goto('/packages');
+  28 |   await expect(toggle).toHaveAttribute('aria-checked', 'true');
+  29 |   await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(16, 22, 25)');
+  30 |   await expect(page.locator('.package-card').first()).toHaveCSS('background-color', 'rgb(25, 34, 38)');
+  31 |   await page.reload();
+  32 |   await expect(toggle).toHaveAttribute('aria-checked', 'true');
+  33 |   await toggle.focus();
+  34 |   await page.keyboard.press('Space');
+  35 |   await expect(toggle).toHaveAttribute('aria-checked', 'false');
+  36 |   await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(250, 251, 249)');
+  37 |   expect(errors).toEqual([]);
+  38 | });
+  39 | 
+  40 | test('system theme and reduced motion work without animation', async ({ page }) => {
+  41 |   await page.emulateMedia({ colorScheme: 'dark', reducedMotion: 'reduce' });
+  42 |   await page.goto('/contact');
+  43 |   const toggle = page.getByRole('switch', { name: 'Dark theme' });
+  44 |   await expect(toggle).toHaveAttribute('aria-checked', 'true');
+  45 |   await expect(page.locator('.page-opening-curtain')).toHaveCSS('display', 'none');
+  46 |   await toggle.click();
+  47 |   await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
+  48 |   expect(await page.evaluate(() => document.getAnimations().filter(animation => (animation.effect as KeyframeEffect)?.pseudoElement === '::view-transition-new(root)').length)).toBe(0);
+  49 |   await page.reload();
+  50 |   await expect(toggle).toHaveAttribute('aria-checked', 'false');
+  51 |   await expect(page.locator('input').first()).toHaveCSS('color', 'rgb(25, 45, 40)');
+  52 | });
+  53 | 
+  54 | test('themes keep the homepage and forms within small viewports', async ({ page }) => {
+  55 |   const errors: string[] = [];
+  56 |   page.on('console', message => { if (message.type() === 'error') errors.push(message.text()); });
+  57 |   await page.emulateMedia({ reducedMotion: 'reduce', colorScheme: 'light' });
+  58 |   for (const width of [320, 390, 768, 1440]) {
+  59 |     await page.setViewportSize({ width, height: 950 });
+  60 |     await page.goto('/');
+  61 |     const toggle = page.getByRole('switch', { name: 'Dark theme' });
+  62 |     await expect(toggle).toBeInViewport();
+  63 |     for (let i = 0; i < 2; i++) {
+  64 |       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  65 |       await expect(page.locator('.hero-scene img').first()).toHaveCSS('filter', 'none');
+  66 |       await page.screenshot({ path: `artifacts/previews/theme-${await page.locator('html').getAttribute('data-theme')}-${width}.png`, caret: 'initial' });
+> 67 |       await toggle.click();
+     |                    ^ Error: locator.click: Test timeout of 60000ms exceeded.
+  68 |     }
+  69 |   }
+  70 |   expect(errors).toEqual([]);
+  71 | });
+  72 | 
+```
