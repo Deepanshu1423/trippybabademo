@@ -9,8 +9,8 @@
   --accent: #174e40;
   --border: #dce4df;
   --header: #fffffff5;
-  --hero-text: #17251f;
-  --hero-secondary: #36443d;
+  --hero-text: #f8faf9;
+  --hero-secondary: #e0e7e3;
   --hero-panel: #ffffffdc;
   --hero-border: #ffffffc2;
   --ivory: var(--page);
@@ -69,27 +69,25 @@ body { background: var(--page); }
 /* Neutral overlays preserve the photographs' own colours. */
 .adventure-hero { background: var(--page); color: var(--hero-text); }
 .adventure-hero .hero-scene img { filter: none; mix-blend-mode: normal; }
-.adventure-shade { background: linear-gradient(90deg,#fafbf9ed 0%,#fafbf9c2 25%,#fafbf91a 57%,#fafbf9a8 100%), linear-gradient(0deg,#fafbf9d9,transparent 55%); }
-[data-theme='dark'] .adventure-shade { background: linear-gradient(90deg,#090f19db 0%,#090f19a3 27%,#090f190a 58%,#090f1980 100%), linear-gradient(0deg,#090f19cf,transparent 55%); }
+.adventure-shade { background: linear-gradient(90deg,#090f19db 0%,#090f19a3 27%,#090f190a 58%,#090f1980 100%), linear-gradient(0deg,#090f19cf,transparent 55%); }
 .adventure-eyebrow, .adventure-intro, .stories-label, .stories-demo, .adventure-slider-tools, .adventure-slider-tools small, .hero-search-options, .hero-search-options select { color: var(--hero-secondary); }
 .adventure-copy h1, .hero-mantra { color: var(--hero-text); }
-.adventure-copy h1 .hero-destination-name, .hero-mantra > span { color: #80561e; }
-[data-theme='dark'] .adventure-copy h1 .hero-destination-name, [data-theme='dark'] .hero-mantra > span { color: #edc587; }
+.adventure-copy h1 .hero-destination-name, .hero-mantra > span { color: #edc587; }
 .headline-photo { border-color: var(--hero-border); }
-.hero-story { background: var(--hero-panel); border-color: var(--hero-border); color: var(--hero-text); box-shadow: 0 8px 28px #0000000a; }
-.hero-story p, .story-person strong { color: var(--hero-text); }
-.story-person span { color: var(--hero-secondary); }
+.hero-story { background: var(--hero-panel); border-color: var(--hero-border); color: var(--text); box-shadow: 0 8px 28px #0000000a; }
+.hero-story p, .story-person strong { color: var(--text); }
+.story-person span { color: var(--muted); }
 .story-avatar { background: var(--surface-soft); border-color: var(--line); color: var(--text); }
 .hero-location-search { background: var(--surface); color: var(--text); border: 1px solid var(--line); }
 .hero-location-search input { color: var(--text); }
 .hero-location-search input::placeholder { color: var(--muted); }
 .hero-search-options option { background: var(--surface); color: var(--text); }
 .hero-search-options select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%237e9186' stroke-width='1.5'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); }
-.adventure-slider-tools > button { border-color: var(--hero-border); background: var(--hero-panel); }
+.adventure-slider-tools > button { border-color: var(--hero-border); background: var(--hero-panel); color: var(--text); }
 .adventure-slider-tools > button:hover { background: var(--surface-soft); }
 .adventure-slider-tools .hero-dots button { background: var(--hero-secondary); }
 .adventure-slider-tools .hero-dots button.active { background: var(--gold); }
-.adventure-stats, .adventure-stats > div { border-color: var(--line); }
+.adventure-stats, .adventure-stats > div { border-color: #ffffff30; }
 .adventure-stats small, .adventure-stats > div > svg { color: var(--hero-secondary); }
 
 .travel-ribbon, .package-card, .departure-card, .empty-state, .month-select, .postcard, .floating-destination, .luxury-trip-search, .search-wrap { background: var(--surface); border-color: var(--line); }
@@ -157,8 +155,7 @@ input[type='checkbox'], input[type='radio'], input[type='range'] { accent-color:
   .nav-actions { gap: 8px; }
   .nav-search, .nav-plan { display: none; }
   .theme-toggle { width: 62px; height: 34px; }
-  .adventure-shade { background: linear-gradient(90deg,#fafbf9ed,#fafbf9ad 60%,#fafbf957),linear-gradient(0deg,#fafbf9d9,transparent 70%); }
-  [data-theme='dark'] .adventure-shade { background: linear-gradient(90deg,#090f19dc,#090f1985 65%,#090f1955),linear-gradient(0deg,#090f19cf,transparent 70%); }
+  .adventure-shade { background: linear-gradient(90deg,#090f19dc,#090f1985 65%,#090f1955),linear-gradient(0deg,#090f19cf,transparent 70%); }
 }
 @media (prefers-reduced-motion: reduce) {
   .page-opening-curtain { display: none; }
