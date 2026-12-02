@@ -34,12 +34,12 @@ test('homepage collections filter trips, open enquiries and switch campaigns', a
   await expect(dialog.getByLabel('Destination', { exact: false })).toHaveValue(/Meghalaya/);
   await dialog.getByRole('button', { name: 'Close enquiry' }).click();
   await page.getByRole('button', { name: 'Show tropical campaign' }).click();
-  await expect(page.getByRole('heading', { name: 'Trade the everyday for island days.' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'A little further. A little bluer.' })).toBeVisible();
   const upcoming = page.locator('.showcase-upcoming');
   await upcoming.getByRole('tab', { name: 'International', exact: true }).click();
   await upcoming.getByRole('button', { name: 'Feb', exact: true }).click();
   await expect(upcoming.locator('.poster-trip').first()).toContainText('Feb');
-  await upcoming.getByRole('button', { name: 'Sep', exact: true }).click();
+  await upcoming.getByRole('button', { name: 'May', exact: true }).click();
   await expect(upcoming.locator('.poster-trip')).toHaveCount(0);
   await upcoming.getByRole('button', { name: 'Show all months' }).click();
   await expect(upcoming.locator('.poster-trip').first()).toBeVisible();
@@ -52,8 +52,8 @@ test('homepage collections filter trips, open enquiries and switch campaigns', a
   }
   const custom = page.locator('.custom-collection');
   await custom.getByRole('tab', { name: 'Within India', exact: true }).click();
-  await custom.locator('a[href="/destinations/kashmir"]').click();
-  await expect(page).toHaveURL('/destinations/kashmir');
+  await custom.locator('a[href="/destinations/himachal"]').click();
+  await expect(page).toHaveURL('/destinations/himachal');
 });
 
 test('package filters, sorting, load more and empty states', async ({ page }, info) => {

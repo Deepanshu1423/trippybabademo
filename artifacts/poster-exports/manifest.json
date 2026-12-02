@@ -1,0 +1,68 @@
+[
+  {
+    "id": "winter-panorama",
+    "file": "artifacts/poster-exports/winter-panorama.png",
+    "width": 3840,
+    "height": 764
+  },
+  {
+    "id": "island-panorama",
+    "file": "artifacts/poster-exports/island-panorama.png",
+    "width": 3840,
+    "height": 764
+  },
+  {
+    "id": "planning-panorama",
+    "file": "artifacts/poster-exports/planning-panorama.png",
+    "width": 3840,
+    "height": 764
+  },
+  {
+    "id": "india-panorama",
+    "file": "artifacts/poster-exports/india-panorama.png",
+    "width": 3840,
+    "height": 764
+  },
+  {
+    "id": "international-panorama",
+    "file": "artifacts/poster-exports/international-panorama.png",
+    "width": 3840,
+    "height": 764
+  },
+  {
+    "id": "kerala-panorama",
+    "file": "artifacts/poster-exports/kerala-panorama.png",
+    "width": 3840,
+    "height": 764
+  },
+  {
+    "id": "andaman-panorama",
+    "file": "artifacts/poster-exports/andaman-panorama.png",
+    "width": 3840,
+    "height": 764
+  },
+  {
+    "id": "meghalaya-panorama",
+    "file": "artifacts/poster-exports/meghalaya-panorama.png",
+    "width": 3840,
+    "height": 764
+  },
+  {
+    "id": "annapurna-panorama",
+    "file": "artifacts/poster-exports/annapurna-panorama.png",
+    "width": 3840,
+    "height": 764
+  },
+  {
+    "id": "sandakphu-panorama",
+    "file": "artifacts/poster-exports/sandakphu-panorama.png",
+    "width": 3840,
+    "height": 764
+  },
+  {
+    "id": "everest-panorama",
+    "file": "artifacts/poster-exports/everest-panorama.png",
+    "width": 3840,
+    "height": 764
+  }
+]

@@ -8,6 +8,11 @@ export const faqs = [
   { question: 'Can I plan a private trip for a group?', answer: 'Use Plan Your Trip and tell us the number of travellers and what you have in mind. The form supports friends, families and private groups, with no real enquiry sent from this demo.' },
 ];
 export const blogs: Blog[] = [
+  { slug: 'a-weekend-in-the-mountains', title: 'A weekend in the mountains, at your own pace', category: 'Mountain notes', image: '/images/destinations/himachal.jpg', excerpt: 'Choose a quieter base, keep the plan light and make time for the view.', readTime: '4 min read', paragraphs: [
+    { title: 'Choose less, enjoy more', text: 'A short mountain break feels better when you spend less time changing stays. Pick one base with a few walks, local places to eat and a view you will enjoy waking up to.' },
+    { title: 'Leave room in the day', text: 'A village walk, a warm breakfast and a long afternoon can be enough. Keep the route flexible and ask locally about weather, trail access and travel times.' },
+    { title: 'Travel thoughtfully', text: 'Carry your litter back, respect quiet places and support small local businesses. Pack suitable layers and confirm your onward journey before you leave.' },
+  ] },
   { slug: 'a-slower-side-of-kashmir', title: 'The Kashmir you discover when you slow down', category: 'Destination stories', image: '/images/destinations/kashmir.jpg', excerpt: 'Beyond the postcard views: lake mornings, little cafés and the joy of taking your time.', readTime: '5 min read', paragraphs: [
     { title: 'Leave a little room in the itinerary', text: 'Some of the best travel moments do not fit neatly into a schedule. A quiet morning beside the lake or an extra cup of tea can be as memorable as a full day of sightseeing. Plan a few anchors and leave space between them.' },
     { title: 'Explore with local context', text: 'Ask a local guide about neighbourhood walks and seasonal experiences. Be thoughtful when photographing people, dress for local customs and let the pace of the place guide your day.' },

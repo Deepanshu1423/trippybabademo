@@ -1,30 +1,24 @@
-'use client';
+﻿'use client';
 import Image from 'next/image';
 import Link from 'next/link';
-import { useRef, useState } from 'react';
-import { ChevronLeft, ChevronRight, Compass, Snowflake, Sparkles, MapPin, Wallet, CalendarDays } from 'lucide-react';
-import { categories, packages } from '@/data/packages';
-import { destinations } from '@/data/destinations';
-import { currency } from '@/lib/utils';
-import { MobileCardDeck, useMobileLayout } from '@/components/ui/mobile-card-deck';
+import { Snowflake } from 'lucide-react';
+import { categories } from '@/data/packages';
+import { homePhoto } from '@/lib/home-media';
+import { PackageCampaigns } from './package-campaigns';
+import { PanoramaCarousel } from './panorama-carousel';
 
 export function CategoryRibbon() {
-  return <section className="container travel-ribbon-section" aria-label="Discover travel categories"><div className="travel-ribbon"><Link href="/christmas-new-year" className="ribbon-category ribbon-winter" aria-label="Winter escapes" title="Winter escapes"><div className="ribbon-photo"><Image src="/images/creative/winter-escape.webp" alt="Winter adventures" fill sizes="110px"/><Snowflake size={25}/></div><span>Winter escapes</span></Link>{categories.map(c => <Link className="ribbon-category" aria-label={c.name} title={c.name} key={c.name} href={c.name === 'Customized Tours' ? '/customized-trips' : `/packages?category=${encodeURIComponent(c.name)}`}><div className="ribbon-photo"><Image src={`/images/destinations/${c.image}.jpg`} alt={c.name} fill sizes="110px"/></div><span>{c.short}</span></Link>)}</div></section>;
+  return <section className="container travel-ribbon-section" aria-label="Discover travel categories"><div className="travel-ribbon"><Link href="/christmas-new-year" className="ribbon-category ribbon-winter" aria-label="Winter escapes" title="Winter escapes"><div className="ribbon-photo"><Image src={homePhoto('ribbon:winter')} alt="Winter adventures" fill sizes="100px"/><Snowflake size={23}/></div><span>Winter escapes</span></Link>{categories.map(c => <Link className="ribbon-category" aria-label={c.name} title={c.name} key={c.name} href={c.name === 'Customized Tours' ? '/customized-trips' : `/packages?category=${encodeURIComponent(c.name)}`}><div className="ribbon-photo"><Image src={homePhoto(`ribbon:${c.name}`)} alt={c.name} fill sizes="100px"/></div><span>{c.short}</span></Link>)}</div></section>;
 }
-export function SeasonalCampaign() {
-  const [slide, setSlide] = useState(0);
-  const winter = slide === 0;
-  const lowest = Math.min(...packages.filter(p => p.months.includes('December')).map(p => p.price));
-  return <section className="campaign-wrap container" aria-label="Seasonal travel offers"><div className={`season-campaign ${winter ? 'campaign-winter' : 'campaign-tropical'}`}><Image src={winter ? '/images/creative/winter-escape.webp' : '/images/hero/bali.jpg'} alt={winter ? 'Original winter campaign artwork with snowy Himalayan scenery and hikers' : 'Bali temple and island scenery'} fill sizes="(max-width: 800px) 100vw, 95vw"/><div className="campaign-shade"/><div className="campaign-copy"><span className="campaign-label">{winter ? <Snowflake size={16}/> : <Sparkles size={16}/>} {winter ? 'CHRISTMAS & NEW YEAR COLLECTION' : 'SUNSHINE IS A STATE OF MIND'}</span><h2>{winter ? <>Make this winter<br/><em>one to remember.</em></> : <>Trade the everyday<br/><em>for island days.</em></>}</h2><p>{winter ? 'Snowy trails. Cosy stays. A brand-new kind of New Year.' : 'Rice terraces, ocean breezes and a little more time for you.'}</p><div className="campaign-cta"><Link href={winter ? '/christmas-new-year' : '/packages/international'} className="btn btn-primary">{winter ? 'Explore winter trips' : 'Explore island escapes'}</Link><span>Sample trips from <strong>{currency(winter ? lowest : 26999)}</strong></span></div></div><span className="campaign-edition">TRIPPYBABA<br/>WINTER EDITION 2026–27</span></div><div className="campaign-pagination">{[0,1].map(i => <button key={i} aria-label={`Show ${i === 0 ? 'winter' : 'tropical'} campaign`} aria-pressed={slide === i} className={slide === i ? 'active' : ''} onClick={() => setSlide(i)}/>)}</div></section>;
-}
+
+export function SeasonalCampaign() { return <PanoramaCarousel collection="seasonal"/>; }
+
 export function BudgetCampaign() {
-  return <section className="container budget-campaign"><div className="budget-copy"><span className="eyebrow"><Compass size={15}/> PAY LESS. TRAVEL MORE.</span><h2>Big dreams.<br/><span>A smarter budget.</span></h2><p>Your next adventure should fit your life.<br/>Build an itinerary around the things that matter to you.</p><div className="budget-steps"><span><MapPin size={20}/> Your destination</span><span><Wallet size={20}/> Your budget</span><span><CalendarDays size={20}/> Your dates</span></div><Link href="/customized-trips" className="btn btn-saffron">Make it my kind of trip</Link></div><div className="budget-postcards" aria-hidden="true">{['spiti','bali','bhutan'].map((d,i) => <div className={`budget-postcard budget-postcard-${i}`} key={d}><div><Image src={`/images/destinations/${d}.jpg`} alt="" fill sizes="300px"/></div><span>{['take the scenic route','a little island time','find a new perspective'][i]}</span></div>)}<span className="postcard-spark">✦</span></div></section>;
+  return <PackageCampaigns/>;
 }
-export function CustomizedCollection() {
-  const mobile = useMobileLayout();
-  const [deckIndex, setDeckIndex] = useState(0);
-  const [region, setRegion] = useState('international');
-  const carousel = useRef<HTMLDivElement>(null);
-  const places = destinations.filter(d => d.region === region);
-  return <section className="section container custom-collection"><div className="showcase-heading"><div><span className="eyebrow">A LITTLE MORE PERSONAL</span><h2>Customized Tours</h2></div><div className="showcase-controls"><button className="icon-button" aria-label="Previous customized destinations" onClick={() => carousel.current?.scrollBy({ left: -carousel.current.clientWidth, behavior: 'smooth' })}><ChevronLeft size={19}/></button><button className="icon-button" aria-label="Next customized destinations" onClick={() => carousel.current?.scrollBy({ left: carousel.current.clientWidth, behavior: 'smooth' })}><ChevronRight size={19}/></button></div></div><div className="showcase-tabs" role="tablist" aria-label="Customized tour destinations">{['international','domestic'].map(r => <button role="tab" aria-selected={r === region} className={r === region ? 'active' : ''} key={r} onClick={() => { setRegion(r); setDeckIndex(0); carousel.current?.scrollTo({ left: 0 }); }}>{r === 'international' ? 'International' : 'Within India'}</button>)}</div>{mobile ? <MobileCardDeck label="customized destinations" variant="destination" items={places.map(d => ({id: d.slug, content: (<Link className="custom-destination" href={`/destinations/${d.slug}`} key={d.slug}><Image src={d.image} alt={`${d.name} travel scenery`} fill sizes="(max-width: 600px) 80vw, 25vw"/><span className="custom-destination-count">{packages.filter(p => p.destinationSlug === d.slug).length} sample {packages.filter(p => p.destinationSlug === d.slug).length === 1 ? 'trip' : 'trips'}</span><div className="custom-destination-title"><h3>{d.name === 'Himachal Pradesh' ? 'Himachal' : d.name}</h3><p>{d.mood}</p><span>Your dates. Your way.</span></div></Link>)}))} index={deckIndex} onIndexChange={setDeckIndex}/> : (<div className="custom-destination-carousel" ref={carousel} role="tabpanel">{places.map(d => <Link className="custom-destination" href={`/destinations/${d.slug}`} key={d.slug}><Image src={d.image} alt={`${d.name} travel scenery`} fill sizes="(max-width: 600px) 80vw, 25vw"/><span className="custom-destination-count">{packages.filter(p => p.destinationSlug === d.slug).length} sample {packages.filter(p => p.destinationSlug === d.slug).length === 1 ? 'trip' : 'trips'}</span><div className="custom-destination-title"><h3>{d.name === 'Himachal Pradesh' ? 'Himachal' : d.name}</h3><p>{d.mood}</p><span>Your dates. Your way.</span></div></Link>)}</div>)}<div className="custom-collection-footer"><p>Somewhere you’ve always wanted to go. A trip that’s entirely yours.</p><Link href="/customized-trips" className="text-link">Plan a custom trip</Link></div></section>;
-}
+
+export function TrekCampaign() { return <PanoramaCarousel collection="treks"/>; }
+
+export function BackpackingCampaign() { return <PanoramaCarousel collection="backpacking"/>; }
+
+export { CustomizedCollection } from './customized-collection';

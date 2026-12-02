@@ -1,0 +1,123 @@
+{
+  "kerala-panorama": {
+    "image": "/images/home/panoramas/kerala-panorama.webp",
+    "master": "kerala-panorama.png",
+    "original": "kerala-panorama.original.png",
+    "width": 3840,
+    "height": 764,
+    "prompt": "Create a high-end original photorealistic travel advertising BACKGROUND, very wide horizontal panoramic composition. Requested master resolution 3840x1280 (3:1). The website will center-crop this master to EXACTLY 3840x764 (about 5:1). CRITICAL all important subjects must fit within the central horizontal 60 percent band of image height (y21%-79%); the top21% and bottom21% are expendable scenery continuation. Design for the final ultra-wide crop, no portrait framing. Real clean premium travel graphic design with realistic lighting, refined materials, spacious composition and crisp natural details. NO text, lettering, numbers, logos, watermarks, prices or UI buttons anywhere; all copy will be live HTML. No people, faces, human silhouettes, riders or passengers. Cultural sculptures or display objects are allowed. Not an obvious AI fantasy scene; authentic, plausible scenery. Cream-ivory subtle palm-leaf textured backdrop, a Kerala cultural editorial collage. Far left: an authentic richly detailed Kathakali ceremonial mask and ornate headdress displayed on a wooden art stand, with red/orange silk drapery sweeping from the lower left along the edge; it is a traditional craft object, not a person. Empty center upper/middle for oversized dark olive Kerala title. Lower central band: a richly detailed empty thatched kettuvallam houseboat on Kerala backwaters, palm-lined shore. Right third: a realistic Asian elephant in natural habitat, trunk lifted, fully within central crop band. A red flowing silk accent from top right edge, subtle small brass festive bells and evergreen tips only in corners. Authentic refined advertising montage. Keep central title area very spacious.",
+    "tool": "Built-in image_gen",
+    "processing": "Proportional center crop to the user-requested 3840 x 764 pixels; no stretching.",
+    "generated": "2026-12-02"
+  },
+  "andaman-panorama": {
+    "image": "/images/home/panoramas/andaman-panorama.webp",
+    "master": "andaman-panorama.png",
+    "original": "andaman-panorama.original.png",
+    "width": 3840,
+    "height": 764,
+    "prompt": "Create a high-end original photorealistic travel advertising BACKGROUND, very wide horizontal panoramic composition. Requested master resolution 3840x1280 (3:1). The website will center-crop this master to EXACTLY 3840x764 (about 5:1). CRITICAL all important subjects must fit within the central horizontal 60 percent band of image height (y21%-79%); the top21% and bottom21% are expendable scenery continuation. Design for the final ultra-wide crop, no portrait framing. Real clean premium travel graphic design with realistic lighting, refined materials, spacious composition and crisp natural details. NO text, lettering, numbers, logos, watermarks, prices or UI buttons anywhere; all copy will be live HTML. No people, faces, human silhouettes, riders or passengers. Cultural sculptures or display objects are allowed. Not an obvious AI fantasy scene; authentic, plausible scenery. Stunning realistic aerial Andaman island bay: long white-sand crescent beach and lush emerald island sweeping across top of the central crop band, deep ultramarine to turquoise clear water filling the center and bottom. From left side a delicate long wooden jetty stretches diagonally toward two empty small white passenger yachts in left lower central crop band. Reserve broad center water area and right water for live huge ANDAMAN headline and bottom-right CTA. Small elegant festive evergreen/gold ribbon accents only at extreme upper corners of safe crop, do not dominate. No passengers.",
+    "tool": "Built-in image_gen",
+    "processing": "Proportional center crop to the user-requested 3840 x 764 pixels; no stretching.",
+    "generated": "2026-12-02"
+  },
+  "meghalaya-panorama": {
+    "image": "/images/home/panoramas/meghalaya-panorama.webp",
+    "master": "meghalaya-panorama.png",
+    "original": "meghalaya-panorama.original.png",
+    "width": 3840,
+    "height": 764,
+    "prompt": "Create a high-end original photorealistic travel advertising BACKGROUND, very wide horizontal panoramic composition. Requested master resolution 3840x1280 (3:1). The website will center-crop this master to EXACTLY 3840x764 (about 5:1). CRITICAL all important subjects must fit within the central horizontal 60 percent band of image height (y21%-79%); the top21% and bottom21% are expendable scenery continuation. Design for the final ultra-wide crop, no portrait framing. Real clean premium travel graphic design with realistic lighting, refined materials, spacious composition and crisp natural details. NO text, lettering, numbers, logos, watermarks, prices or UI buttons anywhere; all copy will be live HTML. No people, faces, human silhouettes, riders or passengers. Cultural sculptures or display objects are allowed. Not an obvious AI fantasy scene; authentic, plausible scenery. A lush offbeat Meghalaya river gorge, emerald forest foliage and dramatic mossy orange limestone canyon, intensely clear deep turquoise water across bottom of safe central crop. Left55% a dark richly detailed forest-and-water surface left quiet enough for large ivory serif lettering; right45% luminous narrow limestone passage and turquoise river reflecting warm sunlight. Beautiful realistic Northeast India scenery, no fantasy arch and no people. No Christmas decoration. Cinematic premium clean landscape with believable natural scale.",
+    "tool": "Built-in image_gen",
+    "processing": "Proportional center crop to the user-requested 3840 x 764 pixels; no stretching.",
+    "generated": "2026-12-02"
+  },
+  "annapurna-panorama": {
+    "image": "/images/home/panoramas/annapurna-panorama.webp",
+    "master": "annapurna-panorama.png",
+    "original": "annapurna-panorama.original.png",
+    "width": 3840,
+    "height": 764,
+    "prompt": "Create a high-end original photorealistic travel advertising BACKGROUND, very wide horizontal panoramic composition. Requested master resolution 3840x1280 (3:1). The website will center-crop this master to EXACTLY 3840x764 (about 5:1). CRITICAL all important subjects must fit within the central horizontal 60 percent band of image height (y21%-79%); the top21% and bottom21% are expendable scenery continuation. Design for the final ultra-wide crop, no portrait framing. Real clean premium travel graphic design with realistic lighting, refined materials, spacious composition and crisp natural details. NO text, lettering, numbers, logos, watermarks, prices or UI buttons anywhere; all copy will be live HTML. No people, faces, human silhouettes, riders or passengers. Cultural sculptures or display objects are allowed. Not an obvious AI fantasy scene; authentic, plausible scenery. Authentic Annapurna base camp amphitheater: huge snow-covered Himalayan peaks sweep from far left to center, realistic alpine rock and golden grass foreground with small stone cairn and a few prayer flags in left-center lower safe band. Empty trek route, absolutely no people. Deep cobalt blue sky. Right45% naturally lower-contrast mountains/sky so website can overlay a teal gradient and large white headline. Strong sunlight, photographic expedition campaign, realistic Himalayan base camp landscape.",
+    "tool": "Built-in image_gen",
+    "processing": "Proportional center crop to the user-requested 3840 x 764 pixels; no stretching.",
+    "generated": "2026-12-02"
+  },
+  "sandakphu-panorama": {
+    "image": "/images/home/panoramas/sandakphu-panorama.webp",
+    "master": "sandakphu-panorama.png",
+    "original": "sandakphu-panorama.original.png",
+    "width": 3840,
+    "height": 764,
+    "prompt": "Create a high-end original photorealistic travel advertising BACKGROUND, very wide horizontal panoramic composition. Requested master resolution 3840x1280 (3:1). The website will center-crop this master to EXACTLY 3840x764 (about 5:1). CRITICAL all important subjects must fit within the central horizontal 60 percent band of image height (y21%-79%); the top21% and bottom21% are expendable scenery continuation. Design for the final ultra-wide crop, no portrait framing. Real clean premium travel graphic design with realistic lighting, refined materials, spacious composition and crisp natural details. NO text, lettering, numbers, logos, watermarks, prices or UI buttons anywhere; all copy will be live HTML. No people, faces, human silhouettes, riders or passengers. Cultural sculptures or display objects are allowed. Not an obvious AI fantasy scene; authentic, plausible scenery. A realistic panorama of the Kanchenjunga massif as viewed from Sandakphu at sunrise. Snowy Himalayan peaks, the Sleeping Buddha profile, brilliant warm apricot and orange alpenglow on mountain faces, deep blue shadowed foreground ridges, clear turquoise upper sky. Main massif occupies left to middle safe band, right40% has uncluttered pastel sky and lower ridges for big white lettering. Small dark rhododendron silhouette only at lower right safe band. No buildings or people, clean photographic travel campaign.",
+    "tool": "Built-in image_gen",
+    "processing": "Proportional center crop to the user-requested 3840 x 764 pixels; no stretching.",
+    "generated": "2026-12-02"
+  },
+  "everest-panorama": {
+    "image": "/images/home/panoramas/everest-panorama.webp",
+    "master": "everest-panorama.png",
+    "original": "everest-panorama.original.png",
+    "width": 3840,
+    "height": 764,
+    "prompt": "Create a high-end original photorealistic travel advertising BACKGROUND, very wide horizontal panoramic composition. Requested master resolution 3840x1280 (3:1). The website will center-crop this master to EXACTLY 3840x764 (about 5:1). CRITICAL all important subjects must fit within the central horizontal 60 percent band of image height (y21%-79%); the top21% and bottom21% are expendable scenery continuation. Design for the final ultra-wide crop, no portrait framing. Real clean premium travel graphic design with realistic lighting, refined materials, spacious composition and crisp natural details. NO text, lettering, numbers, logos, watermarks, prices or UI buttons anywhere; all copy will be live HTML. No people, faces, human silhouettes, riders or passengers. Cultural sculptures or display objects are allowed. Not an obvious AI fantasy scene; authentic, plausible scenery. Photorealistic panorama of Everest base camp approach, Khumbu region: majestic Himalayan snowy peaks and rocky glacier valley, distinctive sharp summit rising near center safe crop band, deep cool teal-cyan sky, richly textured moraine and snow in lower safe band. At lower-right safe band a small orange wooden trail marker and restrained prayer flags as foreground objects, with no readable text. Keep upper central safe band (25%-43% of full image height) clean darker sky for large cyan headline, no people or camp crowds. Crisp high altitude daylight, authentic premium expedition photograph.",
+    "tool": "Built-in image_gen",
+    "processing": "Proportional center crop to the user-requested 3840 x 764 pixels; no stretching.",
+    "generated": "2026-12-02"
+  },
+  "winter-panorama": {
+    "image": "/images/home/panoramas/winter-panorama.webp",
+    "master": "winter-panorama.png",
+    "original": "winter-panorama.original.png",
+    "width": 3840,
+    "height": 764,
+    "prompt": "Edit the provided image (EDIT TARGET) into a clean photorealistic panoramic travel campaign BACKGROUND. Preserve its overall visual theme and color identity but RECOMPOSE the subjects for an ultra-wide approximately5:1 website banner. Requested master3840x1280 (3:1); final center-crop3840x764. CRITICAL every important subject must fit inside central60 percent of full image HEIGHT y21%-79%, with top21/bottom21 expendable extending background. Move and proportionally scale objects, do not stretch or distort. No text, lettering, symbols resembling text, markup, UI buttons, price badges, logos, watermark, icons or people. All copy, icons and CTA will be rendered in HTML. Keep it elegant and realistic, no artificial oversaturation. Keep pale snowy Himalayan mountains and white-blue background at left60%, three elegant curved destination panels on right40% showing South Indian temple/houseboat, Himalayan Buddha statue, riderless camel and desert. Move the backpack, boots, map and compass into lower central safe band around x38%-55%, compact enough for 5:1. Left55% upper-central safe band should stay mostly empty pale sky for large blue headline. Snowy realistic materials and subtle gold evergreen corners. Preserve clean crisp polished graphic composition.",
+    "tool": "Built-in image_gen",
+    "processing": "Proportional center crop to the user-requested 3840 x 764 pixels; no stretching.",
+    "generated": "2026-12-02"
+  },
+  "island-panorama": {
+    "image": "/images/home/panoramas/island-panorama.webp",
+    "master": "island-panorama.png",
+    "original": "island-panorama.original.png",
+    "width": 3840,
+    "height": 764,
+    "prompt": "Edit the provided image (EDIT TARGET) into a clean photorealistic panoramic travel campaign BACKGROUND. Preserve its overall visual theme and color identity but RECOMPOSE the subjects for an ultra-wide approximately5:1 website banner. Requested master3840x1280 (3:1); final center-crop3840x764. CRITICAL every important subject must fit inside central60 percent of full image HEIGHT y21%-79%, with top21/bottom21 expendable extending background. Move and proportionally scale objects, do not stretch or distort. No text, lettering, symbols resembling text, markup, UI buttons, price badges, logos, watermark, icons or people. All copy, icons and CTA will be rendered in HTML. Keep it elegant and realistic, no artificial oversaturation. Keep the tranquil turquoise island scene with white sand, green limestone cliff and palms at right half. Left55% should remain dark blue calm open ocean, suitable for white HTML text. Recompose empty traditional boat at x75%, y62% inside safe crop band. Ensure beach and boat retained in5:1 crop. Natural photorealistic scene, no people.",
+    "tool": "Built-in image_gen",
+    "processing": "Proportional center crop to the user-requested 3840 x 764 pixels; no stretching.",
+    "generated": "2026-12-02"
+  },
+  "planning-panorama": {
+    "image": "/images/home/panoramas/planning-panorama.webp",
+    "master": "planning-panorama.png",
+    "original": "planning-panorama.original.png",
+    "width": 3840,
+    "height": 764,
+    "prompt": "Edit the provided image (EDIT TARGET) into a clean photorealistic panoramic travel campaign BACKGROUND. Preserve its overall visual theme and color identity but RECOMPOSE the subjects for an ultra-wide approximately5:1 website banner. Requested master3840x1280 (3:1); final center-crop3840x764. CRITICAL every important subject must fit inside central60 percent of full image HEIGHT y21%-79%, with top21/bottom21 expendable extending background. Move and proportionally scale objects, do not stretch or distort. No text, lettering, symbols resembling text, markup, UI buttons, price badges, logos, watermark, icons or people. All copy, icons and CTA will be rendered in HTML. Keep it elegant and realistic, no artificial oversaturation. Keep icy-blue/white travel scrapbook: LEFT57% empty pale textured paper for HTML headline and planning steps. RIGHT43% three overlapping white polaroids with snowy monastery, Bali rice terraces/empty canoe, snowy mountain road/empty SUV. Recompose all polaroids as compact landscape photographs within safe central band; add small real brass compass, map, leaf and blue backpack along right bottom of safe band. REMOVE ALL baked icons and all text. Subtle prayer flags on left top edge of safe band, tidy realistic travel design.",
+    "tool": "Built-in image_gen",
+    "processing": "Proportional center crop to the user-requested 3840 x 764 pixels; no stretching.",
+    "generated": "2026-12-02"
+  },
+  "india-panorama": {
+    "image": "/images/home/panoramas/india-panorama.webp",
+    "master": "india-panorama.png",
+    "original": "india-panorama.original.png",
+    "width": 3840,
+    "height": 764,
+    "prompt": "Edit the provided image (EDIT TARGET) into a clean photorealistic panoramic travel campaign BACKGROUND. Preserve its overall visual theme and color identity but RECOMPOSE the subjects for an ultra-wide approximately5:1 website banner. Requested master3840x1280 (3:1); final center-crop3840x764. CRITICAL every important subject must fit inside central60 percent of full image HEIGHT y21%-79%, with top21/bottom21 expendable extending background. Move and proportionally scale objects, do not stretch or distort. No text, lettering, symbols resembling text, markup, UI buttons, price badges, logos, watermark, icons or people. All copy, icons and CTA will be rendered in HTML. Keep it elegant and realistic, no artificial oversaturation. Keep original ivory-paper architecture panorama: Himalayan monastery, Himalayan stone temple, Mysore Palace, Hawa Mahal, colorful Tibetan gateway and southern temple form a realistic continuous collage in LOWER HALF OF SAFE CENTRAL BAND y50%-79%. Upper half of safe band y21%-48% left empty ivory paper for large HTML title. Scale entire buildings down vertically by moving their ground line, never distorting architecture, so the palace domes and all monuments survive panoramic crop. Minimal evergreen decorations at safe band corners, no letters.",
+    "tool": "Built-in image_gen",
+    "processing": "Proportional center crop to the user-requested 3840 x 764 pixels; no stretching.",
+    "generated": "2026-12-02"
+  },
+  "international-panorama": {
+    "image": "/images/home/panoramas/international-panorama.webp",
+    "master": "international-panorama.png",
+    "original": "international-panorama.original.png",
+    "width": 3840,
+    "height": 764,
+    "prompt": "Edit the provided image (EDIT TARGET) into a clean photorealistic panoramic travel campaign BACKGROUND. Preserve its overall visual theme and color identity but RECOMPOSE the subjects for an ultra-wide approximately5:1 website banner. Requested master3840x1280 (3:1); final center-crop3840x764. CRITICAL every important subject must fit inside central60 percent of full image HEIGHT y21%-79%, with top21/bottom21 expendable extending background. Move and proportionally scale objects, do not stretch or distort. No text, lettering, symbols resembling text, markup, UI buttons, price badges, logos, watermark, icons or people. All copy, icons and CTA will be rendered in HTML. Keep it elegant and realistic, no artificial oversaturation. Keep the turquoise/cyan international campaign, blue-and-white unbranded realistic passenger airplane on left-middle safe band x10%-43%, three white polaroids on right40% showing Singapore Marina Bay, Bali lakeside temple and Bhutan dzong. Recompose into compact5:1 layout with airplane wings fully visible. Center-left upper safe band reserved quiet cyan for huge white HTML INTERNATIONAL headline. Remove ALL previous lettering and country names, remove the erroneous baked HTML markup and UI buttons. Very subtle snowy pine edge at lower safe band. Photoreal, clean polished travel advertising with no people.",
+    "tool": "Built-in image_gen",
+    "processing": "Proportional center crop to the user-requested 3840 x 764 pixels; no stretching.",
+    "generated": "2026-12-02"
+  }
+}

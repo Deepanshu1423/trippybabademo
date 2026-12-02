@@ -97,6 +97,19 @@ Best Sellers, campaign banners and a custom destination collection. Its palette
 combines navy, ocean teal and warm gold. Fonts are installed
 locally, so the demo does not require Google Fonts requests.
 
+The December homepage refinement is scoped under `.screenshot-home` in
+`src/app/home-refinement.css`. Desktop collections match the reference's 754:980
+poster ratio and four-column tracks; phones retain their swipeable decks. The
+section order includes holiday trips, panoramic campaigns, upcoming trips, best
+sellers, custom tours, Backpacking and Himalayan Treks, followed by reviews,
+four photo-centered benefit cards, postcards, a split journal, FAQ and newsletter.
+Hero backgrounds are preserved. All 127 photograph placements have unique source
+images, including filtered collections; file hashes and cropped-source aliases
+are checked in `tests/home-media.test.ts`. Source credits are in
+`public/images/home/credits.json`. Three original panoramic campaign artworks
+and their generation prompts are in `public/images/home/*-campaign.*`.
+The newsletter remains a local demonstration. Footer spacing is more compact.
+
 ## Browser verification
 
 ```sh
@@ -140,12 +153,55 @@ scripts to refresh the images. The hero download helper falls back to the existi
 local photo if a remote download fails. Destination photographs and the community
 gallery are illustrative rather than evidence of completed TrippyBaba trips.
 
-Five original campaign artworks were created with the built-in imagegen tool.
-The hero, winter banner and Himachal/Meghalaya/Spiti poster backgrounds are saved
+Original campaign artworks were created with the built-in imagegen tool.
+The hero, winter banner and Himachal/Meghalaya/Spiti backgrounds are saved
 as PNG and optimized WebP under `public/images/creative/`. Their complete prompt
-set and output paths are in `public/images/creative/ARTWORK.txt`. The artwork is
-illustrative; package titles and prices are live, accessible HTML rather than
-text baked into images. No competitor artwork, reviews or statistics are used.
+set and output paths are in `public/images/creative/ARTWORK.txt`.
+
+The homepage's Upcoming Trips and Best Sellers feature eight distinct designed
+posters under `public/images/home/posters/`. People are replaced with empty
+vehicles, travel equipment, architecture and destination scenery. Three original
+promotional banners immediately below Best Sellers have their earlier sources in
+`public/images/home/campaigns/`. Each directory includes the original PNGs,
+optimized WebPs, `manifest.json` and `ARTWORK.txt` with generation prompts.
+Promotional planning steps describe customization without promising financing.
+
+The artwork is illustrative. Decorative destination lettering is part of the
+poster art; package titles, prices, routes and actions remain accessible HTML
+using the site's catalogue records. No competitor artwork, reviews or statistics
+are used. Run `node scripts/preview-package-posters.mjs` against the local server
+to capture desktop, tablet and phone layouts in both themes.
+
+Customized Tours matches the supplied International / Within India card layout:
+four portrait cards on desktop, destination lettering, real catalogue package
+counts and starting prices, arrow controls and clickable pagination. Its eight
+original people-free destination backgrounds, PNG masters and prompts are in
+`public/images/home/customized/`. Great Vibes is served locally from
+`public/fonts/great-vibes/` with its SIL Open Font License. Run
+`node scripts/preview-customized-tours.mjs` for both tabs at six viewport/theme
+combinations; the existing swipe deck remains available on phones.
+
+All active wide promotional banners now share the exact supplied format:
+**3840 x 764 pixels**, with a matching responsive aspect ratio and no minimum
+height overrides. `src/data/panoramic-campaigns.ts` defines all 11 slides:
+two above Upcoming Trips, three below Best Sellers, Kerala/Andaman/Meghalaya
+between Customized Tours and Backpacking, and Annapurna/Sandakphu/Everest
+immediately above Himalayan Treks. The previous single winter trek banner is
+replaced. Trek poster actions open the local enquiry with the matching trek name.
+
+Current background PNG/WebP files, original imagegen outputs and complete prompts
+are in `public/images/home/panoramas-full-width/`. Every scene was recomposed for the
+wide format with all main subjects inside the artwork. `scripts/save-panoramas.mjs`
+removes only production guides and expands the complete scene to fill the requested
+dimensions without cropping content or adding solid side padding. The previous
+`panoramas-safe/` contain-fit versions and `panoramas/` cropped versions are retained
+as inactive sources. Live
+HTML supplies titles, catalogue prices and working actions. Smokum's local trek
+lettering and Apache license are in `public/fonts/smokum/`.
+Run `node scripts/preview-panoramic-posters.mjs` for every slide at five
+viewport/theme combinations. `node scripts/export-panoramic-posters.mjs` exports
+complete posters including typography and prices at exactly 3840 x 764 pixels
+to `artifacts/poster-exports/`.
 
 Destination corrections use [Pangong Lake](https://unsplash.com/photos/OXjY56wNoOg),
 [Key Monastery](https://unsplash.com/s/photos/key-monastery),

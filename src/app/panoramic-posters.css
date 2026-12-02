@@ -1,0 +1,98 @@
+/* Every wide campaign uses the supplied 3840 x 764 format, at every viewport. */
+@font-face { font-family: 'Smokum'; src: url('/fonts/smokum/Smokum-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+.screenshot-home .panorama-carousel { padding-block: 32px 0; }
+.screenshot-home .panorama-frame { position: relative; isolation: isolate; container-type: inline-size; width: 100%; min-width: 0; height: auto; min-height: 0; aspect-ratio: 3840/764; overflow: hidden; border-radius: 8px; background: #063848; color: #fff; }
+.screenshot-home .panorama-art { object-fit: contain; object-position: center; z-index: -2; }
+.screenshot-home .panorama-copy { position: absolute; left: 5%; top: 12%; width: 55%; font-size: 1cqw; line-height: 1.3; }
+.screenshot-home .panorama-copy h2 { margin: 0; color: inherit; font-size: 4cqw; font-weight: 700; letter-spacing: -.025em; line-height: 1.06; }
+.screenshot-home .panorama-eyebrow { display: block; margin-bottom: .3cqw; font-size: 1.2cqw; line-height: 1.2; font-weight: 600; }
+.screenshot-home .panorama-subtitle { margin: .3cqw 0 0; font-size: 1.4cqw; line-height: 1.3; color: inherit; }
+.screenshot-home .panorama-accent { margin: 1cqw 0 0; font-size: 1.1cqw; line-height: 1.4; color: inherit; }
+.screenshot-home .panorama-title-line { display: block; }
+.screenshot-home .panorama-action { position: absolute; inset: 0; z-index: 3; display: block; width: 100%; height: 100%; padding: 0; background: transparent; border: 0; cursor: pointer; color: inherit; text-align: initial; }
+.screenshot-home .panorama-cta { position: absolute; right: 2.5%; bottom: 6%; padding: .55cqw 1.1cqw; border-radius: .4cqw; background: #ffe600; color: #070f17; font-size: 1.1cqw; font-weight: 800; line-height: 1.3; text-transform: uppercase; white-space: nowrap; box-shadow: 0 .15cqw .5cqw #00183025; }
+.screenshot-home .panorama-cta > span { margin-left: .5cqw; }
+.screenshot-home .panorama-action:hover .panorama-cta { background: #fff15a; }
+.screenshot-home .panorama-action:focus-visible { outline: 3px solid #fff; outline-offset: -6px; }
+.screenshot-home .panorama-price { position: absolute; right: 2.5%; bottom: calc(6% + 3cqw); padding: .35cqw .7cqw; border: 1px solid #fff8; border-radius: .75cqw; background: #b81936; color: #fff; line-height: 1; }
+.screenshot-home .panorama-price > span { display: block; font-size: .65cqw; font-weight: 800; text-transform: uppercase; }
+.screenshot-home .panorama-price strong { display: block; color: #ffe600; font-size: 1.9cqw; font-weight: 800; line-height: 1.1; }
+.screenshot-home .panorama-price small { font-size: .8em; }
+.screenshot-home .panorama-pagination { display: flex; justify-content: center; gap: 2px; padding-top: 6px; }
+.screenshot-home .panorama-pagination button { display: grid; place-items: center; width: 27px; height: 32px; background: transparent; }
+.screenshot-home .panorama-pagination button::after { content: ''; width: 6px; height: 6px; background: var(--brand-sky); border-radius: 20px; }
+.screenshot-home .panorama-pagination button.active::after { width: 18px; background: var(--accent); }
+
+.screenshot-home .panorama-winter-panorama { background: #edf3fa; color: #084985; }
+.screenshot-home .panorama-winter-panorama .panorama-copy { top: 14%; left: 3%; width: 56%; text-align: center; }
+.screenshot-home .panorama-winter-panorama h2 { font: 700 4.2cqw/1.1 'Playfair Display',Georgia,serif; text-transform: uppercase; }
+.screenshot-home .panorama-winter-panorama .panorama-title-line { margin-top: .4cqw; font-size: 2.4cqw; color: #08759d; }
+.screenshot-home .panorama-winter-panorama .panorama-cta { left: 4%; right: auto; color: #fff; background: #084078; }
+.screenshot-home .panorama-island-panorama .panorama-copy { top: 12%; left: 4%; width: 53%; }
+.screenshot-home .panorama-island-panorama .panorama-eyebrow { font-size: .8cqw; letter-spacing: .14em; }
+.screenshot-home .panorama-island-panorama h2 { margin-top: .8cqw; font-size: 3.8cqw; }
+.screenshot-home .panorama-island-panorama .panorama-title-line { color: #a9d9f4; font-weight: 500; }
+.screenshot-home .panorama-island-panorama .panorama-accent { font-size: 1cqw; margin-top: .7cqw; }
+.screenshot-home .panorama-island-panorama .panorama-cta { left: 4%; right: auto; background: #fff; color: #084078; }
+
+.screenshot-home .panorama-planning-panorama { background: #edfaff; color: #084078; }
+.screenshot-home .panorama-planning-panorama .panorama-copy { left: 4%; top: 14%; width: 53%; }
+.screenshot-home .panorama-planning-panorama h2, .screenshot-home .panorama-planning-panorama .panorama-subtitle { display: inline; font: 700 3.3cqw/1.1 Impact,'Arial Narrow',var(--font-body); text-transform: uppercase; }
+.screenshot-home .panorama-planning-panorama h2 { margin-right: .6cqw; }
+.screenshot-home .panorama-planning-panorama .panorama-subtitle { color: #087d9d; }
+.screenshot-home .panorama-planning-panorama .panorama-accent { margin-top: .8cqw; font-size: 1cqw; text-transform: uppercase; color: #001830; }
+.screenshot-home .panorama-planning-steps { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: .5cqw; margin-top: 1cqw; padding: .8cqw .5cqw; background: #e6f4ffed; border: 1px solid #b3d8f2; }
+.screenshot-home .panorama-planning-steps > div { display: flex; flex-direction: column; align-items: center; gap: .4cqw; text-align: center; }
+.screenshot-home .panorama-planning-steps svg { width: 1.5cqw; height: 1.5cqw; color: #087d9d; }
+.screenshot-home .panorama-planning-steps span { font-size: .7cqw; line-height: 1.2; font-weight: 600; text-transform: uppercase; }
+.screenshot-home .panorama-planning-panorama .panorama-cta { left: 4%; right: auto; color: #fff; background: #084078; }
+.screenshot-home :is(.panorama-winter-panorama,.panorama-planning-panorama) .panorama-action:hover .panorama-cta { color: #fff; background: #0b589b; }
+.screenshot-home .panorama-india-panorama { background: #faf1df; color: #49192e; }
+.screenshot-home .panorama-india-panorama .panorama-copy { top: 7%; left: 0; width: 100%; text-align: center; }
+.screenshot-home .panorama-india-panorama h2 { font: 700 4cqw/1.05 Impact,'Arial Narrow',var(--font-body); text-transform: uppercase; letter-spacing: 0; }
+.screenshot-home .panorama-india-panorama .panorama-subtitle { font-size: 1.1cqw; font-weight: 600; text-transform: uppercase; }
+.screenshot-home .panorama-india-panorama .panorama-accent { margin-top: .3cqw; font-size: 1cqw; color: #001830; text-transform: uppercase; }
+.screenshot-home .panorama-india-panorama .panorama-cta { right: 2.5%; top: 10%; bottom: auto; }
+.screenshot-home .panorama-international-panorama .panorama-copy { top: 8%; left: 3%; width: 56%; }
+.screenshot-home .panorama-international-panorama h2 { font: 700 5.5cqw/1 Impact,'Arial Narrow',var(--font-body); text-transform: uppercase; letter-spacing: .01em; }
+.screenshot-home .panorama-international-panorama .panorama-subtitle { margin-top: -.1cqw; font: 400 3cqw/1.1 'Great Vibes',cursive; color: #001830; text-align: right; }
+.screenshot-home .panorama-international-panorama .panorama-cta { left: 4%; right: auto; bottom: 16%; color: #084078; background: #fff; }
+.screenshot-home .panorama-footer { position: absolute; bottom: 0; left: 0; width: 100%; margin: 0; padding: .45cqw 1cqw; background: #001830; color: #fff; text-transform: uppercase; font-size: .9cqw; line-height: 1.3; text-align: center; }
+
+.screenshot-home .panorama-kerala-panorama { color: #4e5703; background: #f3f3dc; }
+.screenshot-home .panorama-kerala-panorama .panorama-copy { top: 5%; left: 29%; width: 40%; text-align: center; }
+.screenshot-home .panorama-kerala-panorama .panorama-eyebrow { margin: 0; font: 400 1.5cqw/1.2 'Playfair Display',Georgia,serif; color: #5d320b; }
+.screenshot-home .panorama-kerala-panorama h2 { font: 400 7cqw/.9 'Great Vibes',cursive; letter-spacing: -.02em; }
+.screenshot-home .panorama-kerala-panorama .panorama-subtitle { display: inline-block; margin-top: .4cqw; padding: .1cqw .5cqw; background: #f4f2d8df; border-radius: .15cqw; font-size: 1.4cqw; font-weight: 700; text-transform: uppercase; }
+.screenshot-home .panorama-kerala-panorama .panorama-cta { left: 38%; right: auto; bottom: 4%; }
+.screenshot-home .panorama-kerala-panorama .panorama-price { left: 25%; right: auto; bottom: 4%; }
+.screenshot-home .panorama-andaman-panorama .panorama-copy { top: 15%; left: 30%; width: 45%; text-align: center; }
+.screenshot-home .panorama-andaman-panorama h2 { font: 700 9cqw/1 Impact,'Arial Narrow',var(--font-body); text-transform: uppercase; letter-spacing: .01em; color: #4ae5ec; text-shadow: 0 .15cqw .5cqw #00183050; }
+.screenshot-home .panorama-andaman-panorama .panorama-eyebrow { font-size: 1.5cqw; text-transform: uppercase; font-weight: 700; }
+.screenshot-home .panorama-andaman-panorama .panorama-subtitle { font-size: 1.35cqw; text-transform: uppercase; }
+.screenshot-home .panorama-meghalaya-panorama .panorama-copy { top: 9%; left: 6%; width: 57%; text-align: center; }
+.screenshot-home .panorama-meghalaya-panorama .panorama-eyebrow { margin-bottom: -.8cqw; font: 400 3cqw/1 'Great Vibes',cursive; color: #eff2cb; }
+.screenshot-home .panorama-meghalaya-panorama h2 { font: 400 6.4cqw/1.1 'Playfair Display',Georgia,serif; letter-spacing: -.03em; }
+.screenshot-home .panorama-meghalaya-panorama .panorama-subtitle { display: inline-block; padding: .15cqw 1.5cqw; background: #d6e64a; color: #182513; text-transform: uppercase; font-size: 1.1cqw; font-weight: 700; }
+.screenshot-home .panorama-meghalaya-panorama .panorama-accent { margin-top: .7cqw; font-size: 1.3cqw; }
+
+.screenshot-home :is(.panorama-annapurna-panorama,.panorama-sandakphu-panorama) .panorama-copy { top: 25%; left: 51%; width: 46%; text-align: center; text-shadow: 0 .1cqw .4cqw #00183050; }
+.screenshot-home .panorama-annapurna-panorama::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg,transparent 38%,#07527aa6 61%,#07527a 100%); }
+.screenshot-home :is(.panorama-annapurna-panorama,.panorama-sandakphu-panorama) .panorama-eyebrow { font-size: 1.35cqw; text-transform: uppercase; font-weight: 700; }
+.screenshot-home .panorama-annapurna-panorama h2 { font: 400 4.8cqw/1.1 'Smokum',Impact,serif; text-transform: uppercase; letter-spacing: .025em; }
+.screenshot-home :is(.panorama-annapurna-panorama,.panorama-sandakphu-panorama) .panorama-subtitle { font-size: 1.45cqw; font-weight: 700; text-transform: uppercase; }
+.screenshot-home .panorama-sandakphu-panorama h2 { font: 400 6cqw/1.1 'Smokum',Impact,serif; text-transform: uppercase; letter-spacing: .025em; }
+.screenshot-home .panorama-sandakphu-panorama .panorama-copy { top: 18%; }
+.screenshot-home .panorama-sandakphu-panorama .panorama-eyebrow { color: #fff000; }
+.screenshot-home .panorama-everest-panorama .panorama-copy { top: 8%; left: 29%; width: 48%; text-align: center; text-shadow: 0 .1cqw .4cqw #00183070; }
+.screenshot-home .panorama-everest-panorama h2 { font: 400 5.4cqw/1.1 'Smokum',Impact,serif; color: #10e4ed; text-transform: uppercase; letter-spacing: .025em; }
+.screenshot-home .panorama-everest-panorama .panorama-subtitle { margin-top: .25cqw; font-size: 1cqw; font-weight: 700; text-transform: uppercase; }
+.screenshot-home .panorama-everest-panorama .panorama-cta { left: 4%; right: auto; }
+@media (max-width: 700px) {
+  .screenshot-home .panorama-carousel { padding-top: 24px; }
+  .screenshot-home .panorama-frame { border-radius: 5px; }
+  .screenshot-home .panorama-pagination { gap: 1px; padding-top: 2px; }
+  .screenshot-home .panorama-pagination button { width: 30px; height: 36px; }
+  .screenshot-home .panorama-planning-steps { border-width: .3px; }
+  .screenshot-home .panorama-price { border-width: .3px; }
+}

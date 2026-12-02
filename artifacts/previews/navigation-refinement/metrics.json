@@ -1,0 +1,182 @@
+[
+  {
+    "viewport": 1440,
+    "theme": "light",
+    "id": "group",
+    "height": 357.671875,
+    "width": 1408,
+    "iconColours": [
+      "rgb(23, 103, 223)",
+      "rgb(235, 81, 75)",
+      "rgb(67, 158, 109)",
+      "rgb(255, 171, 22)"
+    ],
+    "overflow": false,
+    "clipped": false
+  },
+  {
+    "viewport": 1440,
+    "theme": "light",
+    "id": "customized",
+    "height": 357.671875,
+    "width": 1408,
+    "iconColours": [
+      "rgb(23, 103, 223)",
+      "rgb(67, 158, 109)",
+      "rgb(160, 88, 189)"
+    ],
+    "overflow": false,
+    "clipped": false
+  },
+  {
+    "viewport": 1440,
+    "theme": "light",
+    "id": "trending",
+    "height": 281,
+    "width": 300,
+    "iconColours": [
+      "rgb(130, 190, 57)",
+      "rgb(255, 171, 22)",
+      "rgb(23, 103, 223)",
+      "rgb(131, 26, 32)"
+    ],
+    "overflow": false,
+    "clipped": false
+  },
+  {
+    "viewport": 1440,
+    "theme": "light",
+    "id": "more",
+    "height": 346,
+    "width": 300,
+    "iconColours": [
+      "rgb(23, 103, 223)",
+      "rgb(67, 158, 109)",
+      "rgb(255, 171, 22)",
+      "rgb(160, 88, 189)",
+      "rgb(235, 81, 75)"
+    ],
+    "overflow": false,
+    "clipped": false
+  },
+  {
+    "viewport": 1440,
+    "theme": "dark",
+    "id": "group",
+    "height": 357.671875,
+    "width": 1408,
+    "iconColours": [
+      "rgb(23, 103, 223)",
+      "rgb(235, 81, 75)",
+      "rgb(67, 158, 109)",
+      "rgb(255, 171, 22)"
+    ],
+    "overflow": false,
+    "clipped": false
+  },
+  {
+    "viewport": 1440,
+    "theme": "dark",
+    "id": "customized",
+    "height": 357.671875,
+    "width": 1408,
+    "iconColours": [
+      "rgb(23, 103, 223)",
+      "rgb(67, 158, 109)",
+      "rgb(160, 88, 189)"
+    ],
+    "overflow": false,
+    "clipped": false
+  },
+  {
+    "viewport": 1440,
+    "theme": "dark",
+    "id": "trending",
+    "height": 281,
+    "width": 300,
+    "iconColours": [
+      "rgb(130, 190, 57)",
+      "rgb(255, 171, 22)",
+      "rgb(23, 103, 223)",
+      "rgb(131, 26, 32)"
+    ],
+    "overflow": false,
+    "clipped": false
+  },
+  {
+    "viewport": 1440,
+    "theme": "dark",
+    "id": "more",
+    "height": 346,
+    "width": 300,
+    "iconColours": [
+      "rgb(23, 103, 223)",
+      "rgb(67, 158, 109)",
+      "rgb(255, 171, 22)",
+      "rgb(160, 88, 189)",
+      "rgb(235, 81, 75)"
+    ],
+    "overflow": false,
+    "clipped": false
+  },
+  {
+    "viewport": 1280,
+    "theme": "light",
+    "id": "group",
+    "height": 357.671875,
+    "width": 1248,
+    "iconColours": [
+      "rgb(23, 103, 223)",
+      "rgb(235, 81, 75)",
+      "rgb(67, 158, 109)",
+      "rgb(255, 171, 22)"
+    ],
+    "overflow": false,
+    "clipped": false
+  },
+  {
+    "viewport": 1280,
+    "theme": "light",
+    "id": "customized",
+    "height": 357.671875,
+    "width": 1248,
+    "iconColours": [
+      "rgb(23, 103, 223)",
+      "rgb(67, 158, 109)",
+      "rgb(160, 88, 189)"
+    ],
+    "overflow": false,
+    "clipped": false
+  },
+  {
+    "viewport": 1280,
+    "theme": "light",
+    "id": "trending",
+    "height": 281,
+    "width": 300,
+    "iconColours": [
+      "rgb(130, 190, 57)",
+      "rgb(255, 171, 22)",
+      "rgb(23, 103, 223)",
+      "rgb(131, 26, 32)"
+    ],
+    "overflow": false,
+    "clipped": false
+  },
+  {
+    "viewport": 1280,
+    "theme": "light",
+    "id": "more",
+    "height": 346,
+    "width": 300,
+    "iconColours": [
+      "rgb(23, 103, 223)",
+      "rgb(67, 158, 109)",
+      "rgb(255, 171, 22)",
+      "rgb(160, 88, 189)",
+      "rgb(235, 81, 75)"
+    ],
+    "overflow": false,
+    "clipped": false
+  }
+]

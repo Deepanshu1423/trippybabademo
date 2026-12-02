@@ -7,6 +7,7 @@ import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { MapPin, Users, CalendarDays, Search, Star, SlidersHorizontal } from 'lucide-react';
 import { destinations } from '@/data/destinations';
 import { months, categories } from '@/data/packages';
+import { homePhoto } from '@/lib/home-media';
 const slides = [
   { place: 'Kashmir', image: '/images/hero/kashmir.jpg', preview: '/images/hero/kashmir.jpg', slug: 'kashmir' },
   { place: 'Himachal', image: '/images/hero/himachal.jpg', preview: '/images/hero/himachal.jpg', slug: 'himachal' },
@@ -45,7 +46,7 @@ export function HeroSlider() {
     <div className="container adventure-hero-grid">
       <div className="adventure-copy">
         <span className="adventure-eyebrow"><span/> EXPLORE MORE. SPEND LESS.</span>
-        <h1>Book your <span className="headline-photo"><Image src={slide.preview} alt="" fill sizes="150px"/></span><br/>trip to <Link className="hero-destination-name" href={`/destinations/${slide.slug}`}>{slide.place}</Link></h1>
+        <h1>Book your <span className="headline-photo"><Image src={homePhoto('hero:inset')} alt="" fill sizes="150px"/></span><br/>trip to <Link className="hero-destination-name" href={`/destinations/${slide.slug}`}>{slide.place}</Link></h1>
         <p className="hero-mantra">Wander. <span>Connect.</span> Come alive.</p>
         <p className="adventure-intro">Big adventures. Good company. Prices that feel right.<br/>Find your next story with TrippyBaba.</p>
         <form className="hero-trip-finder" onSubmit={e => { e.preventDefault(); const params = new URLSearchParams(); if (destination) params.set('destination', destination); if (month) params.set('month', month); if (category) params.set('category', category); router.push(`/packages?${params}`); }}>

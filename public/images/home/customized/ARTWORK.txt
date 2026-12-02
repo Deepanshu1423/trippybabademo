@@ -1,0 +1,49 @@
+Original TrippyBaba campaign artwork, generated with the built-in image_gen tool.
+
+thailand
+Website: public/images/home/customized/thailand.webp
+Master: public/images/home/customized/thailand.png
+Final prompt:
+Create a premium photorealistic travel destination POSTER BACKGROUND only, portrait 4:5 ratio, full bleed, pristine advertising photography and natural atmospheric depth. No text, letters, prices, badge, logo, border, watermark or collage panels. Composition specifically for a website destination card: reserve the band from 18 to 38 percent of image height as calm softly graded sky or foliage where a large script destination name will be overlaid in HTML. Scenic focal point fills lower half, highly realistic landmark geography and local architecture, vibrant but tasteful colors, masterful travel editorial lighting. Absolutely no people, faces, silhouettes, passengers or riders; boats and vehicles must be empty. Thailand, southern Krabi limestone islands framing the LEFT and RIGHT edges like an open natural sea gateway, lush tropical vegetation, turquoise shallow water and an empty traditional wooden Thai longtail boat in foreground lower-left. Luminous cyan-blue sky and calm sea, idyllic crystal clear water. Preserve open sky in upper third for gold title.
+
+singapore
+Website: public/images/home/customized/singapore.webp
+Master: public/images/home/customized/singapore.png
+Final prompt:
+Create a premium photorealistic travel destination POSTER BACKGROUND only, portrait 4:5 ratio, full bleed, pristine advertising photography and natural atmospheric depth. No text, letters, prices, badge, logo, border, watermark or collage panels. Composition specifically for a website destination card: reserve the band from 18 to 38 percent of image height as calm softly graded sky or foliage where a large script destination name will be overlaid in HTML. Scenic focal point fills lower half, highly realistic landmark geography and local architecture, vibrant but tasteful colors, masterful travel editorial lighting. Absolutely no people, faces, silhouettes, passengers or riders; boats and vehicles must be empty. Singapore Marina Bay at an exquisite orange-pink sunset, realistic Merlion stone statue on the left foreground, skyline and Esplanade across bay at mid-height, warm reflected orange light in still water, dark teal dusk sky at very top transitioning to coral sunset behind future title band. Waterfront travel photography without people.
+
+bhutan
+Website: public/images/home/customized/bhutan.webp
+Master: public/images/home/customized/bhutan.png
+Final prompt:
+Create a premium photorealistic travel destination POSTER BACKGROUND only, portrait 4:5 ratio, full bleed, pristine advertising photography and natural atmospheric depth. No text, letters, prices, badge, logo, border, watermark or collage panels. Composition specifically for a website destination card: reserve the band from 18 to 38 percent of image height as calm softly graded sky or foliage where a large script destination name will be overlaid in HTML. Scenic focal point fills lower half, highly realistic landmark geography and local architecture, vibrant but tasteful colors, masterful travel editorial lighting. Absolutely no people, faces, silhouettes, passengers or riders; boats and vehicles must be empty. Bhutan Punakha Dzong traditional white monastery with dark red bands and gold tiered roofs filling lower half, dense deep emerald forest hillside filling upper half as quiet text-friendly background. Beautiful morning daylight, intricate authentic Bhutanese architectural detail and serene green environment.
+
+vietnam
+Website: public/images/home/customized/vietnam.webp
+Master: public/images/home/customized/vietnam.png
+Final prompt:
+Create a premium photorealistic travel destination POSTER BACKGROUND only, portrait 4:5 ratio, full bleed, pristine advertising photography and natural atmospheric depth. No text, letters, prices, badge, logo, border, watermark or collage panels. Composition specifically for a website destination card: reserve the band from 18 to 38 percent of image height as calm softly graded sky or foliage where a large script destination name will be overlaid in HTML. Scenic focal point fills lower half, highly realistic landmark geography and local architecture, vibrant but tasteful colors, masterful travel editorial lighting. Absolutely no people, faces, silhouettes, passengers or riders; boats and vehicles must be empty. Vietnam's Golden Bridge at Ba Na Hills supported by gigantic weathered stone hands, curving bridge stretching across lower-middle image, misty layered mountain valleys, purple-blue evening sky in upper third, small pink blossom branch on right edge. Bridge totally empty. Realistic landmark proportions.
+
+himachal
+Website: public/images/home/customized/himachal.webp
+Master: public/images/home/customized/himachal.png
+Final prompt:
+Create a premium photorealistic travel destination POSTER BACKGROUND only, portrait 4:5 ratio, full bleed, pristine advertising photography and natural atmospheric depth. No text, letters, prices, badge, logo, border, watermark or collage panels. Composition specifically for a website destination card: reserve the band from 18 to 38 percent of image height as calm softly graded sky or foliage where a large script destination name will be overlaid in HTML. Scenic focal point fills lower half, highly realistic landmark geography and local architecture, vibrant but tasteful colors, masterful travel editorial lighting. Absolutely no people, faces, silhouettes, passengers or riders; boats and vehicles must be empty. Himachal Pradesh, a spectacular deep green Himalayan pine valley with an open empty alpine meadow in foreground, snowy peaks beyond and soft misty pale blue sky filling top 40 percent for dark teal lettering. Two small colorful paragliding CANOPIES laid flat in empty meadow with no people, not flying. Natural photoreal travel scene, impressive mountain scale.
+
+ladakh
+Website: public/images/home/customized/ladakh.webp
+Master: public/images/home/customized/ladakh.png
+Final prompt:
+Create a premium photorealistic travel destination POSTER BACKGROUND only, portrait 4:5 ratio, full bleed, pristine advertising photography and natural atmospheric depth. No text, letters, prices, badge, logo, border, watermark or collage panels. Composition specifically for a website destination card: reserve the band from 18 to 38 percent of image height as calm softly graded sky or foliage where a large script destination name will be overlaid in HTML. Scenic focal point fills lower half, highly realistic landmark geography and local architecture, vibrant but tasteful colors, masterful travel editorial lighting. Absolutely no people, faces, silhouettes, passengers or riders; boats and vehicles must be empty. Ladakh Pangong Tso lake in lower third, extraordinarily clear deep blue water with a thin pale stone shoreline, warm ochre and purple barren mountain ranges across middle, dramatic saturated deep cobalt blue sky with delicate high white clouds filling upper 42 percent for pale gold title. Photorealistic luxury landscape photography, peaceful and remote.
+
+uttarakhand
+Website: public/images/home/customized/uttarakhand.webp
+Master: public/images/home/customized/uttarakhand.png
+Final prompt:
+Create a premium photorealistic travel destination POSTER BACKGROUND only, portrait 4:5 ratio, full bleed, pristine advertising photography and natural atmospheric depth. No text, letters, prices, badge, logo, border, watermark or collage panels. Composition specifically for a website destination card: reserve the band from 18 to 38 percent of image height as calm softly graded sky or foliage where a large script destination name will be overlaid in HTML. Scenic focal point fills lower half, highly realistic landmark geography and local architecture, vibrant but tasteful colors, masterful travel editorial lighting. Absolutely no people, faces, silhouettes, passengers or riders; boats and vehicles must be empty. Uttarakhand Naini Lake in Nainital, high viewpoint looking down over elongated clear blue lake framed by dense green Himalayan forest and tiny hillside buildings in lower half, soft pale sage-blue sky occupies top 40 percent for dark teal title. Brilliant clean scenic daylight, realistic lake geography, no foreground people.
+
+kerala
+Website: public/images/home/customized/kerala.webp
+Master: public/images/home/customized/kerala.png
+Final prompt:
+Create a premium photorealistic travel destination POSTER BACKGROUND only, portrait 4:5 ratio, full bleed, pristine advertising photography and natural atmospheric depth. No text, letters, prices, badge, logo, border, watermark or collage panels. Composition specifically for a website destination card: reserve the band from 18 to 38 percent of image height as calm softly graded sky or foliage where a large script destination name will be overlaid in HTML. Scenic focal point fills lower half, highly realistic landmark geography and local architecture, vibrant but tasteful colors, masterful travel editorial lighting. Absolutely no people, faces, silhouettes, passengers or riders; boats and vehicles must be empty. Kerala Alleppey backwaters, one beautiful empty traditional thatched kettuvallam houseboat in lower half on calm green water, luxuriant coconut palms along banks, brilliantly vivid cyan blue tropical sky with wispy white clouds occupying upper 42 percent for pale gold title. No modern speedboats, no people or passengers. Premium authentic travel photography.
