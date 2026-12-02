@@ -3,6 +3,7 @@ import { useSearchParams, useRouter, usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import { SlidersHorizontal, X, Compass, Heart } from 'lucide-react';
 import { packages } from '@/data/packages';
+import { holidayPackages } from '@/data/seasonal';
 import { filterPackages, defaultFilters, type Filters } from '@/lib/filters';
 import { FilterPanel } from './filter-panel';
 import { PackageCard } from './package-card';
@@ -21,7 +22,7 @@ export function PackageListing({ region = '', savedOnly = false }: { region?: st
   const { wishlist } = useApp();
   useEffect(() => { setVisible(9); setDeckIndex(0); }, [params]);
   useEffect(() => { if (drawerOpen) { dialog.current?.showModal(); const previous = document.body.style.overflow; document.body.style.overflow = 'hidden'; return () => { document.body.style.overflow = previous; }; } dialog.current?.close(); }, [drawerOpen]);
-  const results = filterPackages(savedOnly ? packages.filter(p => wishlist.includes(p.id)) : packages, filters);
+  const results = filterPackages(savedOnly ? [...packages, ...holidayPackages].filter(p => wishlist.includes(p.id)) : packages, filters);
   function change(key: keyof Filters, value: string | number) { const next = new URLSearchParams(params.toString()); if (value === '' || value === defaultFilters[key]) next.delete(key); else next.set(key, String(value)); router.replace(`${pathname}${next.size ? `?${next}` : ''}`, { scroll: false }); }
   function clear() { router.replace(pathname, { scroll: false }); }
   const active = Object.entries(filters).filter(([key, value]) => key !== 'sort' && !(region && key === 'region') && value !== defaultFilters[key as keyof Filters]);

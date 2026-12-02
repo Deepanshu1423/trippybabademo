@@ -5,6 +5,7 @@ import { X, Check, Compass, MessageCircle } from 'lucide-react';
 import { EnquiryForm } from '@/components/forms/enquiry-form';
 import { assistanceUrl } from '@/lib/config';
 import { ThemeProvider } from './theme-provider';
+import { WelcomeTripDialog } from './welcome-trip-dialog';
 type Context = { wishlist: string[]; toggleWishlist: (id: string) => void; openEnquiry: (name?: string) => void; toast: (text: string) => void };
 const AppContext = createContext<Context | null>(null);
 export function useApp() { const context = useContext(AppContext); if (!context) throw new Error('AppProvider is missing'); return context; }
@@ -21,6 +22,7 @@ export function Providers({ children }: { children: ReactNode }) {
   const openEnquiry = useCallback((name = '') => setEnquiry(name), []);
   function toggleWishlist(id: string) { const exists = wishlist.includes(id); setWishlist(previous => previous.includes(id) ? previous.filter(item => item !== id) : [...previous, id]); setNotification(exists ? 'Trip removed from your wishlist' : 'A little adventure saved to your wishlist'); }
   return <ThemeProvider><MotionConfig reducedMotion="user"><AppContext.Provider value={{ wishlist, toggleWishlist, openEnquiry, toast: setNotification }}>{children}
+    <WelcomeTripDialog suppressed={enquiry !== null}/>
     <button className="assistance-button" aria-label="Open travel assistance" onClick={() => assistanceUrl ? window.open(assistanceUrl, '_blank', 'noopener,noreferrer') : openEnquiry()}><MessageCircle size={23}/><span>Let’s plan a trip</span></button>
     <AnimatePresence>{notification && <motion.div className="toast" role="status" initial={{ y: 40, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: 20, opacity: 0 }}><Check size={18}/>{notification}</motion.div>}</AnimatePresence>
     <dialog ref={dialog} className="enquiry-dialog" aria-labelledby="enquiry-title" onCancel={() => setEnquiry(null)} onClick={event => { if (event.target === event.currentTarget) setEnquiry(null); }}>

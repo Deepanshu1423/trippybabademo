@@ -1,0 +1,160 @@
+.trip-detail-page .td-sections { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.trip-detail-page .td-section-card { padding: 26px; background: var(--surface); color: var(--text); border-radius: 18px; scroll-margin-top: 155px; min-width: 0; }
+.trip-detail-page .td-section-heading { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding-bottom: 23px; margin-bottom: 18px; border-bottom: 1px solid var(--line); }
+.trip-detail-page .td-section-heading h2 { display: flex; align-items: center; gap: 8px; margin: 0; font-family: var(--font-heading); font-size: 21px; font-weight: 600; line-height: 1.45; letter-spacing: -.015em; color: var(--text); }
+.trip-detail-page .td-section-heading h2 > svg { flex-shrink: 0; color: var(--muted); }
+.trip-detail-page .td-section-card p, .trip-detail-page .td-section-card li { font-size: 14px; font-weight: 400; line-height: 1.65; }
+.trip-detail-page .td-section-card h3 { font-weight: 500; }
+.trip-detail-page .td-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border-width: 0; }
+.trip-detail-page .td-flight-section { background: linear-gradient(130deg,color-mix(in srgb,var(--brand-sky) 16%,var(--surface)),var(--surface)); border: 1px solid color-mix(in srgb,var(--brand-sky) 65%,var(--line)); box-shadow: 0 8px 20px color-mix(in srgb,var(--brand-ocean) 7%,transparent); padding-bottom: 26px; }
+.trip-detail-page .td-flight-section .td-section-heading { margin-bottom: 8px; padding-bottom: 8px; }
+.trip-detail-page .td-flight-note { font-size: 11px; color: var(--accent); white-space: nowrap; }
+.trip-detail-page .td-flight-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 10px; }
+.trip-detail-page .td-flight-card { min-width: 0; padding: 12px 14px; background: var(--surface); border: 1px solid color-mix(in srgb,var(--brand-sky) 65%,var(--line)); border-radius: 12px; box-shadow: 0 2px 5px color-mix(in srgb,var(--brand-ocean) 10%,transparent); }
+.trip-detail-page .td-flight-card > div { display: flex; align-items: center; justify-content: space-between; gap: 7px; }
+.trip-detail-page .td-flight-card h3 { font-size: 13px; font-weight: 600; line-height: 1.4; }
+.trip-detail-page .td-flight-price { color: var(--accent); font-weight: 600; font-size: 13px; white-space: nowrap; }
+.trip-detail-page .td-flight-card p { display: flex; align-items: center; gap: 4px; color: var(--muted); font-size: 11px; line-height: 1.5; min-width: 0; }
+.trip-detail-page .td-flight-card button { display: inline-flex; align-items: center; justify-content: flex-end; gap: 3px; flex-shrink: 0; min-height: 30px; color: var(--accent); font-size: 11px; font-weight: 500; }
+.trip-detail-page .td-inclusion-grid { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--line); border-radius: 11px; padding: 18px; gap: 0 24px; }
+.trip-detail-page .td-inclusion-column { min-width: 0; }
+.trip-detail-page .td-inclusion-column h3 { font-size: 16px; line-height: 1.5; margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.trip-detail-page .td-inclusion-column ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 20px; }
+.trip-detail-page .td-inclusion-column li { display: flex; align-items: flex-start; gap: 9px; }
+.trip-detail-page .td-list-mark { display: grid; place-items: center; width: 16px; height: 16px; flex-shrink: 0; margin-top: 4px; border-radius: 50%; background: var(--brand-royal); color: var(--brand-white); }
+.trip-detail-page .td-excluded-list .td-list-mark { color: var(--muted); background: var(--surface-soft); border: 1px solid var(--control-border); }
+.trip-detail-page .td-content-preview { position: relative; }
+.trip-detail-page .td-content-preview::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 36px; pointer-events: none; background: linear-gradient(transparent,var(--surface)); }
+.trip-detail-page .td-expand-button { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 7px 12px; margin: 9px auto -6px; font-size: 15px; line-height: 1.5; font-weight: 500; color: var(--accent); border-radius: 8px; }
+.trip-detail-page .td-expand-button svg { display: none; transition: transform .2s ease; }
+.trip-detail-page .td-expand-button[aria-expanded=true] svg { display: block; transform: rotate(180deg); }
+.trip-detail-page .td-expand-button:hover { background: var(--surface-soft); }
+.trip-detail-page .td-terms-button { flex-shrink: 0; display: inline-flex; justify-content: center; align-items: center; min-height: 34px; padding: 5px 11px; border: 1px solid color-mix(in srgb,var(--brand-sky) 70%,var(--line)); border-radius: 25px; color: var(--accent); font-size: 12px; font-weight: 500; }
+.trip-detail-page .td-table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; }
+.trip-detail-page .td-policy-table, .trip-detail-page .td-insurance-table { border-collapse: collapse; width: 100%; font-size: 14px; line-height: 1.5; }
+.trip-detail-page .td-policy-table { min-width: 650px; }
+.trip-detail-page .td-policy-table th, .trip-detail-page .td-policy-table td { padding: 10px 12px; text-align: center; border-bottom: 1px solid var(--line); border-right: 1px solid var(--line); font-size: 13px; font-weight: 400; }
+.trip-detail-page .td-policy-table thead th { font-weight: 500; color: var(--text); background: color-mix(in srgb,var(--surface-soft) 65%,var(--surface)); }
+.trip-detail-page .td-policy-table th:first-child { width: 21%; text-align: left; font-weight: 500; }
+.trip-detail-page .td-policy-table th:last-child, .trip-detail-page .td-policy-table td:last-child { border-right: 0; }
+.trip-detail-page .td-policy-table tbody tr:last-child > * { border-bottom: 0; }
+.trip-detail-page .td-policy-description { margin-top: 18px; }
+.trip-detail-page .td-policy-notes { display: grid; gap: 11px; margin-top: 15px; color: var(--muted); }
+.trip-detail-page .td-inline-enquiry { display: inline-flex; justify-self: start; align-items: center; gap: 6px; min-height: 38px; color: var(--accent); font-size: 14px; font-weight: 500; }
+.trip-detail-page .td-insurance-banner { display: flex; align-items: center; justify-content: space-between; gap: 15px; padding: 10px 14px; margin-bottom: 14px; background: color-mix(in srgb,var(--surface-soft) 65%,var(--surface)); border: 1px solid var(--line); border-radius: 7px; }
+.trip-detail-page .td-insurance-banner p { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+.trip-detail-page .td-insurance-banner p svg { flex-shrink: 0; color: var(--accent); }
+.trip-detail-page .td-insurance-banner > span { padding: 3px 9px; border-radius: 20px; background: color-mix(in srgb,var(--brand-sky) 35%,var(--surface)); color: var(--accent); font-size: 10px; font-weight: 600; white-space: nowrap; }
+.trip-detail-page .td-insurance-table { min-width: 450px; }
+.trip-detail-page .td-insurance-table th, .trip-detail-page .td-insurance-table td { padding: 9px 12px; border-bottom: 1px solid var(--line); text-align: left; font-size: 13px; font-weight: 400; }
+.trip-detail-page .td-insurance-table thead { background: var(--surface-soft); }
+.trip-detail-page .td-insurance-table thead th { font-weight: 600; }
+.trip-detail-page .td-insurance-table tr > :last-child { text-align: right; white-space: nowrap; font-weight: 500; }
+.trip-detail-page .td-insurance-table tfoot { color: var(--brand-white); background: var(--brand-ocean); }
+.trip-detail-page .td-insurance-table tfoot th, .trip-detail-page .td-insurance-table tfoot td { border: 0; font-weight: 600; }
+.trip-detail-page .td-heading-icon { color: var(--accent); flex-shrink: 0; }
+.trip-detail-page .td-packing-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 21px 24px; }
+.trip-detail-page .td-packing-item { display: flex; align-items: flex-start; gap: 10px; }
+.trip-detail-page .td-packing-check { display: grid; place-items: center; flex-shrink: 0; width: 23px; height: 23px; border-radius: 50%; background: var(--surface-soft); color: var(--accent); margin-top: 1px; }
+.trip-detail-page .td-packing-item h3 { font-size: 14px; font-weight: 500; line-height: 1.6; }
+.trip-detail-page .td-packing-item p { color: var(--muted); font-size: 13px; line-height: 1.5; margin-top: 3px; }
+.trip-detail-page .td-packing-note { color: var(--muted); padding-top: 20px; margin-top: 20px; border-top: 1px solid var(--line); }
+.trip-detail-page .td-copy-intro { margin-bottom: 20px; }
+.trip-detail-page .td-why-list { list-style: disc; padding-left: 16px; margin: 0; }
+.trip-detail-page .td-why-list strong { font-weight: 700; }
+.trip-detail-page .td-why-preview { padding-bottom: 8px; }
+.trip-detail-page .td-faq-list { display: grid; gap: 13px; }
+.trip-detail-page .td-faq-item { overflow: hidden; border: 1px solid color-mix(in srgb,var(--line) 45%,transparent); border-radius: 11px; box-shadow: 0 1px 2px color-mix(in srgb,var(--brand-navy) 4%,transparent); }
+.trip-detail-page .td-faq-item h3 { margin: 0; }
+.trip-detail-page .td-faq-item h3 > button { display: flex; align-items: center; justify-content: space-between; gap: 20px; width: 100%; min-height: 52px; padding: 15px 20px; text-align: left; font-size: 15px; line-height: 1.5; font-weight: 500; }
+.trip-detail-page .td-faq-item h3 > button > svg { flex-shrink: 0; transition: transform .2s; }
+.trip-detail-page .td-faq-item h3 > button[aria-expanded=true] > svg { transform: rotate(180deg); }
+.trip-detail-page .td-faq-item > div > p { color: var(--muted); padding: 0 20px 18px; }
+.trip-detail-page .td-destination-story p { margin-bottom: 14px; }
+.trip-detail-page .td-destination-story .td-story-intro { font-style: italic; }
+.trip-detail-page .td-destination-story h3 { margin: 20px 0 8px; font-size: 16px; font-weight: 600; }
+.trip-detail-page .td-destination-story ul { list-style: disc; padding-left: 18px; margin: 0 0 14px; }
+.trip-detail-page .td-memories { padding: 72px 0 56px; overflow: hidden; background: var(--surface); color: var(--text); }
+.trip-detail-page .td-memories-heading { margin: 0 auto 54px; text-align: center; padding-inline: 20px; }
+.trip-detail-page .td-memories-heading > span { font-size: 13px; font-weight: 500; letter-spacing: .36em; color: var(--muted); }
+.trip-detail-page .td-memories-heading h2 { margin-top: 3px; font-size: 32px; line-height: 1.3; font-weight: 600; color: var(--text); }
+.trip-detail-page .td-memories-heading p { color: var(--muted); font-size: 14px; line-height: 1.6; margin-top: 8px; }
+.trip-detail-page .td-photo-stack { position: relative; isolation: isolate; max-width: 1200px; height: 440px; margin-inline: auto; }
+.trip-detail-page .td-memory-card { position: absolute; left: 50%; top: 12px; display: block; width: min(730px,62vw); aspect-ratio: 16/9; overflow: hidden; border: 7px solid var(--surface); border-radius: 16px; background: var(--surface-soft); box-shadow: 0 4px 18px color-mix(in srgb,var(--brand-navy) 12%,transparent); transform: translateX(calc(-50% + var(--td-offset) * 140px)) translateY(calc(var(--td-distance) * 20px)) rotate(calc(var(--td-offset) * 7deg)) scale(calc(1 - var(--td-distance) * .08)); z-index: calc(5 - var(--td-distance)); transition: transform .35s ease; }
+.trip-detail-page .td-memory-card::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg,transparent 45%,color-mix(in srgb,var(--brand-navy) 65%,transparent)); }
+.trip-detail-page .td-memory-card > img { object-fit: cover; }
+.trip-detail-page .td-memory-open { position: absolute; left: 50%; top: 50%; z-index: 1; transform: translate(-50%,-50%); display: grid; place-items: center; width: 56px; height: 56px; border: 1px solid color-mix(in srgb,var(--brand-white) 75%,transparent); border-radius: 50%; color: var(--brand-white); background: color-mix(in srgb,var(--brand-navy) 35%,transparent); }
+.trip-detail-page .td-memory-caption { position: absolute; z-index: 1; left: 25px; bottom: 20px; color: var(--brand-white); font-size: 24px; font-weight: 600; text-align: left; line-height: 1.25; }
+.trip-detail-page .td-memory-caption small { display: block; margin-top: 5px; font-size: 13px; font-weight: 400; }
+.trip-detail-page .td-memory-controls { display: flex; align-items: center; justify-content: center; gap: 18px; margin-top: 14px; padding-inline: 15px; }
+.trip-detail-page .td-memory-arrow { display: grid; place-items: center; flex-shrink: 0; width: 44px; height: 44px; border: 1px solid var(--control-border); border-radius: 50%; color: var(--accent); background: var(--surface); }
+.trip-detail-page .td-memory-arrow:disabled { opacity: .4; cursor: default; }
+.trip-detail-page .td-memory-dots { display: flex; flex-wrap: wrap; justify-content: center; gap: 1px; }
+.trip-detail-page .td-memory-dots button { display: grid; place-items: center; width: 24px; height: 32px; }
+.trip-detail-page .td-memory-dots button::after { content: ''; display: block; width: 7px; height: 7px; background: var(--brand-sky); border-radius: 8px; }
+.trip-detail-page .td-memory-dots .td-memory-dot-active::after { width: 19px; background: var(--accent); }
+.trip-detail-page .td-sections :focus-visible, .trip-detail-page .td-memories :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.trip-detail-page .td-memory-card:focus-visible { outline-offset: -4px; outline-color: var(--brand-white); }
+.trip-detail-page .td-video-dialog { position: fixed; inset: 0; width: min(1000px,calc(100vw - 32px)); max-height: calc(100dvh - 40px); margin: auto; padding: 0; overflow: auto; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); color: var(--text); box-shadow: 0 20px 90px color-mix(in srgb,var(--brand-navy) 40%,transparent); }
+.trip-detail-page .td-video-dialog::backdrop { background: color-mix(in srgb,var(--brand-navy) 82%,transparent); }
+.trip-detail-page .td-video-dialog-header { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 12px 16px 12px 22px; }
+.trip-detail-page .td-video-dialog-header h3 { font-size: 18px; font-weight: 600; line-height: 1.5; }
+.trip-detail-page .td-video-dialog-header > button { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--surface-soft); color: var(--text); flex-shrink: 0; }
+.trip-detail-page .td-video-frame { display: block; width: 100%; aspect-ratio: 16/9; border: 0; background: var(--brand-navy); }
+@media (max-width: 1200px) {
+  .trip-detail-page .td-section-card { padding: 22px; }
+  .trip-detail-page .td-flight-grid { grid-template-columns: minmax(0,1fr); }
+  .trip-detail-page .td-flight-card { padding: 10px 14px; }
+  .trip-detail-page .td-flight-card button { min-height: 34px; }
+  .trip-detail-page .td-flight-card h3 { font-size: 14px; }
+}
+@media (max-width: 850px) {
+  .trip-detail-page .td-flight-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .trip-detail-page .td-flight-card > div { flex-wrap: wrap; }
+  .trip-detail-page .td-flight-card h3 { font-size: 13px; }
+  .trip-detail-page .td-flight-card button { justify-content: flex-start; min-height: 34px; }
+  .trip-detail-page .td-photo-stack { height: 40vw; max-height: 430px; }
+  .trip-detail-page .td-memory-card { width: 66vw; transform: translateX(calc(-50% + var(--td-offset) * 85px)) translateY(calc(var(--td-distance) * 14px)) rotate(calc(var(--td-offset) * 7deg)) scale(calc(1 - var(--td-distance) * .08)); }
+}
+@media (max-width: 600px) {
+  .trip-detail-page .td-sections { gap: 14px; }
+  .trip-detail-page .td-section-card { padding: 22px 18px; border-radius: 15px; scroll-margin-top: 145px; }
+  .trip-detail-page .td-section-heading { gap: 12px; flex-wrap: wrap; margin-bottom: 16px; padding-bottom: 17px; }
+  .trip-detail-page .td-section-heading h2 { font-size: 20px; line-height: 1.35; }
+  .trip-detail-page .td-section-card p, .trip-detail-page .td-section-card li { font-size: 14px; line-height: 1.7; }
+  .trip-detail-page .td-flight-note { font-size: 12px; }
+  .trip-detail-page .td-flight-grid { grid-template-columns: minmax(0,1fr); gap: 10px; }
+  .trip-detail-page .td-flight-card { padding: 11px 14px; }
+  .trip-detail-page .td-flight-card > div { flex-wrap: nowrap; }
+  .trip-detail-page .td-flight-card h3 { font-size: 14px; }
+  .trip-detail-page .td-flight-card p { font-size: 12px; }
+  .trip-detail-page .td-flight-card button { min-height: 35px; font-size: 12px; }
+  .trip-detail-page .td-inclusion-grid { grid-template-columns: minmax(0,1fr); padding: 16px; gap: 27px; }
+  .trip-detail-page .td-inclusion-column ul { gap: 17px; }
+  .trip-detail-page .td-inclusion-column h3 { font-size: 16px; }
+  .trip-detail-page .td-terms-button { min-height: 38px; }
+  .trip-detail-page .td-policy-table th, .trip-detail-page .td-policy-table td { font-size: 12px; padding: 10px; }
+  .trip-detail-page .td-policy-description { margin-top: 16px; }
+  .trip-detail-page .td-insurance-banner { align-items: flex-start; flex-direction: column; gap: 9px; }
+  .trip-detail-page .td-insurance-banner > span { font-size: 11px; }
+  .trip-detail-page .td-insurance-banner p { font-size: 13px; align-items: flex-start; }
+  .trip-detail-page .td-insurance-banner p svg { margin-top: 3px; }
+  .trip-detail-page .td-insurance-table { min-width: 420px; }
+  .trip-detail-page .td-packing-grid { grid-template-columns: minmax(0,1fr); gap: 20px; }
+  .trip-detail-page .td-packing-item p { font-size: 13px; }
+  .trip-detail-page .td-faq-item h3 > button { padding: 15px 13px; gap: 12px; font-size: 14px; }
+  .trip-detail-page .td-faq-item > div > p { padding: 0 13px 16px; }
+  .trip-detail-page .td-memories { padding: 50px 0 38px; }
+  .trip-detail-page .td-memories-heading { margin-bottom: 30px; }
+  .trip-detail-page .td-memories-heading h2 { font-size: 28px; }
+  .trip-detail-page .td-memories-heading > span { font-size: 11px; }
+  .trip-detail-page .td-photo-stack { height: 61vw; min-height: 220px; }
+  .trip-detail-page .td-memory-card { width: 85vw; top: 12px; border-width: 5px; border-radius: 13px; transform: translateX(calc(-50% + var(--td-offset) * 35px)) translateY(calc(var(--td-distance) * 11px)) rotate(calc(var(--td-offset) * 7deg)) scale(calc(1 - var(--td-distance) * .08)); }
+  .trip-detail-page .td-memory-open { width: 43px; height: 43px; }
+  .trip-detail-page .td-memory-caption { left: 16px; bottom: 13px; font-size: 19px; }
+  .trip-detail-page .td-memory-caption small { font-size: 11px; margin-top: 3px; }
+  .trip-detail-page .td-memory-controls { gap: 10px; margin-top: 2px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .trip-detail-page .td-memory-card, .trip-detail-page .td-expand-button svg, .trip-detail-page .td-faq-item h3 > button > svg { transition: none; }
+}

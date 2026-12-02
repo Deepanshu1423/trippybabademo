@@ -26,14 +26,14 @@ test('theme toggle reveals from its centre and persists through navigation and r
   await page.waitForFunction(() => !document.getAnimations().some(animation => (animation.effect as KeyframeEffect)?.pseudoElement === '::view-transition-new(root)'));
   await page.goto('/packages');
   await expect(toggle).toHaveAttribute('aria-checked', 'true');
-  await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(16, 22, 25)');
-  await expect(page.locator('.package-card').first()).toHaveCSS('background-color', 'rgb(25, 34, 38)');
+  await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(0, 24, 48)');
+  await expect(page.locator('.package-card').first()).toHaveCSS('background-color', 'rgb(6, 36, 63)');
   await page.reload();
   await expect(toggle).toHaveAttribute('aria-checked', 'true');
   await toggle.focus();
   await page.keyboard.press('Space');
   await expect(toggle).toHaveAttribute('aria-checked', 'false');
-  await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(250, 251, 249)');
+  await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(248, 248, 248)');
   expect(errors).toEqual([]);
 });
 
@@ -48,7 +48,7 @@ test('system theme and reduced motion work without animation', async ({ page }) 
   expect(await page.evaluate(() => document.getAnimations().filter(animation => (animation.effect as KeyframeEffect)?.pseudoElement === '::view-transition-new(root)').length)).toBe(0);
   await page.reload();
   await expect(toggle).toHaveAttribute('aria-checked', 'false');
-  await expect(page.locator('input').first()).toHaveCSS('color', 'rgb(25, 45, 40)');
+  await expect(page.locator('input').first()).toHaveCSS('color', 'rgb(0, 24, 48)');
 });
 
 test('themes keep the homepage and forms within small viewports', async ({ page }) => {

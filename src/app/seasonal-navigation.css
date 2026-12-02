@@ -1,0 +1,53 @@
+/* The seasonal link keeps its blue outline while a brighter glint travels around it. */
+@property --seasonal-border-angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.nav-seasonal {
+  position: relative;
+  isolation: isolate;
+  border-radius: 999px;
+  border-color: var(--brand-ocean);
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.nav-seasonal::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  z-index: 0;
+  padding: 2px;
+  border-radius: inherit;
+  pointer-events: none;
+  background: conic-gradient(
+    from var(--seasonal-border-angle),
+    transparent 0deg 230deg,
+    var(--brand-ocean) 255deg,
+    var(--brand-royal) 285deg,
+    var(--brand-sky) 310deg,
+    var(--brand-white) 320deg,
+    var(--brand-royal) 332deg,
+    transparent 350deg 360deg
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  animation: seasonal-border-shine 3.4s linear infinite;
+}
+
+.nav-seasonal > svg, .nav-seasonal > span { position: relative; z-index: 1; }
+.nav-seasonal[aria-current='page'] { background: var(--surface-tint); box-shadow: 0 0 0 1px var(--brand-sky); }
+[data-theme='dark'] .nav-seasonal { border-color: var(--brand-sky); }
+.mobile-nav-row > .nav-seasonal { flex: 1; justify-content: flex-start; gap: 9px; margin-block: 6px; padding-inline: 14px; }
+
+@keyframes seasonal-border-shine { to { --seasonal-border-angle: 360deg; } }
+
+@media (min-width: 1201px) and (max-width: 1380px) {
+  .desktop-nav .nav-seasonal { padding-inline: 12px !important; font-size: .8125rem; }
+}
+
+@media (prefers-reduced-motion: reduce) { .nav-seasonal::before { animation: none; } }
