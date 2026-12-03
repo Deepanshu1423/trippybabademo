@@ -55,8 +55,8 @@ button[aria-busy='true'] { cursor: progress; }
 ::view-transition-new(root) { z-index: 2; }
 ::view-transition-group(root) { animation-duration: 780ms; }
 
-/* Keep the original photograph fully visible; only the text gets a soft shadow. */
-.adventure-hero { background: var(--page); color: var(--hero-text); }
+/* The single blue-hour panorama keeps white hero copy readable in both themes. */
+.adventure-hero { background: #041735; color: var(--hero-text); }
 .adventure-hero .hero-scene img { filter: none; mix-blend-mode: normal; }
 .adventure-copy :is(h1, .hero-mantra, .adventure-intro, .adventure-eyebrow), .hero-search-options, .adventure-slider-tools, .stories-label, .stories-demo, .travel-stats-banner .adventure-stats { text-shadow: 0 1px 3px var(--brand-navy); }
 .adventure-eyebrow, .adventure-intro, .stories-label, .stories-demo, .adventure-slider-tools, .adventure-slider-tools small, .hero-search-options, .hero-search-options select { color: var(--hero-secondary); }

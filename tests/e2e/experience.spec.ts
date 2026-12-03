@@ -1,14 +1,17 @@
 import { expect, test } from '@playwright/test';
 
-test('hero inset follows every destination with animated changes', async ({ page }) => {
+test('hero uses one fixed Kashmir panorama without inset or carousel controls', async ({ page }) => {
   await page.goto('/');
-  for (const place of ['Himachal', 'Bali', 'Thailand', 'Kashmir']) {
-    await page.getByRole('button', { name: `Show ${place}`, exact: true }).click();
-    const preview = page.getByRole('img', { name: `${place} preview`, exact: true });
-    await expect(preview).toBeVisible();
-    await expect(preview).toHaveAttribute('src', new RegExp(`${place.toLowerCase()}\\.jpg`));
-    await expect(page.locator('.hero-destination-name')).toHaveText(place);
-  }
+  const hero = page.getByRole('region', { name: 'Discover Kashmir', exact: true });
+  await expect(hero.locator('img')).toHaveCount(1);
+  await expect(hero.locator('img')).toHaveAttribute('src', /kashmir-blue-hour/);
+  await expect(hero.locator('.headline-photo, .hero-dots')).toHaveCount(0);
+  await expect(page.locator('.hero-destination-name')).toHaveText('Kashmir');
+  await expect(page.locator('.hero-destination-name')).toHaveAttribute('href', '/destinations/kashmir');
+  await page.clock.install();
+  await page.clock.fastForward(30000);
+  await expect(hero.locator('img')).toHaveCount(1);
+  await expect(hero.locator('img')).toHaveAttribute('src', /kashmir-blue-hour/);
   await expect(page.locator('html')).toHaveCSS('scroll-behavior', 'smooth');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });

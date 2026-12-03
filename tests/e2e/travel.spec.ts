@@ -3,15 +3,13 @@ import { packages } from '../../src/features/packages/data/packages';
 import { destinations } from '../../src/features/destinations/data/destinations';
 import { blogs } from '../../src/features/blogs/data/blogs';
 
-test('homepage imagery, slider, search and responsive layout', async ({ page }, info) => {
+test('homepage imagery, search and responsive layout', async ({ page }, info) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   const errors: string[] = [];
   page.on('pageerror', error => errors.push(error.message));
   await page.goto('/');
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Book your');
-  await page.getByRole('button', { name: 'Show Bali', exact: true }).click();
-  await expect(page.locator('.hero-destination-name')).toHaveText('Bali');
-  await page.getByRole('button', { name: 'Show Kashmir', exact: true }).click();
+  await expect(page.locator('.hero-destination-name')).toHaveText('Kashmir');
   await expect.poll(() => page.locator('.hero-scene img').first().evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0)).toBe(true);
   await page.screenshot({ path: `test-results/home-${info.project.name}.png`, fullPage: false, caret: 'initial' });
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);

@@ -1,21 +1,14 @@
 import { expect, test } from '@playwright/test';
 
-test('hero heading follows the image brightness in both themes', async ({ page }) => {
-  await page.route('**/_next/image*', async route => {
-    const image = new URL(route.request().url()).searchParams.get('url');
-    if (!image?.startsWith('/images/hero/')) return route.continue();
-    await route.fulfill({ contentType: 'image/svg+xml', body: `<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000"><path fill="${image.includes('himachal') ? '#fff' : '#000'}" d="M0 0h1600v1000H0z"/></svg>` });
-  });
+test('blue-hour hero keeps its heading light in both themes', async ({ page }) => {
   await page.goto('/');
   const heading = page.locator('.adventure-copy h1');
+  const image = page.locator('.adventure-hero .hero-scene img');
+  await expect.poll(() => image.evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0)).toBe(true);
   for (const theme of ['light', 'dark']) {
     await page.evaluate(theme => document.documentElement.dataset.theme = theme, theme);
-    await page.getByRole('button', { name: 'Show Himachal', exact: true }).click();
-    await expect(heading).toHaveAttribute('data-image-tone', 'dark');
-    await expect(heading).toHaveCSS('color', 'rgb(0, 24, 48)');
-    await page.getByRole('button', { name: 'Show Kashmir', exact: true }).click();
-    await expect(heading).toHaveAttribute('data-image-tone', 'light');
-    await expect(heading).toHaveCSS('color', 'rgb(255, 255, 255)');
+    await expect(heading).toHaveCSS('color', 'rgb(248, 248, 248)');
+    await expect(image).toHaveAttribute('src', /kashmir-blue-hour/);
   }
 });
 

@@ -26,7 +26,6 @@
 .screenshot-home .poster-carousel, .screenshot-home .custom-destination-carousel { grid-auto-columns: calc((100% - 72px)/4); gap: 24px; padding: 2px 0; margin: 0; align-items: start; }
 .screenshot-home .home-poster-slot { aspect-ratio: 754/980; min-width: 0; scroll-snap-align: start; }
 .screenshot-home .poster-trip { width: 100%; height: 100%; border-radius: 10px; background: var(--brand-navy); border: 0; }
-.screenshot-home .poster-holiday { mask: radial-gradient(4px at 50% 0, transparent 97%, #000) 0 0 / 9px 100% repeat-x; }
 .screenshot-home .poster-background { object-position: center; transition: transform .5s; }
 .screenshot-home .poster-shade { background: linear-gradient(0deg,#001127 0%,#00162cef 18%,#001830a1 37%,#00183008 62%,#00183020 100%); }
 .screenshot-home .poster-heading { top: 42px; left: 12px; right: 12px; text-align: center; text-shadow: 0 3px 12px #001830a8; }
@@ -57,7 +56,7 @@
 .screenshot-home .poster-quick-enquiry { left: 10px; }
 .screenshot-home .poster-trip:hover :is(.favourite-button,.poster-quick-enquiry), .screenshot-home .poster-trip:focus-within :is(.favourite-button,.poster-quick-enquiry) { opacity: 1; }
 
-/* Designed campaign covers for Upcoming Trips and Best Sellers. */
+/* Designed campaign covers share the same detail panel across collections. */
 .screenshot-home .poster-designed .poster-heading { display: none; }
 .screenshot-home .poster-designed .poster-background { object-position: center top; }
 .screenshot-home .poster-designed .poster-shade { background: linear-gradient(0deg,#001127 0%,#00162cf2 22%,#001830b8 40%,#00183018 58%,transparent 72%); }

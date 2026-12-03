@@ -3,6 +3,18 @@ export const upcomingFeaturedIds = ['holiday-14', 'holiday-8', 'holiday-9', 'hol
 export const bestsellerFeaturedIds = ['holiday-6', 'holiday-9', 'holiday-10', 'holiday-11'];
 
 const artworks: Record<string, string> = {
+  'seasonal:tb-1': 'seasonal-kashmir',
+  'seasonal:tb-3': 'seasonal-himachal',
+  'seasonal:tb-10': 'seasonal-rajasthan',
+  'seasonal:tb-12': 'seasonal-rishikesh',
+  'backpacking:holiday-10': 'backpacking-kashmir',
+  'backpacking:holiday-11': 'backpacking-meghalaya',
+  'backpacking:holiday-13': 'backpacking-kerala',
+  'backpacking:holiday-14': 'backpacking-andaman',
+  'treks:holiday-20': 'treks-kedarkantha',
+  'treks:holiday-21': 'treks-dayara-bugyal',
+  'treks:holiday-22': 'treks-kuari-pass',
+  'treks:holiday-23': 'treks-brahmatal',
   'upcoming:holiday-14': 'upcoming-andaman',
   'upcoming:holiday-8': 'upcoming-winter-spiti',
   'upcoming:holiday-9': 'upcoming-spiti-expedition',
