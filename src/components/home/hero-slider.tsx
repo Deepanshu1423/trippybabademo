@@ -1,13 +1,14 @@
 ﻿'use client';
+import { months, categories } from '@/config/travel';
+import { useDestinations } from '@/features/destinations/hooks/use-destinations';
 import Image from 'next/image';
 import Link from 'next/link';
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { MapPin, Users, CalendarDays, Search, Star, SlidersHorizontal } from 'lucide-react';
-import { destinations } from '@/data/destinations';
-import { months, categories } from '@/data/packages';
-import { homePhoto } from '@/lib/home-media';
+
+
 const slides = [
   { place: 'Kashmir', image: '/images/hero/kashmir.jpg', preview: '/images/hero/kashmir.jpg', slug: 'kashmir' },
   { place: 'Himachal', image: '/images/hero/himachal.jpg', preview: '/images/hero/himachal.jpg', slug: 'himachal' },
@@ -27,6 +28,8 @@ const highlights = [
 ] as const;
 
 function HighlightIcon({ kind }: { kind: typeof highlights[number]['icon'] }) {
+  const destinations = useDestinations();
+
   return <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="currentColor">
     {kind === 'reviews' && <><path d="M7 7h34v29H16L4 44V10a3 3 0 0 1 3-3Z"/><path d="m25 12 4 8 8 4-8 4-4 8-4-8-8-4 8-4Z" fill="var(--brand-navy)"/></>}
     {kind === 'travelers' && <><circle cx="25" cy="7" r="5"/><path d="M20 17c-5 3-8 8-8 15h6c0-5 1-8 5-10v21h6V18c9-2 14-8 15-16h-6c-1 6-5 10-12 11Z"/><path d="M4 31h9v14H4zM20 27h7v18h-7z"/></>}
@@ -35,18 +38,63 @@ function HighlightIcon({ kind }: { kind: typeof highlights[number]['icon'] }) {
   </svg>;
 }
 export function HeroSlider() {
+  const destinations = useDestinations();
+
   const [current, setCurrent] = useState(0);
+  const heading = useRef<HTMLHeadingElement>(null);
+  const background = useRef<HTMLImageElement | null>(null);
+  const [contrast, setContrast] = useState({ image: '', tone: 'light' });
+  const updateContrast = useCallback(() => {
+    const image = background.current;
+    const title = heading.current;
+    if (!image?.isConnected || !image.naturalWidth || !title) return;
+    const bounds = image.getBoundingClientRect();
+    const text = title.getBoundingClientRect();
+    if (!bounds.width || !bounds.height) return;
+    // Sample the actual cover crop behind the heading, including mobile crops.
+    const scale = Math.max(bounds.width / image.naturalWidth, bounds.height / image.naturalHeight);
+    const offsetX = (bounds.width - image.naturalWidth * scale) / 2;
+    const offsetY = (bounds.height - image.naturalHeight * scale) * .48;
+    const canvas = document.createElement('canvas');
+    canvas.width = 32;
+    canvas.height = 16;
+    const context = canvas.getContext('2d', { willReadFrequently: true });
+    if (!context) return;
+    try {
+      context.drawImage(image, (text.left - bounds.left - offsetX) / scale, (text.top - bounds.top - offsetY) / scale, text.width / scale, text.height / scale, 0, 0, 32, 16);
+      const { data } = context.getImageData(0, 0, 32, 16);
+      let luminance = 0;
+      for (let i = 0; i < data.length; i += 4) {
+        const linear = [data[i], data[i + 1], data[i + 2]].map(value => {
+          const channel = value / 255;
+          return channel <= .04045 ? channel / 12.92 : ((channel + .055) / 1.055) ** 2.4;
+        });
+        luminance += .2126 * linear[0] + .7152 * linear[1] + .0722 * linear[2];
+      }
+      setContrast({ image: image.getAttribute('data-slide-image') || '', tone: luminance / (data.length / 4) > .3 ? 'dark' : 'light' });
+    } catch {
+      // Keep the readable light palette if a future remote image disallows sampling.
+    }
+  }, []);
+  useEffect(() => {
+    const title = heading.current;
+    if (!title) return;
+    const observer = new ResizeObserver(updateContrast);
+    observer.observe(title);
+    if (title.closest('section')) observer.observe(title.closest('section')!);
+    return () => observer.disconnect();
+  }, [updateContrast]);
   const [destination, setDestination] = useState(''), [month, setMonth] = useState(''), [category, setCategory] = useState('');
   const reduced = useReducedMotion();
   const router = useRouter();
   useEffect(() => { if (reduced) return; const timer = setInterval(() => setCurrent(s => (s + 1) % slides.length), 9000); return () => clearInterval(timer); }, [reduced]);
   const slide = slides[current];
   return <><section className="adventure-hero" aria-label="Featured travel destinations" aria-roledescription="carousel">
-    <AnimatePresence initial={false}><motion.div className="hero-scene" key={slide.image} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: reduced ? 0 : .5 }}><Image src={slide.image} alt={current === 0 ? 'Houseboats on Dal Lake beneath the snow-covered mountains of Kashmir' : `${slide.place} travel scenery`} fill priority={current === 0} quality={85} sizes="100vw"/></motion.div></AnimatePresence>
+    <AnimatePresence initial={false}><motion.div className="hero-scene" key={slide.image} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: reduced ? 0 : .5 }}><Image src={slide.image} data-slide-image={slide.image} onLoad={event => { background.current = event.currentTarget; updateContrast(); }} alt={current === 0 ? 'Houseboats on Dal Lake beneath the snow-covered mountains of Kashmir' : `${slide.place} travel scenery`} fill preload={current === 0} quality={85} sizes="100vw"/></motion.div></AnimatePresence>
     <div className="container adventure-hero-grid">
       <div className="adventure-copy">
         <span className="adventure-eyebrow"><span/> EXPLORE MORE. SPEND LESS.</span>
-        <h1>Book your <span className="headline-photo"><Image src={homePhoto('hero:inset')} alt="" fill sizes="150px"/></span><br/>trip to <Link className="hero-destination-name" href={`/destinations/${slide.slug}`}>{slide.place}</Link></h1>
+        <h1 ref={heading} data-image-tone={contrast.image === slide.image ? contrast.tone : 'light'}>Book your <span className="headline-photo"><AnimatePresence initial={false}><motion.span className="headline-photo-scene" key={slide.preview} initial={{ opacity: 0, scale: 1.08 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0 }} transition={{ duration: reduced ? 0 : .65, ease: [.22, 1, .36, 1] }}><Image src={slide.preview} alt={`${slide.place} preview`} fill sizes="(max-width: 700px) 90px, 150px" quality={85}/></motion.span></AnimatePresence></span><br/>trip to <Link className="hero-destination-name" href={`/destinations/${slide.slug}`}>{slide.place}</Link></h1>
         <p className="hero-mantra">Wander. <span>Connect.</span> Come alive.</p>
         <p className="adventure-intro">Big adventures. Good company. Prices that feel right.<br/>Find your next story with TrippyBaba.</p>
         <form className="hero-trip-finder" onSubmit={e => { e.preventDefault(); const params = new URLSearchParams(); if (destination) params.set('destination', destination); if (month) params.set('month', month); if (category) params.set('category', category); router.push(`/packages?${params}`); }}>

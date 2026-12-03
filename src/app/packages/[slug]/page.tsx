@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
-import { packages } from '@/data/packages';
-import { PackageDetail } from '@/components/packages/package-detail';
-export function generateStaticParams() { return packages.map(p => ({ slug: p.slug })); }
-export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) { const { slug } = await params; const p = packages.find(p => p.slug === slug); return { title: p?.title || 'Trip Not Found', description: p?.description }; }
-export default async function DetailPage({ params }: { params: Promise<{ slug: string }> }) { const { slug } = await params; const trip = packages.find(p => p.slug === slug); if (!trip) notFound(); return <PackageDetail trip={trip}/>; }
+import { getPackages, getPackageBySlug } from '@/features/packages';
+import { PackageDetail } from '@/features/packages/components/package-detail';
+export async function generateStaticParams() { return (await getPackages()).map(trip => ({ slug: trip.slug })); }
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) { const trip = await getPackageBySlug((await params).slug); return { title: trip?.title || 'Trip Not Found', description: trip?.description }; }
+export default async function DetailPage({ params }: { params: Promise<{ slug: string }> }) { const trip = await getPackageBySlug((await params).slug); if (!trip) notFound(); return <PackageDetail trip={trip}/>; }

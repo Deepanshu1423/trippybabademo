@@ -1,8 +1,9 @@
 ﻿'use client';
+import { categories } from '@/config/travel';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Snowflake } from 'lucide-react';
-import { categories } from '@/data/packages';
+
 import { homePhoto } from '@/lib/home-media';
 import { PackageCampaigns } from './package-campaigns';
 import { PanoramaCarousel } from './panorama-carousel';

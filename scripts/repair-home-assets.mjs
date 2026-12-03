@@ -2,7 +2,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import sharp from 'sharp';
 const sourcePath = 'artifacts/home-reference-deep/media-sources.json';
 const sources = JSON.parse(await readFile(sourcePath, 'utf8'));
-const assignments = JSON.parse(await readFile('src/data/home-media.json', 'utf8'));
+const assignments = JSON.parse(await readFile('src/config/home-media.json', 'utf8'));
 const plain = value => String(value || '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
 const canonical = value => value.toLowerCase().replace(/^file:/, '').replace(/\((?:crop|edit|pano)[^)]*\)/g, '').replace(/[-_ ](?:crop|edit)[a-z0-9-_ ]*(?=\.)/g, '').replace(/[^a-z]/g, '');
 const used = new Set(Object.values(sources).map(source => canonical(source.title)));
@@ -57,10 +57,10 @@ for (const [key, query] of repairs) {
   sources[key] = { path, source: info.url.split('?')[0], page: info.descriptionurl, title: page.title.replace(/^File:/, ''), author: plain(info.extmetadata?.Artist?.value), license: plain(info.extmetadata?.LicenseShortName?.value), licenseUrl: info.extmetadata?.LicenseUrl?.value || '' };
   assignments[key] = path; used.add(canonical(page.title));
   await writeFile(sourcePath, JSON.stringify(sources, null, 2));
-  await writeFile('src/data/home-media.json', JSON.stringify(assignments, null, 2));
+  await writeFile('src/config/home-media.json', JSON.stringify(assignments, null, 2));
   console.log(`${key}: ${page.title}`);
 }
 await writeFile(sourcePath, JSON.stringify(sources, null, 2));
-await writeFile('src/data/home-media.json', JSON.stringify(assignments, null, 2));
+await writeFile('src/config/home-media.json', JSON.stringify(assignments, null, 2));
 await writeFile('public/images/home/credits.json', JSON.stringify(sources, null, 2));
 await writeFile('public/images/home/credits.txt', `HOMEPAGE PHOTOGRAPHY\nImages resized and encoded to WebP. Original creators retain their rights.\n\n${Object.values(sources).map(s => `${s.path}\n${s.title}\nAuthor: ${s.author}\nLicense: ${s.license} ${s.licenseUrl}\nSource: ${s.page}\n`).join('\n')}`);

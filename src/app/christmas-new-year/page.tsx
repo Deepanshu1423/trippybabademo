@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { SeasonalPage } from '@/components/seasonal/seasonal-page';
+import { SeasonalPage } from '@/features/packages/components/seasonal-page';
 
 export const metadata: Metadata = {
   title: 'Christmas & New Year Trips 2026–27',

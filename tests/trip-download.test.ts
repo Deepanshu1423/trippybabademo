@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import type { TravelPackage } from '../src/types';
-import { downloadTripDocument } from '../src/lib/trip-download';
+import { downloadTripDocument } from '../src/features/packages/utils/trip-download';
 
 const trip: TravelPackage = {
   id: 'holiday-test', slug: 'snowy-mountains', title: 'Snowy Mountains: Café (winter) \\ trails',

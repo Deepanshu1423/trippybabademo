@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
-import { packages } from '../../src/data/packages';
-import { destinations } from '../../src/data/destinations';
-import { blogs } from '../../src/data/content';
+import { packages } from '../../src/features/packages/data/packages';
+import { destinations } from '../../src/features/destinations/data/destinations';
+import { blogs } from '../../src/features/blogs/data/blogs';
 
 test('homepage imagery, slider, search and responsive layout', async ({ page }, info) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });

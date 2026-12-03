@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { Mail, MapPin, MessagesSquare, Instagram, Facebook, Youtube } from 'lucide-react';
 import { PageHeading } from '@/components/ui/page-heading';
-import { EnquiryForm } from '@/components/forms/enquiry-form';
+import { EnquiryForm } from '@/features/enquiries/components/enquiry-form';
 import { Reveal, TiltCard } from '@/components/ui/motion';
 import { FAQAccordion } from '@/components/ui/faq-accordion';
 export const metadata = { title: 'Contact Us' };

@@ -1,10 +1,13 @@
 'use client';
+import { usePackages } from '@/features/packages/hooks/use-packages';
 import { useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
-import { packages } from '@/data/packages';
-import { PackageCard } from '@/components/packages/package-card';
+
+import { PackageCard } from '@/features/packages/components/package-card';
 import { SectionHeading } from '@/components/ui/section-heading';
 export function Trending() {
+  const { packages } = usePackages();
+
   const [tab, setTab] = useState('All adventures');
   const carousel = useRef<HTMLDivElement>(null);
   const trips = packages.filter(p => tab === 'All adventures' || (tab === 'India escapes' ? p.region === 'domestic' : tab === 'Go international' ? p.region === 'international' : p.category === 'Backpacking Trips')).slice(0, 8);

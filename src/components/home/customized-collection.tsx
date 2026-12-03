@@ -1,11 +1,13 @@
 'use client';
+import { usePackages } from '@/features/packages/hooks/use-packages';
+import { useDestinations } from '@/features/destinations/hooks/use-destinations';
 
 import Image from 'next/image';
 import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import { ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
-import { destinations } from '@/data/destinations';
-import { packages } from '@/data/packages';
+
+
 import { currency } from '@/lib/utils';
 import { homePhoto } from '@/lib/home-media';
 import { MobileCardDeck, useMobileLayout } from '@/components/ui/mobile-card-deck';
@@ -27,6 +29,9 @@ const captions: Record<string, string> = {
 };
 
 export function CustomizedCollection() {
+  const { packages } = usePackages();
+  const destinations = useDestinations();
+
   const mobile = useMobileLayout();
   const [region, setRegion] = useState<Region>('international');
   const [index, setIndex] = useState(0);
@@ -69,14 +74,14 @@ export function CustomizedCollection() {
     const originalArtwork = featured[d.region].includes(d.slug);
     return <div className={`home-destination-card destination-${d.slug}`}>
       <Link className="custom-destination" href={`/destinations/${d.slug}`} aria-label={`Explore ${d.name}`}>
-        <Image src={originalArtwork ? `/images/home/customized/${d.slug}.webp` : homePhoto(`custom:${d.slug}`)} alt={`${d.name} destination scenery`} fill quality={95} sizes="(max-width: 700px) 85vw, (max-width: 900px) 50vw, (max-width: 1200px) 33vw, 25vw"/>
+        <Image src={originalArtwork ? `/images/home/customized/${d.slug}.webp` : homePhoto(`custom:${d.slug}`, d.image)} alt={`${d.name} destination scenery`} fill quality={95} sizes="(max-width: 700px) 85vw, (max-width: 900px) 50vw, (max-width: 1200px) 33vw, 25vw"/>
         <span className="custom-destination-count">{trips.length} {trips.length === 1 ? 'Package' : 'Packages'}</span>
         <div className="custom-destination-title">
           <h3>{d.slug === 'himachal' ? <>Himachal<br/>Pradesh</> : d.name}</h3>
           <p>{captions[d.slug] || d.mood}</p>
         </div>
       </Link>
-      <div className="home-destination-price"><span>Starting Price</span><strong>{currency(Math.min(...trips.map(p => p.price)))}</strong></div>
+      <div className="home-destination-price"><span>Starting Price</span><strong>{trips.length ? currency(Math.min(...trips.map(p => p.price))) : 'Plan your trip'}</strong></div>
     </div>;
   }
 

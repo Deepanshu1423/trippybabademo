@@ -1,0 +1,51 @@
+/* Short compositor animations keep scrolling native and leave content readable. */
+.headline-photo-scene { position: absolute; inset: 0; display: block; }
+.headline-photo-scene img { object-fit: cover; }
+.emerald-header .nav-concierge > .lucide-phone { transform-origin: 50% 65%; animation: phone-ring 2.8s ease-in-out infinite; }
+.emerald-header .nav-heart > .lucide-heart { color: #ef4444; }
+@media (prefers-reduced-motion: no-preference) {
+  .emerald-header .nav-heart[data-has-saved-trips='true'] > .lucide-heart { transform-origin: 50% 65%; animation: phone-ring 2.8s ease-in-out infinite; }
+}
+@keyframes phone-ring {
+  0%, 45%, 100% { transform: rotate(0) scale(1); }
+  5%, 15%, 25% { transform: rotate(-17deg) scale(1.08); }
+  10%, 20%, 30% { transform: rotate(17deg) scale(1.08); }
+  35% { transform: rotate(0) scale(1); }
+}
+.component-arrive { animation: component-arrive .55s cubic-bezier(.22,1,.36,1) backwards; }
+@keyframes component-arrive { from { opacity: .5; translate: 0 14px; } to { opacity: 1; translate: none; } }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .btn:hover { translate: 0 -2px; }
+  .btn:active { translate: 0; scale: .98; }
+  .btn { transition: background-color .2s, color .2s, box-shadow .25s, translate .25s, scale .2s; }
+  :is(.package-card, .destination-card, .blog-card, .home-review, .home-benefit) { transition: box-shadow .3s, translate .3s; }
+  :is(.package-card, .destination-card, .blog-card, .home-review, .home-benefit):hover { translate: 0 -3px; }
+}
+.site-footer { padding-top: 22px; }
+.site-footer .footer-top { padding-bottom: 16px; gap: 16px; }
+.site-footer .footer-top .eyebrow { margin-bottom: 6px; }
+.site-footer .footer-top h2 { font-size: clamp(1.35rem, 2.1vw, 1.85rem); line-height: 1.2; }
+.site-footer .footer-top h2 br { display: none; }
+.site-footer .footer-top h2 > span::before { content: ' '; }
+.site-footer .footer-grid { padding-block: 18px 12px; gap: 20px; }
+.site-footer .footer-grid h3 { margin-bottom: 8px; }
+.site-footer .footer-grid > div:not(.footer-brand) > a { min-height: 28px; margin-bottom: 2px; font-size: .875rem; }
+.site-footer .footer-brand p { margin-block: 8px 12px; font-size: .875rem; line-height: 1.55; }
+.site-footer .brand-light .brand-artwork { width: 190px; }
+.site-footer .footer-contact-title { margin-top: 12px; }
+.site-footer .footer-location { margin-top: 8px; }
+.site-footer .footer-bottom { padding-block: 12px; gap: 12px; }
+.site-footer .demo-disclaimer { padding-bottom: 12px; line-height: 1.5; }
+.site-footer .social-links a { width: 36px; height: 36px; }
+@media (max-width: 700px) {
+  .site-footer { padding-top: 20px; }
+  .site-footer .footer-grid { gap: 18px 14px; }
+  .site-footer .footer-grid > div:not(.footer-brand) > a { min-height: 36px; margin: 0; }
+  .site-footer .footer-top h2 { max-width: 25ch; }
+  .site-footer .footer-top { gap: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .component-arrive, .emerald-header .nav-concierge > .lucide-phone { animation: none; }
+  .btn, .headline-photo-scene { transition: none; }
+}

@@ -22,6 +22,8 @@
 .screenshot-home .panorama-pagination button { display: grid; place-items: center; width: 27px; height: 32px; background: transparent; }
 .screenshot-home .panorama-pagination button::after { content: ''; width: 6px; height: 6px; background: var(--brand-sky); border-radius: 20px; }
 .screenshot-home .panorama-pagination button.active::after { width: 18px; background: var(--accent); }
+.screenshot-home .panorama-pagination .panorama-playback { color: var(--accent); }
+.screenshot-home .panorama-pagination .panorama-playback::after { content: none; }
 
 .screenshot-home .panorama-winter-panorama { background: #edf3fa; color: #084985; }
 .screenshot-home .panorama-winter-panorama .panorama-copy { top: 14%; left: 3%; width: 56%; text-align: center; }

@@ -2,25 +2,23 @@
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
 import { AnimatePresence, MotionConfig, motion } from 'framer-motion';
 import { X, Check, Compass, MessageCircle } from 'lucide-react';
-import { EnquiryForm } from '@/components/forms/enquiry-form';
+import { EnquiryForm } from '@/features/enquiries/components/enquiry-form';
+import { useWishlist } from '@/features/wishlist/hooks/use-wishlist';
 import { assistanceUrl } from '@/lib/config';
 import { ThemeProvider } from './theme-provider';
-import { WelcomeTripDialog } from './welcome-trip-dialog';
+import { WelcomeTripDialog } from '@/features/enquiries/components/welcome-trip-dialog';
 type Context = { wishlist: string[]; toggleWishlist: (id: string) => void; openEnquiry: (name?: string) => void; toast: (text: string) => void };
 const AppContext = createContext<Context | null>(null);
 export function useApp() { const context = useContext(AppContext); if (!context) throw new Error('AppProvider is missing'); return context; }
 export function Providers({ children }: { children: ReactNode }) {
-  const [wishlist, setWishlist] = useState<string[]>([]);
-  const [ready, setReady] = useState(false);
+  const { wishlist, toggleWishlist: toggleSavedTrip } = useWishlist();
   const [enquiry, setEnquiry] = useState<string | null>(null);
   const [notification, setNotification] = useState('');
   const dialog = useRef<HTMLDialogElement>(null);
-  useEffect(() => { try { const saved: unknown = JSON.parse(localStorage.getItem('trippybaba-wishlist') || '[]'); if (Array.isArray(saved)) setWishlist(saved.filter((id): id is string => typeof id === 'string')); } catch {} setReady(true); }, []);
-  useEffect(() => { if (ready) { try { localStorage.setItem('trippybaba-wishlist', JSON.stringify(wishlist)); } catch {} } }, [wishlist, ready]);
   useEffect(() => { if (!notification) return; const timer = setTimeout(() => setNotification(''), 3500); return () => clearTimeout(timer); }, [notification]);
   useEffect(() => { if (enquiry !== null) { dialog.current?.showModal(); const previous = document.body.style.overflow; document.body.style.overflow = 'hidden'; return () => { document.body.style.overflow = previous; }; } dialog.current?.close(); }, [enquiry]);
   const openEnquiry = useCallback((name = '') => setEnquiry(name), []);
-  function toggleWishlist(id: string) { const exists = wishlist.includes(id); setWishlist(previous => previous.includes(id) ? previous.filter(item => item !== id) : [...previous, id]); setNotification(exists ? 'Trip removed from your wishlist' : 'A little adventure saved to your wishlist'); }
+  function toggleWishlist(id: string) { const exists = wishlist.includes(id); toggleSavedTrip(id); setNotification(exists ? 'Trip removed from your wishlist' : 'A little adventure saved to your wishlist'); }
   return <ThemeProvider><MotionConfig reducedMotion="user"><AppContext.Provider value={{ wishlist, toggleWishlist, openEnquiry, toast: setNotification }}>{children}
     <WelcomeTripDialog suppressed={enquiry !== null}/>
     <button className="assistance-button" aria-label="Open travel assistance" onClick={() => assistanceUrl ? window.open(assistanceUrl, '_blank', 'noopener,noreferrer') : openEnquiry()}><MessageCircle size={23}/><span>Let’s plan a trip</span></button>

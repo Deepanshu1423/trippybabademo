@@ -1,4 +1,7 @@
 'use client';
+import { categories, months } from '@/config/travel';
+import { usePackages } from '@/features/packages/hooks/use-packages';
+import { useDestinations } from '@/features/destinations/hooks/use-destinations';
 import dynamic from 'next/dynamic';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -6,8 +9,8 @@ import { Component, useCallback, useEffect, useRef, useState, type ReactNode } f
 import { motion, useInView, useReducedMotion, useScroll, useTransform } from 'framer-motion';
 import { CalendarDays, ChevronDown, Compass, Globe2, MapPin, Pause, Play, Search, ShieldCheck, Sparkles, Users } from 'lucide-react';
 import { useRouter } from 'next/navigation';
-import { categories, months, packages } from '@/data/packages';
-import { destinations } from '@/data/destinations';
+
+
 import { useApp } from '@/components/layout/providers';
 
 const Globe = dynamic(() => import('./travel-globe'), { ssr: false });
@@ -21,6 +24,9 @@ class GlobeBoundary extends Component<{children: ReactNode}, {failed: boolean}> 
 }
 
 export function LuxuryHero() {
+  const { packages } = usePackages();
+  const destinations = useDestinations();
+
   const reduced = useReducedMotion();
   const [interactive, setInteractive] = useState(false);
   const [globeReady, setGlobeReady] = useState(false);
@@ -83,6 +89,8 @@ export function LuxuryHero() {
 }
 
 export function SignatureDestinations() {
+  const destinations = useDestinations();
+
   return <section className="section container signature-section"><div className="signature-heading"><div><span className="eyebrow">A WORLD WORTH EXPLORING</span><h2>Some places change<br/><em>the way you see everything.</em></h2></div><div><p>From mountain mornings to island sunsets.<br/>Find the place that feels a little like you.</p><Link href="/destinations" className="text-link">Discover all destinations</Link></div></div><div className="signature-grid">{[
     { slug: 'kashmir', location: 'INDIA', name: 'The call of the mountains', subtitle: 'Kashmir · Quiet lakes & Himalayan skies' },
     { slug: 'bali', location: 'INDONESIA', name: 'A different kind of paradise', subtitle: 'Bali · Ocean days & beautiful detours' },
@@ -105,4 +113,7 @@ function JourneyCounter({ value, label }: {value: number; label: string}) {
   }, [visible, reduced, value]);
   return <div ref={ref}><strong aria-hidden="true">{count.toString().padStart(2,'0')}</strong><span className="sr-only">{value}</span><span>{label}</span></div>;
 }
-export function JourneyNumbers() { return <section className="container journey-numbers" aria-label="Find your kind of adventure"><JourneyCounter value={destinations.length} label="Beautiful destinations"/><JourneyCounter value={categories.length} label="Ways to travel"/><JourneyCounter value={packages.length} label="Thoughtful itineraries"/><div><Sparkles size={24}/><span>Endless memories to make</span></div></section>; }
+export function JourneyNumbers() {
+  const { packages } = usePackages();
+  const destinations = useDestinations();
+ return <section className="container journey-numbers" aria-label="Find your kind of adventure"><JourneyCounter value={destinations.length} label="Beautiful destinations"/><JourneyCounter value={categories.length} label="Ways to travel"/><JourneyCounter value={packages.length} label="Thoughtful itineraries"/><div><Sparkles size={24}/><span>Endless memories to make</span></div></section>; }

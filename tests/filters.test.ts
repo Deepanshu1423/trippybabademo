@@ -1,9 +1,10 @@
+import { months } from '../src/config/travel';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
-import { packages, months } from '../src/data/packages';
-import { destinations } from '../src/data/destinations';
-import { defaultFilters, filterPackages } from '../src/lib/filters';
+import { packages } from '../src/features/packages/data/packages';
+import { destinations } from '../src/features/destinations/data/destinations';
+import { defaultFilters, filterPackages } from '../src/features/packages/utils/filters';
 
 test('package catalogue and local photos cover every destination', () => {
   assert.ok(packages.length >= 24);

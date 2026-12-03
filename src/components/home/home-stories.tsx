@@ -1,10 +1,11 @@
 'use client';
+import { useBlogs } from '@/features/blogs/hooks/use-blogs';
 
 import Image from 'next/image';
 import Link from 'next/link';
 import { useState } from 'react';
 import { ChevronLeft, ChevronRight, Compass, Headphones, Mail, Map, Mountain, Quote, Send, SlidersHorizontal, Star, Users, Wallet } from 'lucide-react';
-import { blogs } from '@/data/content';
+
 import { homePhoto } from '@/lib/home-media';
 
 /** Original vector artwork; scales without introducing replacement photography. */
@@ -83,7 +84,10 @@ export function TravelPostcards() {
 }
 
 export function TravelJournal() {
-  const featured = blogs.find(blog => blog.slug === 'a-slower-side-of-kashmir')!;
+  const blogs = useBlogs();
+
+  const featured = blogs.find(blog => blog.slug === 'a-slower-side-of-kashmir') || blogs[0];
+  if (!featured) return null;
   return <section className="section container home-journal" aria-labelledby="home-journal-heading"><div className="home-centered-heading"><span className="eyebrow">A LITTLE FUEL FOR YOUR WANDERLUST</span><h2 id="home-journal-heading">Stories <span>for the road.</span></h2><p>Fresh perspectives, thoughtful tips and reasons to pack that bag.</p></div><div className="home-journal-layout"><div className="home-journal-list">{blogs.filter(blog => blog.slug !== featured.slug).map(blog => <article className="home-journal-small" key={blog.slug}><Link href={`/blogs/${blog.slug}`} className="home-journal-thumbnail"><Image src={homePhoto(`journal:${blog.slug === 'your-first-group-trip' ? 'adventure' : blog.slug === 'bali-beyond-the-beaches' ? 'bali' : 'himachal'}`)} alt={blog.title} fill sizes="(max-width: 700px) 30vw, 18vw"/></Link><div><div className="blog-meta"><span>{blog.category}</span><span>{blog.readTime}</span></div><h3><Link href={`/blogs/${blog.slug}`}>{blog.title}</Link></h3><p>{blog.excerpt}</p><Link className="text-link" href={`/blogs/${blog.slug}`}>Read the story</Link></div></article>)}<Link href="/blogs" className="home-journal-all"><Compass size={25}/><span>Every great trip starts with a little curiosity.<strong>Explore the travel journal</strong></span></Link></div><article className="home-journal-feature"><Link href={`/blogs/${featured.slug}`} className="home-journal-cover"><Image src={homePhoto('journal:kashmir')} alt={featured.title} fill sizes="(max-width: 700px) 90vw, 48vw"/><span>THE SLOW TRAVEL EDIT</span></Link><div className="home-journal-feature-copy"><div className="blog-meta"><span>{featured.category}</span><span>{featured.readTime}</span></div><h3><Link href={`/blogs/${featured.slug}`}>{featured.title}</Link></h3><p>{featured.excerpt}</p><Link href={`/blogs/${featured.slug}`} className="text-link">Read the story</Link></div></article></div></section>;
 }
 

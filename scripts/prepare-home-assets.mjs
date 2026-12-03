@@ -1,8 +1,9 @@
+import { categories } from '../src/config/travel.ts';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import sharp from 'sharp';
-import { packages, categories } from '../src/data/packages.ts';
-import { destinations } from '../src/data/destinations.ts';
-import { holidayTrips } from '../src/data/seasonal.ts';
+import { packages } from '../src/features/packages/data/packages.ts';
+import { destinations } from '../src/features/destinations/data/destinations.ts';
+import { holidayTrips } from '../src/features/packages/data/seasonal.ts';
 
 const folder = 'public/images/home';
 await mkdir(folder, { recursive: true });
@@ -81,7 +82,7 @@ for (const [destination, keys] of Object.entries(groups)) {
     if (!saved) throw new Error(`Not enough distinct photos for ${destination}: ${key}`);
   }
 }
-await writeFile('src/data/home-media.json', JSON.stringify(assignments, null, 2));
+await writeFile('src/config/home-media.json', JSON.stringify(assignments, null, 2));
 await writeFile(`${folder}/credits.json`, JSON.stringify(sources, null, 2));
 const credits = Object.values(sources).map(s => `${s.path}\n${s.title}\nAuthor: ${s.author}\nLicense: ${s.license} ${s.licenseUrl}\nSource: ${s.page}\n`).join('\n');
 await writeFile(`${folder}/credits.txt`, `HOMEPAGE PHOTOGRAPHY\nImages resized and encoded to WebP. Original creators retain their rights.\n\n${credits}`);

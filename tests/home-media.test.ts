@@ -2,13 +2,14 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
-import { bestsellerFeaturedIds, designedPoster, upcomingFeaturedIds } from '../src/data/designed-posters';
-import { holidayTrips } from '../src/data/seasonal';
-import { panoramaCollections, type PanoramaSlide } from '../src/data/panoramic-campaigns';
+import { bestsellerFeaturedIds, designedPoster, upcomingFeaturedIds } from '../src/components/home/data/designed-posters';
+import { holidayTrips } from '../src/features/packages/data/seasonal';
+import { createPanoramaCollections, type PanoramaSlide } from '../src/components/home/data/panoramic-campaigns';
 import sharp from 'sharp';
+const panoramaCollections = createPanoramaCollections(holidayTrips);
 
 test('homepage placements use distinct image files and never repeat identical photo bytes', () => {
-  const assignments: Record<string, string> = JSON.parse(readFileSync('src/data/home-media.json', 'utf8'));
+  const assignments: Record<string, string> = JSON.parse(readFileSync('src/config/home-media.json', 'utf8'));
   const paths = Object.values(assignments);
   assert.ok(paths.length >= 120);
   assert.equal(new Set(paths).size, paths.length, 'Every homepage placement needs its own image');

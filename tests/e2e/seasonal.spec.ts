@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { mkdir } from 'node:fs/promises';
-import { holidayTrips } from '../../src/data/seasonal';
+import { holidayTrips } from '../../src/features/packages/data/seasonal';
 
 test('festive navigation, banners, snowfall and trip filters work', async ({ page }, info) => {
   const errors: string[] = [];

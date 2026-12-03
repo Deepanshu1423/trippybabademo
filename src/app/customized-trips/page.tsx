@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import { Check, Compass, Sparkles } from 'lucide-react';
-import { EnquiryForm } from '@/components/forms/enquiry-form';
+import { EnquiryForm } from '@/features/enquiries/components/enquiry-form';
 import { Reveal, TiltCard } from '@/components/ui/motion';
 import { PageHeading } from '@/components/ui/page-heading';
 export const metadata = { title: 'Plan a Customised Trip' };
