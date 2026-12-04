@@ -1,0 +1,10 @@
+Mode: built-in image_gen edit
+Input: public/images/honeymoon/assistance-banner.webp
+Source output: artifacts/honeymoon-reference/assistance-trippybaba-source.png
+Final web asset: public/images/honeymoon/assistance-trippybaba.webp
+Generated outer whitespace removed and output compressed as WebP for the existing banner frame.
+
+Use case: text-localization
+Asset type: existing ultra-wide panoramic honeymoon travel website banner.
+Edit target: attached local banner.
+Change ONLY the cream-white brand name 'JustWravel' on the top line to the exact name 'TrippyBaba'. The full headline must read 'Why Choose TrippyBaba For Your Honeymoon?' Keep the words 'Why Choose', 'For' dark brown and 'TrippyBaba', 'Your Honeymoon?' bold cream-white, same font style, baseline, size and placement as source. Preserve every other element exactly: ultra-wide 2560x577 aspect ratio and framing, couple at left, beach sunset photo, red heart ribbons, yellow subtitle 'YOUR ONE STOP SOLUTION FOR', and six bottom checked service labels. Do not add any new text or logos. No other design changes. Maintain the original wide banner composition without crop or borders.

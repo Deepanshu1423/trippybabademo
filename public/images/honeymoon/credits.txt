@@ -1,0 +1,20 @@
+Honeymoon page visual references
+
+The page layout was implemented from the user-provided recording:
+Recording 2026-12-04 093356.mp4
+
+Reference banners, destination artwork, tour posters, gallery photography,
+planning illustration and travel film thumbnails were retrieved from:
+https://www.justwravel.com/honeymoon-trips
+https://static.justwravel.com/
+https://img.youtube.com/
+
+Full source image URLs are recorded in the workspace under:
+artifacts/honeymoon-reference/asset-manifest.json
+artifacts/honeymoon-reference/tab-asset-manifest.json
+artifacts/honeymoon-reference/catalog-asset-manifest.json
+
+Photographs and reference artwork remain the property of their respective owners.
+TrippyBaba page text and illustrative traveller stories are demo content.
+Reference operators' reviews, awards and accreditations are not claimed by TrippyBaba.
+Tour prices are sample starting prices from the reference, not live booking quotes.

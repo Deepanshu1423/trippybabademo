@@ -6,11 +6,12 @@
 .screenshot-home .container { width: min(1440px, calc(100% - 72px)); }
 .adventure-hero { position: relative; isolation: isolate; min-height: 780px; color: var(--brand-white); background: var(--brand-ocean); overflow: hidden; }
 .adventure-hero .hero-scene { z-index: -3; }
-.adventure-hero .hero-scene img { object-position: center 48%; }
-.adventure-hero .hero-scene::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #03153259, transparent 70%); pointer-events: none; }
+.adventure-hero .hero-scene img { object-position: center 44%; }
+/* Keep the sunlit landscape clear, with contrast concentrated behind the copy. */
+.adventure-hero .hero-scene::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #031532d1 0%, #031532a6 25%, #03153238 49%, #03153200 68%), linear-gradient(0deg, #031532de 0%, #03153247 15%, #03153200 34%); pointer-events: none; }
 @media (max-width: 700px) {
-  .adventure-hero .hero-scene img { object-position: 70% center; }
-  .adventure-hero .hero-scene::after { background: linear-gradient(180deg, #0315320d 20%, #03153299 40%, #03153266 55%, transparent 72%); }
+  .adventure-hero .hero-scene img { object-position: 56% center; }
+  .adventure-hero .hero-scene::after { background: linear-gradient(180deg, #0315328c 0%, #031532a6 30%, #03153270 48%, #03153226 66%, #031532cc 100%); }
 }
 .adventure-hero-grid { display: grid; grid-template-columns: minmax(0,1fr) 355px; column-gap: clamp(40px, 9vw, 150px); padding-top: 70px; }
 .adventure-copy { padding-top: 9px; }

@@ -36,7 +36,7 @@ export function HeroSlider() {
   const [destination, setDestination] = useState(''), [month, setMonth] = useState(''), [category, setCategory] = useState('');
   const router = useRouter();
   return <><section className="adventure-hero" aria-label="Discover Kashmir">
-    <div className="hero-scene"><Image src="/images/hero/kashmir-blue-hour.webp" alt="A lantern-lit shikara on a deep blue Kashmir lake beneath snow-covered Himalayan mountains at twilight" fill preload quality={95} sizes="(max-width: 1100px) 1700px, 100vw"/></div>
+    <div className="hero-scene"><Image src="/images/hero/kashmir-sunrise-v2.webp" alt="A traditional Kashmiri shikara reflected in a blue lake beneath crisp Himalayan peaks glowing in the morning sunlight" fill preload quality={95} sizes="(max-width: 1100px) 1700px, 100vw"/></div>
     <div className="container adventure-hero-grid">
       <div className="adventure-copy">
         <span className="adventure-eyebrow"><span/> EXPLORE MORE. SPEND LESS.</span>
@@ -47,7 +47,7 @@ export function HeroSlider() {
           <div className="hero-location-search"><MapPin size={21}/><label className="sr-only" htmlFor="hero-destination">Destination</label><input id="hero-destination" list="hero-places" autoComplete="off" placeholder="Where do you want to go?" value={destination} onChange={e => setDestination(e.target.value)}/><datalist id="hero-places">{destinations.map(d => <option key={d.slug} value={d.name}/>)}</datalist><button className="btn btn-saffron" type="submit" aria-label="Find My Trip"><Search size={18}/><span>Find My Trip</span></button></div>
           <div className="hero-search-options"><label><CalendarDays size={15}/><span className="sr-only">Travel month</span><select aria-label="Travel month" value={month} onChange={e => setMonth(e.target.value)}><option value="">Any month</option>{months.map(m => <option key={m}>{m}</option>)}</select></label><label><SlidersHorizontal size={15}/><span className="sr-only">Trip category</span><select aria-label="Trip category" value={category} onChange={e => setCategory(e.target.value)}><option value="">Every travel style</option>{categories.map(c => <option key={c.name}>{c.name}</option>)}</select></label></div>
         </form>
-        <div className="adventure-slider-tools"><small>AI-generated travel imagery</small></div>
+
       </div>
       <aside className="hero-travel-stories" aria-label="Sample traveller stories"><div className="stories-label"><Users size={15}/><span>TRAVEL FEELS BETTER TOGETHER</span></div>{stories.map((story, i) => <article className="hero-story" key={story.name}><span className={`story-avatar story-avatar-${i}`}>{story.initials}</span><div><div className="story-stars" aria-label="Illustrative five star review">{[1,2,3,4,5].map(s => <Star key={s} size={13} fill="currentColor"/>)}</div><p>{story.text}</p><div className="story-person"><strong>{story.name}</strong><span>{story.place}</span></div></div></article>)}<p className="stories-demo">Fictional traveller stories · Layout demonstration</p></aside>
     </div>
